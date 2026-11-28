@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 155 anuncios disponibles.
+Total: 156 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -95,6 +95,7 @@ Total: 155 anuncios disponibles.
 - 2026-10-06 13:51 — [Consola K36 64gb, 17 mil juegos, NINTENDO, NDS, N64, PLAYSTATION, PSP, NEO GEO, CAPCOM, GBA Y MAS](https://www.facebook.com/marketplace/item/1769355634349726) — $699 — Vendedor: Angel SG
 - 2026-10-18 07:29 — [Se vende videojuego portátil más de 2000 juegos](https://www.facebook.com/marketplace/item/1411826867219885) — $700 — Vendedor: Erubiel Garcia Parra
 - 2026-06-24 13:30 — [Xbox plus](https://www.facebook.com/marketplace/item/1555927689549495) — $800 — Vendedor: Ders Rsde
+- 2026-11-26 23:38 — [🎮 Retro X12 | Mario🍄‍🟫 KOF, Street Fighter🥊🥋 y más🎪🚀envío a domicilio🛵🏡 3 Meses de garantía](https://www.facebook.com/marketplace/item/965332659774402) — $900 — Vendedor: Paola Zepeda
 - 2026-11-15 16:32 — [♦️CONSOLA🕹R36S♦️👾15 MIL JUEGOS TOP‼️VIDEOJUEGOS ARCADE Y DESTACADOS✅️NINTENDO ❗️🏡🛵💨](https://www.facebook.com/marketplace/item/1432057545578922) — $950 — Vendedor: Eduardo Llamas
 - 2026-11-15 16:29 — [Consola R36S🔥🔥Videojuegos Top Arcade Y Tendencia‼️15 Mil Juegos De Emuladores Virales✅️Envios🔴🏡](https://www.facebook.com/marketplace/item/1424627213194082) — $950 — Vendedor: Eduardo Llamas
 - 2026-11-15 16:29 — [CONSOLA R36S❗️👾🕹🎰♦️15 MIL JUEGOS TOP✅️ASSASINS CREED♦️GTA VICE CITY♦️FIFA STREET♦️KOF♦️NFS♦️](https://www.facebook.com/marketplace/item/1898078881632807) — $950 — Vendedor: Eduardo Llamas

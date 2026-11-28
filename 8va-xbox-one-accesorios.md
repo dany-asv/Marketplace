@@ -6,13 +6,14 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 11 anuncios disponibles.
+Total: 12 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
 - 2026-05-29 19:56 — [Tapa p control xbox one](https://www.facebook.com/marketplace/item/1525690529023998) — $50 — Vendedor: Alma Valdez
 - 2026-07-27 15:32 — [Accesorios para xbox one](https://www.facebook.com/marketplace/item/1618534166538524) — $111 — Vendedor: Ivan Lopez
 - 2026-11-01 14:09 — [Pila recargable para control XBOX one s/x o elite](https://www.facebook.com/marketplace/item/1156202253600671) — $123 — Vendedor: Max Flores
+- 2026-09-04 17:43 — [Control Xbox one s para piezas](https://www.facebook.com/marketplace/item/1500441695440876) — $250 — Vendedor: Carrizo Parra Camacho
 - 2026-09-28 17:26 — [2 baterías recargables con Base cargadora para control de Xbox one](https://www.facebook.com/marketplace/item/1024810657235320) — $290 — Vendedor: Stargames Valenzuela
 - 2026-06-23 19:15 — [Sensor Kinect Xbox One original + cables – excelente estado](https://www.facebook.com/marketplace/item/1785366979510153) — $399 — Vendedor: Nando North
 - 2026-10-27 11:56 — [Fuente xbox one s](https://www.facebook.com/marketplace/item/998996613223380) — $500 — Vendedor: Amamiya Yuki

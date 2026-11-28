@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 5 anuncios disponibles.
+Total: 6 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -15,3 +15,4 @@ Total: 5 anuncios disponibles.
 - 2026-11-21 11:34 — [Vendo](https://www.facebook.com/marketplace/item/1506788848305456) — $350 — Vendedor: Claudia Reyes
 - 2026-05-20 20:32 — [Contro nintendo 2](https://www.facebook.com/marketplace/item/27360580343539257) — $1.000 — Vendedor: Juan Carlos Vega
 - 2026-11-16 12:11 — [Control Pro Nintendo Switch 2](https://www.facebook.com/marketplace/item/1664776435287252) — $1.300 — Vendedor: Alberto Rio
+- 2026-11-23 21:25 — [Control Pro edición Zelda para Switch 2](https://www.facebook.com/marketplace/item/1001915242437257) — $3.800 — Vendedor: Victor Apodaca

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 10 anuncios disponibles.
+Total: 11 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -19,4 +19,5 @@ Total: 10 anuncios disponibles.
 - 2026-11-12 12:41 — [Accesorios para wii](https://www.facebook.com/marketplace/item/970754839087918) — $300 — Vendedor: Yesika Iribe
 - 2026-10-13 14:09 — [Volante Wii Blanco y Negro Originales Como nuevos](https://www.facebook.com/marketplace/item/1110579641565244) — $300 — Vendedor: Sergio Castro Félix
 - 2026-08-04 12:18 — [Barra de sensor de wii](https://www.facebook.com/marketplace/item/1712491930060282) — $350 — Vendedor: Fer Miranda
+- 2026-11-27 23:46 — [Tabla para diversos juegos de nintendo wii](https://www.facebook.com/marketplace/item/1704920978090766) — $500 — Vendedor: Emanuel Aguilar
 - 2026-08-31 18:49 — [VOLANTE WII NUEVO](https://www.facebook.com/marketplace/item/1399302695687961) — $111.111 — Vendedor: Ge Eme Pe

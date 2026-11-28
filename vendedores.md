@@ -1,16 +1,16 @@
 # Vendedores por número de publicaciones — Marketplace Los Mochis (videojuegos)
-Vendedores ordenados de mayor a menor número de publicaciones disponibles de videojuegos en Los Mochis, según la lista del repositorio (README.md, al 27 de noviembre de 2026).
+Vendedores ordenados de mayor a menor número de publicaciones disponibles de videojuegos en Los Mochis, según la lista del repositorio (README.md, al 28 de noviembre de 2026).
 - El nombre de cada vendedor es una liga a su perfil de Marketplace.
 - La palomita ✓ marca a los vendedores de la Whitelist de Daniel.
 - Los nombres son los que muestra Facebook.
-Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de la lista no tienen vendedor identificado).
+Total: 1250 vendedores, 2219 anuncios con vendedor identificado (3 anuncios de la lista no tienen vendedor identificado).
 ## Vendedores (de mayor a menor número de publicaciones)
 - [Antonio Lopez](https://www.facebook.com/marketplace/profile/100040731070103) — 41 publicaciones ✓
 - [Antoni Tony](https://www.facebook.com/marketplace/profile/61557491476801) — 32 publicaciones ✓
 - [Ivan Lopez](https://www.facebook.com/marketplace/profile/100021428154020) — 32 publicaciones ✓
+- [Chappy Chappy](https://www.facebook.com/marketplace/profile/100026883520340) — 26 publicaciones ✓
 - [Iram A. Payan](https://www.facebook.com/marketplace/profile/628453454) — 26 publicaciones
 - [Stargames Valenzuela](https://www.facebook.com/marketplace/profile/61553128845022) — 26 publicaciones ✓
-- [Chappy Chappy](https://www.facebook.com/marketplace/profile/100026883520340) — 25 publicaciones ✓
 - [Sebastian Souza](https://www.facebook.com/marketplace/profile/100002607805317) — 23 publicaciones ✓
 - [Eduardo Llamas](https://www.facebook.com/marketplace/profile/100082976675996) — 22 publicaciones
 - [Carlos Jiménez](https://www.facebook.com/marketplace/profile/100007976233056) — 21 publicaciones
@@ -27,7 +27,9 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Julio Castro](https://www.facebook.com/marketplace/profile/61584684992334) — 9 publicaciones
 - [Sebastián Nozato](https://www.facebook.com/marketplace/profile/526183942) — 9 publicaciones ✓
 - [Jano Sarabia](https://www.facebook.com/marketplace/profile/100002128719711) — 8 publicaciones
+- [Jurguen Camacho](https://www.facebook.com/marketplace/profile/61570552576206) — 8 publicaciones ✓
 - [KA CE](https://www.facebook.com/marketplace/profile/100001282347549) — 8 publicaciones
+- [Marmoleria Verdugo](https://www.facebook.com/marketplace/profile/61586302552928) — 8 publicaciones
 - [Miguel Armenta](https://www.facebook.com/marketplace/profile/100012389525954) — 8 publicaciones ✓
 - [Sergio Castro Félix](https://www.facebook.com/marketplace/profile/100055020152693) — 8 publicaciones ✓
 - [Victor Juárez](https://www.facebook.com/marketplace/profile/100013053750385) — 8 publicaciones
@@ -38,31 +40,28 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Fer Miranda](https://www.facebook.com/marketplace/profile/61584162783011) — 7 publicaciones ✓
 - [Juan Sergio Hernandez Araujo](https://www.facebook.com/marketplace/profile/100000461024234) — 7 publicaciones
 - [Xhavi Manzanarez](https://www.facebook.com/marketplace/profile/100007264414367) — 7 publicaciones
-- [Alexis Vasquez](https://www.facebook.com/marketplace/profile/100007801806564) — 6 publicaciones
 - [Briann A Morales](https://www.facebook.com/marketplace/profile/61573406002365) — 6 publicaciones
+- [Carlos Miranda](https://www.facebook.com/marketplace/profile/61594352710703) — 6 publicaciones
 - [Dante Esquer](https://www.facebook.com/marketplace/profile/100005897265236) — 6 publicaciones
 - [Dulce Palma](https://www.facebook.com/marketplace/profile/100002860850347) — 6 publicaciones
 - [Ele Gand](https://www.facebook.com/marketplace/profile/61593540557785) — 6 publicaciones
 - [Emmanuel Enciso](https://www.facebook.com/marketplace/profile/100049760887033) — 6 publicaciones
 - [Ever Castro Roman](https://www.facebook.com/marketplace/profile/100003936555973) — 6 publicaciones
-- [Francisco Javier Leyva Duran](https://www.facebook.com/marketplace/profile/100002205109697) — 6 publicaciones
 - [Jazmin Invitaciones Digitales](https://www.facebook.com/marketplace/profile/61557676108085) — 6 publicaciones
 - [Jesus Cota](https://www.facebook.com/marketplace/profile/100001071364797) — 6 publicaciones
 - [Juega Con Migo](https://www.facebook.com/marketplace/profile/61583933734354) — 6 publicaciones
-- [Jurguen Camacho](https://www.facebook.com/marketplace/profile/61570552576206) — 6 publicaciones ✓
 - [Luis Javier Valenzuela](https://www.facebook.com/marketplace/profile/1278595199) — 6 publicaciones
 - [Manuel Ochoa](https://www.facebook.com/marketplace/profile/100029732379081) — 6 publicaciones
-- [Marmoleria Verdugo](https://www.facebook.com/marketplace/profile/61586302552928) — 6 publicaciones
+- [Marmolería Verdugo](https://www.facebook.com/marketplace/profile/61588964385885) — 6 publicaciones
 - [Orlando Alfredo Souza](https://www.facebook.com/marketplace/profile/620991199) — 6 publicaciones ✓
 - [Pedro Soto](https://www.facebook.com/marketplace/profile/61570230436634) — 6 publicaciones
-- [Ulises Valenzuela Ochoa](https://www.facebook.com/marketplace/profile/100076629746475) — 6 publicaciones ✓
 - [Abimael Lopez](https://www.facebook.com/marketplace/profile/61582526799462) — 5 publicaciones
 - [Alberto Heredia](https://www.facebook.com/marketplace/profile/61563405983057) — 5 publicaciones
 - [Almazan Mireya](https://www.facebook.com/marketplace/profile/61595220577284) — 5 publicaciones
-- [Carlos Miranda](https://www.facebook.com/marketplace/profile/61594352710703) — 5 publicaciones
 - [Chikis Valencia](https://www.facebook.com/marketplace/profile/61586207985700) — 5 publicaciones
 - [Daniel Arturo Salinas Verduzco](https://www.facebook.com/marketplace/profile/100000305586627) — 5 publicaciones ✓
 - [Eros Celis](https://www.facebook.com/marketplace/profile/100003874252826) — 5 publicaciones ✓
+- [Francisco Javier Leyva Duran](https://www.facebook.com/marketplace/profile/100002205109697) — 5 publicaciones
 - [Janeth Lara Torres](https://www.facebook.com/marketplace/profile/100000583036494) — 5 publicaciones
 - [Jazmin Fuentes](https://www.facebook.com/marketplace/profile/61591816410848) — 5 publicaciones
 - [Jesus Valdez](https://www.facebook.com/marketplace/profile/100006487108435) — 5 publicaciones
@@ -76,6 +75,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Pau Almada](https://www.facebook.com/marketplace/profile/100004785169007) — 5 publicaciones
 - [Paulina Flores](https://www.facebook.com/marketplace/profile/100085636571583) — 5 publicaciones ✓
 - [Ryu Hayabusa](https://www.facebook.com/marketplace/profile/61594526679821) — 5 publicaciones
+- [Ulises Valenzuela Ochoa](https://www.facebook.com/marketplace/profile/100076629746475) — 5 publicaciones ✓
 - [Yonoki Joestar](https://www.facebook.com/marketplace/profile/100013669303691) — 5 publicaciones ✓
 - [Angel SG](https://www.facebook.com/marketplace/profile/100002237047895) — 4 publicaciones
 - [Antonio Rodriguez](https://www.facebook.com/marketplace/profile/61581509220352) — 4 publicaciones
@@ -96,7 +96,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [José Miguel](https://www.facebook.com/marketplace/profile/61580739323219) — 4 publicaciones
 - [Juan Velazquez](https://www.facebook.com/marketplace/profile/61583165840161) — 4 publicaciones
 - [Marlen Polanco](https://www.facebook.com/marketplace/profile/100001539308276) — 4 publicaciones
-- [Marmolería Verdugo](https://www.facebook.com/marketplace/profile/61588964385885) — 4 publicaciones
 - [Marte Verdugo Gil](https://www.facebook.com/marketplace/profile/100001064365509) — 4 publicaciones ✓
 - [Maximiliano Araya](https://www.facebook.com/marketplace/profile/100030312133946) — 4 publicaciones
 - [Paul Arenivas](https://www.facebook.com/marketplace/profile/100002980960365) — 4 publicaciones
@@ -107,6 +106,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Abraham Peralta Sr.](https://www.facebook.com/marketplace/profile/61576342450778) — 3 publicaciones
 - [Aldo Ceballos Cubedo](https://www.facebook.com/marketplace/profile/100049672665133) — 3 publicaciones
 - [Alejandra Mochis](https://www.facebook.com/marketplace/profile/100033516701492) — 3 publicaciones
+- [Alexa Yamileth](https://www.facebook.com/marketplace/profile/100002692014331) — 3 publicaciones
 - [Andrea Lopez](https://www.facebook.com/marketplace/profile/61553485727563) — 3 publicaciones
 - [Angel Eden](https://www.facebook.com/marketplace/profile/100008814001812) — 3 publicaciones
 - [Antonio Padilla](https://www.facebook.com/marketplace/profile/100053058420271) — 3 publicaciones
@@ -131,13 +131,13 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Javier Solano Limon](https://www.facebook.com/marketplace/profile/100001463067303) — 3 publicaciones
 - [Jesus Eduardo Aragon](https://www.facebook.com/marketplace/profile/714028548) — 3 publicaciones
 - [Jesus VC](https://www.facebook.com/marketplace/profile/100020936439592) — 3 publicaciones
+- [Jesus Vega Mendoza](https://www.facebook.com/marketplace/profile/100003571883685) — 3 publicaciones
 - [Jezuz A Almaraz](https://www.facebook.com/marketplace/profile/61576925235412) — 3 publicaciones
 - [Jorge Trs](https://www.facebook.com/marketplace/profile/61579734809251) — 3 publicaciones
 - [Jose Cass](https://www.facebook.com/marketplace/profile/100003911546939) — 3 publicaciones
 - [Jose Garcia](https://www.facebook.com/marketplace/profile/61556971504783) — 3 publicaciones
 - [Jose Rios](https://www.facebook.com/marketplace/profile/100002286361346) — 3 publicaciones
 - [Jose Soto](https://www.facebook.com/marketplace/profile/61565064581529) — 3 publicaciones
-- [Joshua Álvarez Ortiz](https://www.facebook.com/marketplace/profile/100080535871122) — 3 publicaciones
 - [Karely DK](https://www.facebook.com/marketplace/profile/100054816138004) — 3 publicaciones
 - [Karinn Taylor](https://www.facebook.com/marketplace/profile/100000581718463) — 3 publicaciones
 - [Karyme Baldenebro](https://www.facebook.com/marketplace/profile/61591692364519) — 3 publicaciones
@@ -150,7 +150,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Mario Aguilar](https://www.facebook.com/marketplace/profile/100033555030423) — 3 publicaciones
 - [Montesito Indep](https://www.facebook.com/marketplace/profile/100065637668167) — 3 publicaciones
 - [Pablo Orrantia Soto](https://www.facebook.com/marketplace/profile/61587083582823) — 3 publicaciones
-- [Pedro Carrazco](https://www.facebook.com/marketplace/profile/100078272504239) — 3 publicaciones
+- [Paola Zepeda](https://www.facebook.com/marketplace/profile/61592897038900) — 3 publicaciones
 - [Robles Jazive](https://www.facebook.com/marketplace/profile/100008407186541) — 3 publicaciones
 - [Saul Pacheco](https://www.facebook.com/marketplace/profile/100039845479215) — 3 publicaciones
 - [Tadeo Borq](https://www.facebook.com/marketplace/profile/61565758652844) — 3 publicaciones
@@ -163,7 +163,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Aldair Villa](https://www.facebook.com/marketplace/profile/1409900151) — 2 publicaciones
 - [Alejo Lopez](https://www.facebook.com/marketplace/profile/61555832970129) — 2 publicaciones
 - [Alex Rome](https://www.facebook.com/marketplace/profile/61570699708178) — 2 publicaciones
-- [Alexa Yamileth](https://www.facebook.com/marketplace/profile/100002692014331) — 2 publicaciones
 - [Alexander Ayala](https://www.facebook.com/marketplace/profile/100006759249850) — 2 publicaciones
 - [Alexia Ruiz](https://www.facebook.com/marketplace/profile/100012642423827) — 2 publicaciones
 - [Alfonso Wrld](https://www.facebook.com/marketplace/profile/100040752772653) — 2 publicaciones
@@ -213,6 +212,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Empeña Facil Pedro Anaya](https://www.facebook.com/marketplace/profile/100082090780298) — 2 publicaciones
 - [Enrique Montoya](https://www.facebook.com/marketplace/profile/100015801420448) — 2 publicaciones
 - [Ernesto Fontes](https://www.facebook.com/marketplace/profile/61587160715474) — 2 publicaciones
+- [Ernesto Pacheco](https://www.facebook.com/marketplace/profile/100001243061632) — 2 publicaciones
 - [Fabian JP](https://www.facebook.com/marketplace/profile/61579277709480) — 2 publicaciones
 - [Flaco Donde Estas](https://www.facebook.com/marketplace/profile/100046994176170) — 2 publicaciones
 - [Fredy Lopez](https://www.facebook.com/marketplace/profile/100065007522841) — 2 publicaciones
@@ -220,7 +220,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Gabriel Lopez](https://www.facebook.com/marketplace/profile/100003874586803) — 2 publicaciones
 - [Gabriel Ortega](https://www.facebook.com/marketplace/profile/61551758406785) — 2 publicaciones
 - [Gael Rodríguez](https://www.facebook.com/marketplace/profile/100011451892409) — 2 publicaciones
-- [Geovanny Cota](https://www.facebook.com/marketplace/profile/100000288822547) — 2 publicaciones
 - [Gerardo Medina](https://www.facebook.com/marketplace/profile/100070035796925) — 2 publicaciones
 - [German Nuñez](https://www.facebook.com/marketplace/profile/61555663527293) — 2 publicaciones
 - [HR Boss](https://www.facebook.com/marketplace/profile/61555029269189) — 2 publicaciones
@@ -231,7 +230,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Janeth Gutierrez](https://www.facebook.com/marketplace/profile/1203656055) — 2 publicaciones
 - [Jasiel Andrés Ruiz Ocampo](https://www.facebook.com/marketplace/profile/100085254884850) — 2 publicaciones
 - [Jesus Eduardo](https://www.facebook.com/marketplace/profile/100012181693141) — 2 publicaciones
-- [Jesus Vega Mendoza](https://www.facebook.com/marketplace/profile/100003571883685) — 2 publicaciones
 - [Jesús Montes](https://www.facebook.com/marketplace/profile/100092741139393) — 2 publicaciones
 - [Joel Efrain Aguayo](https://www.facebook.com/marketplace/profile/100001991489124) — 2 publicaciones
 - [Jonh Lopez](https://www.facebook.com/marketplace/profile/61584315791962) — 2 publicaciones
@@ -241,6 +239,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Jose Martinez Rivera](https://www.facebook.com/marketplace/profile/1105247177) — 2 publicaciones
 - [Jose Zuniga](https://www.facebook.com/marketplace/profile/100072209443224) — 2 publicaciones
 - [Josemiguel Vizcarra](https://www.facebook.com/marketplace/profile/61586280028301) — 2 publicaciones
+- [Joshua Álvarez Ortiz](https://www.facebook.com/marketplace/profile/100080535871122) — 2 publicaciones
 - [Josue Iras](https://www.facebook.com/marketplace/profile/100028168365903) — 2 publicaciones
 - [Josue RV](https://www.facebook.com/marketplace/profile/100015198609689) — 2 publicaciones
 - José Guadalupe Guerrero Bojorquez — 2 publicaciones
@@ -269,6 +268,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Mariel Haydee Castro Castro](https://www.facebook.com/marketplace/profile/100055084779085) — 2 publicaciones
 - [Mauricio Verduzco](https://www.facebook.com/marketplace/profile/100009850293218) — 2 publicaciones
 - [Mi Ge Ru](https://www.facebook.com/marketplace/profile/100000384801900) — 2 publicaciones
+- [Miguel Félix](https://www.facebook.com/marketplace/profile/61576893927726) — 2 publicaciones
 - [Montesito Empeños](https://www.facebook.com/marketplace/profile/100051732937958) — 2 publicaciones
 - [Montesito Leyva](https://www.facebook.com/marketplace/profile/100061177345780) — 2 publicaciones
 - [Nahum Olea](https://www.facebook.com/marketplace/profile/61590017215070) — 2 publicaciones
@@ -280,13 +280,12 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Omar Reyes](https://www.facebook.com/marketplace/profile/100012390378268) — 2 publicaciones
 - [Pablo Altamirano](https://www.facebook.com/marketplace/profile/100053995751049) — 2 publicaciones
 - [Paola Vázquez](https://www.facebook.com/marketplace/profile/100055951713549) — 2 publicaciones
-- [Paola Zepeda](https://www.facebook.com/marketplace/profile/61592897038900) — 2 publicaciones
 - [Paula Valenzuela](https://www.facebook.com/marketplace/profile/100005829363022) — 2 publicaciones
+- [Pedro Carrazco](https://www.facebook.com/marketplace/profile/100078272504239) — 2 publicaciones
 - [Pedro Escalante](https://www.facebook.com/marketplace/profile/100011535155323) — 2 publicaciones
 - [Pedro Oswaldo](https://www.facebook.com/marketplace/profile/100045627784845) — 2 publicaciones
 - [Pedro Rodriguez](https://www.facebook.com/marketplace/profile/61568322603327) — 2 publicaciones
 - [Pepe Pancho](https://www.facebook.com/marketplace/profile/61552926802854) — 2 publicaciones
-- [Pery Lopez](https://www.facebook.com/marketplace/profile/61558387123669) — 2 publicaciones
 - [Puro Gonzalo Tumbado](https://www.facebook.com/marketplace/profile/100077525084225) — 2 publicaciones
 - [Rafaela Gastelo Torres](https://www.facebook.com/marketplace/profile/100052660340699) — 2 publicaciones
 - [Ramiro Ramirez](https://www.facebook.com/marketplace/profile/61579490158804) — 2 publicaciones
@@ -296,7 +295,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Ricardo Per](https://www.facebook.com/marketplace/profile/100006314917336) — 2 publicaciones
 - [Rodrigo Camacho Montes](https://www.facebook.com/marketplace/profile/61563736384493) — 2 publicaciones
 - [Rosa Cota](https://www.facebook.com/marketplace/profile/100020249146155) — 2 publicaciones
-- [Ruben Lopez Flores](https://www.facebook.com/marketplace/profile/642866339) — 2 publicaciones
 - [Saneli Daniel](https://www.facebook.com/marketplace/profile/100000106531345) — 2 publicaciones
 - [Saul Hernandez](https://www.facebook.com/marketplace/profile/100000662213229) — 2 publicaciones
 - [Saul Osuna](https://www.facebook.com/marketplace/profile/100036128582854) — 2 publicaciones
@@ -332,6 +330,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Adilene Dimas Rodriguez](https://www.facebook.com/marketplace/profile/1258000831) — 1 publicaciones
 - [Adilene Ochoa](https://www.facebook.com/marketplace/profile/100013638998952) — 1 publicaciones
 - [Adolfo Domingues](https://www.facebook.com/marketplace/profile/61575888788918) — 1 publicaciones
+- [Adolfo Reyes](https://www.facebook.com/marketplace/profile/61555809827502) — 1 publicaciones
 - [Adrian Achoy](https://www.facebook.com/marketplace/profile/100001536143731) — 1 publicaciones
 - [Adrian Campa](https://www.facebook.com/marketplace/profile/100000767493035) — 1 publicaciones
 - [Adrian Corrales Vega](https://www.facebook.com/marketplace/profile/100001950204770) — 1 publicaciones
@@ -340,6 +339,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Adriel D. Aguirre Lopez](https://www.facebook.com/marketplace/profile/100002957881045) — 1 publicaciones
 - [Agustin Jaime Izaguirre Valdez](https://www.facebook.com/marketplace/profile/100005685423658) — 1 publicaciones
 - [Aidali Armentta](https://www.facebook.com/marketplace/profile/774508124) — 1 publicaciones
+- [Alan Briceno](https://www.facebook.com/marketplace/profile/61577873710131) — 1 publicaciones
 - [Alan FS](https://www.facebook.com/marketplace/profile/61550937537362) — 1 publicaciones
 - [Alan Figueroa](https://www.facebook.com/marketplace/profile/100032041957889) — 1 publicaciones
 - [Alan Inzunza](https://www.facebook.com/marketplace/profile/100003601546879) — 1 publicaciones
@@ -351,6 +351,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Alberto Rio](https://www.facebook.com/marketplace/profile/100006427051787) — 1 publicaciones
 - [Alejandra Bojorquez](https://www.facebook.com/marketplace/profile/100003953789202) — 1 publicaciones
 - [Alejandra Flores](https://www.facebook.com/marketplace/profile/100017413092886) — 1 publicaciones
+- [Alejandra Garcia](https://www.facebook.com/marketplace/profile/61595318610359) — 1 publicaciones
 - [Alejandra Orduño](https://www.facebook.com/marketplace/profile/100002092663476) — 1 publicaciones
 - [Alejandro Aguilar](https://www.facebook.com/marketplace/profile/100003365449415) — 1 publicaciones
 - [Alejandro Alonso Aguilasocho](https://www.facebook.com/marketplace/profile/100035848262474) — 1 publicaciones
@@ -453,7 +454,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Berenays Luque](https://www.facebook.com/marketplace/profile/100005371157370) — 1 publicaciones
 - [Beto Cota](https://www.facebook.com/marketplace/profile/100009869438529) — 1 publicaciones
 - [Beto LM](https://www.facebook.com/marketplace/profile/100030519766210) — 1 publicaciones
-- [Betthy Lopez](https://www.facebook.com/marketplace/profile/100001120620026) — 1 publicaciones
 - [Bianca Espinoza](https://www.facebook.com/marketplace/profile/100001938918219) — 1 publicaciones
 - [Bladimir Bermudez](https://www.facebook.com/marketplace/profile/100015568541795) — 1 publicaciones
 - [Blanca Rita Cervantes Armenta](https://www.facebook.com/marketplace/profile/100007816895844) — 1 publicaciones
@@ -469,6 +469,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Bryan Luna](https://www.facebook.com/marketplace/profile/61552594193816) — 1 publicaciones
 - [Buena Vida](https://www.facebook.com/marketplace/profile/100085636308997) — 1 publicaciones
 - [Candi Land](https://www.facebook.com/marketplace/profile/61556795802915) — 1 publicaciones
+- [Carlos Acosta Palomarez](https://www.facebook.com/marketplace/profile/564769084) — 1 publicaciones
 - [Carlos Avila](https://www.facebook.com/marketplace/profile/100072576524780) — 1 publicaciones
 - [Carlos Aviles](https://www.facebook.com/marketplace/profile/100004503784791) — 1 publicaciones
 - [Carlos Barrera](https://www.facebook.com/marketplace/profile/100068821984623) — 1 publicaciones
@@ -487,6 +488,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Carmen Bernardo](https://www.facebook.com/marketplace/profile/1054977318) — 1 publicaciones
 - [Carol Vega](https://www.facebook.com/marketplace/profile/100034188944166) — 1 publicaciones
 - [Carolina Burgos](https://www.facebook.com/marketplace/profile/100077335513543) — 1 publicaciones
+- [Carrizo Parra Camacho](https://www.facebook.com/marketplace/profile/100049482561239) — 1 publicaciones
 - [Castro Miguel](https://www.facebook.com/marketplace/profile/100009946360447) — 1 publicaciones
 - [Catalina Rodrigez](https://www.facebook.com/marketplace/profile/61589802200815) — 1 publicaciones
 - [Cazares Maricela](https://www.facebook.com/marketplace/profile/61553301047742) — 1 publicaciones
@@ -507,7 +509,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Christian Lau](https://www.facebook.com/marketplace/profile/100001196998270) — 1 publicaciones
 - [Christian M. Velázquez Barajas](https://www.facebook.com/marketplace/profile/1264585922) — 1 publicaciones
 - [Chrono Trigger](https://www.facebook.com/marketplace/profile/61590277836365) — 1 publicaciones
-- [Cindy Cota](https://www.facebook.com/marketplace/profile/100036148051766) — 1 publicaciones
 - [Cinthya Avila](https://www.facebook.com/marketplace/profile/100011046855355) — 1 publicaciones
 - [Cisco Villegas Vega](https://www.facebook.com/marketplace/profile/100002818360470) — 1 publicaciones
 - [Citlaly Cinco](https://www.facebook.com/marketplace/profile/61587555806607) — 1 publicaciones
@@ -557,6 +558,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [David Arvizu](https://www.facebook.com/marketplace/profile/61569346553378) — 1 publicaciones
 - [David David](https://www.facebook.com/marketplace/profile/100086995713872) — 1 publicaciones
 - [David Gael](https://www.facebook.com/marketplace/profile/100014234260140) — 1 publicaciones
+- [David González](https://www.facebook.com/marketplace/profile/100064366426112) — 1 publicaciones
 - [David Preciado](https://www.facebook.com/marketplace/profile/61569295613687) — 1 publicaciones
 - [Day Tec](https://www.facebook.com/marketplace/profile/61574261827252) — 1 publicaciones
 - [Deled MX](https://www.facebook.com/marketplace/profile/100072362799196) — 1 publicaciones
@@ -597,6 +599,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Efrén Olivas Domínguez](https://www.facebook.com/marketplace/profile/100055171383175) — 1 publicaciones
 - [Elioth Perez](https://www.facebook.com/marketplace/profile/812073631) — 1 publicaciones
 - [Elisa Valenzuela](https://www.facebook.com/marketplace/profile/100002718127672) — 1 publicaciones
+- [Emanuel Aguilar](https://www.facebook.com/marketplace/profile/100053441731266) — 1 publicaciones
 - [Emi CM](https://www.facebook.com/marketplace/profile/100012840994557) — 1 publicaciones
 - [Emilio Cossio](https://www.facebook.com/marketplace/profile/61554891851323) — 1 publicaciones
 - [Emilio Montenegro](https://www.facebook.com/marketplace/profile/61560298800443) — 1 publicaciones
@@ -668,6 +671,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Ge Eme Pe](https://www.facebook.com/marketplace/profile/100026946200196) — 1 publicaciones
 - [Gehovany Quevedo](https://www.facebook.com/marketplace/profile/100003252222511) — 1 publicaciones
 - [Georgina Heredia Rodriguez](https://www.facebook.com/marketplace/profile/574032326) — 1 publicaciones
+- [Geovanny Cota](https://www.facebook.com/marketplace/profile/100000288822547) — 1 publicaciones
 - [Geovany Apodaca](https://www.facebook.com/marketplace/profile/61574603142813) — 1 publicaciones
 - [Geovany Cuevas](https://www.facebook.com/marketplace/profile/100002922101739) — 1 publicaciones
 - [Gerardo Lopez](https://www.facebook.com/marketplace/profile/100095136035955) — 1 publicaciones
@@ -737,6 +741,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Jaciel Mar](https://www.facebook.com/marketplace/profile/61594193957523) — 1 publicaciones
 - [Jack Wein](https://www.facebook.com/marketplace/profile/100014285346414) — 1 publicaciones
 - [Jairo Ochoa](https://www.facebook.com/marketplace/profile/100063939739940) — 1 publicaciones
+- [Jairo Portales Desilos](https://www.facebook.com/marketplace/profile/100001760977331) — 1 publicaciones
 - [Jairo Soto Castro](https://www.facebook.com/marketplace/profile/100044952288623) — 1 publicaciones
 - [Janeth LM](https://www.facebook.com/marketplace/profile/100000231612620) — 1 publicaciones
 - [Jaqueline Guerrero](https://www.facebook.com/marketplace/profile/100094900206086) — 1 publicaciones
@@ -892,6 +897,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Lau Uribe](https://www.facebook.com/marketplace/profile/100006822303885) — 1 publicaciones
 - [Lenin Alexfideos](https://www.facebook.com/marketplace/profile/61592776874467) — 1 publicaciones
 - [Leonardo Arredondo](https://www.facebook.com/marketplace/profile/61588637601841) — 1 publicaciones
+- [Leonardo Vazquez](https://www.facebook.com/marketplace/profile/100041465113705) — 1 publicaciones
 - [Leonel Alvarez](https://www.facebook.com/marketplace/profile/100003263846081) — 1 publicaciones
 - [Leonel Castillo](https://www.facebook.com/marketplace/profile/100000406904673) — 1 publicaciones
 - [Leonor Elii](https://www.facebook.com/marketplace/profile/100072820763828) — 1 publicaciones
@@ -901,6 +907,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Lili Ramirez](https://www.facebook.com/marketplace/profile/61565577222313) — 1 publicaciones
 - [Lily  Rom Av](https://www.facebook.com/marketplace/profile/520087919) — 1 publicaciones
 - [Lily Lopez](https://www.facebook.com/marketplace/profile/100028559174291) — 1 publicaciones
+- [Linda Marianni](https://www.facebook.com/marketplace/profile/100000526551352) — 1 publicaciones
 - [Lizbeth Velazquillo](https://www.facebook.com/marketplace/profile/100074281402706) — 1 publicaciones
 - [Lizeth Perez](https://www.facebook.com/marketplace/profile/100093523717323) — 1 publicaciones
 - [Lizeth Romero](https://www.facebook.com/marketplace/profile/61550109563417) — 1 publicaciones
@@ -984,7 +991,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Martin Felix Frias](https://www.facebook.com/marketplace/profile/100000204566542) — 1 publicaciones
 - [Martin Miranda Beltrán](https://www.facebook.com/marketplace/profile/100003086710109) — 1 publicaciones
 - [Martin Navarro Nuñez](https://www.facebook.com/marketplace/profile/61590877902824) — 1 publicaciones
-- [Marty C. Alcaraz](https://www.facebook.com/marketplace/profile/100009732631149) — 1 publicaciones
 - [Maryled Rubio](https://www.facebook.com/marketplace/profile/100007433204035) — 1 publicaciones
 - [Matio Perez](https://www.facebook.com/marketplace/profile/61570378840352) — 1 publicaciones
 - [Mauricio Bismarck Murillo Valle](https://www.facebook.com/marketplace/profile/100000726152385) — 1 publicaciones
@@ -1008,7 +1014,6 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Miguel Alonso DE LA Cruz Bojorquez](https://www.facebook.com/marketplace/profile/100008057111543) — 1 publicaciones
 - [Miguel Angel Ochoa](https://www.facebook.com/marketplace/profile/100001339531130) — 1 publicaciones
 - [Miguel Escobosa](https://www.facebook.com/marketplace/profile/61591493216248) — 1 publicaciones
-- [Miguel Félix](https://www.facebook.com/marketplace/profile/61576893927726) — 1 publicaciones
 - [Miguel Lozano](https://www.facebook.com/marketplace/profile/61593880876971) — 1 publicaciones
 - [Miguel Oc](https://www.facebook.com/marketplace/profile/631224878) — 1 publicaciones
 - [Miguel Ramos](https://www.facebook.com/marketplace/profile/100003636234109) — 1 publicaciones
@@ -1049,6 +1054,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Omar De la Vega](https://www.facebook.com/marketplace/profile/100001891228816) — 1 publicaciones
 - [Omar Marquez](https://www.facebook.com/marketplace/profile/61593306876331) — 1 publicaciones
 - [Ontivero Felipe](https://www.facebook.com/marketplace/profile/100055312102012) — 1 publicaciones
+- [Orlando AC](https://www.facebook.com/marketplace/profile/100002646211265) — 1 publicaciones
 - [Orlando Montes](https://www.facebook.com/marketplace/profile/100070270766365) — 1 publicaciones
 - [Oscar Acosta](https://www.facebook.com/marketplace/profile/100064164550933) — 1 publicaciones
 - [Oscar Gonzales](https://www.facebook.com/marketplace/profile/61593032430903) — 1 publicaciones
@@ -1077,6 +1083,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Pedro Perez](https://www.facebook.com/marketplace/profile/100006569404329) — 1 publicaciones
 - [Perla González Morales](https://www.facebook.com/marketplace/profile/763745838) — 1 publicaciones
 - [Perla Urquidy](https://www.facebook.com/marketplace/profile/100004215401252) — 1 publicaciones
+- [Pery Lopez](https://www.facebook.com/marketplace/profile/61558387123669) — 1 publicaciones
 - [Pf Clothin](https://www.facebook.com/marketplace/profile/61583973574028) — 1 publicaciones
 - [Poka Luz](https://www.facebook.com/marketplace/profile/100014671811948) — 1 publicaciones
 - [RG Bustamante](https://www.facebook.com/marketplace/profile/100001095757897) — 1 publicaciones
@@ -1086,6 +1093,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Ramiro Acosta](https://www.facebook.com/marketplace/profile/100014745768382) — 1 publicaciones
 - [Ramiro Armenta](https://www.facebook.com/marketplace/profile/100006144692038) — 1 publicaciones
 - [Ramiro Flores](https://www.facebook.com/marketplace/profile/100023762976838) — 1 publicaciones
+- [Ramon Escalante](https://www.facebook.com/marketplace/profile/100080901055024) — 1 publicaciones
 - [Ramon Luis Acedo Araujo](https://www.facebook.com/marketplace/profile/61576007404748) — 1 publicaciones
 - [Ramon Sandoval](https://www.facebook.com/marketplace/profile/1807088173) — 1 publicaciones
 - [Raul Cardenas](https://www.facebook.com/marketplace/profile/100004774538061) — 1 publicaciones
@@ -1124,6 +1132,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Roy Font](https://www.facebook.com/marketplace/profile/61578754943791) — 1 publicaciones
 - [Roy Roger](https://www.facebook.com/marketplace/profile/61565334879705) — 1 publicaciones
 - [Ruben Archivaldo](https://www.facebook.com/marketplace/profile/100052814224787) — 1 publicaciones
+- [Ruben Lopez Flores](https://www.facebook.com/marketplace/profile/642866339) — 1 publicaciones
 - [Ruben Omar Solis Valdez](https://www.facebook.com/marketplace/profile/100026700915758) — 1 publicaciones
 - [Salma Beltran](https://www.facebook.com/marketplace/profile/61576303044445) — 1 publicaciones
 - [Salma Mendez](https://www.facebook.com/marketplace/profile/100010014908481) — 1 publicaciones
@@ -1139,6 +1148,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Santiago Sanchez](https://www.facebook.com/marketplace/profile/61577918093513) — 1 publicaciones
 - [Sara Jeisel Castro](https://www.facebook.com/marketplace/profile/1537719574) — 1 publicaciones
 - [Saul Felix](https://www.facebook.com/marketplace/profile/100087794400507) — 1 publicaciones
+- [Saul Lopez](https://www.facebook.com/marketplace/profile/100051306525837) — 1 publicaciones
 - [Saul Romanviggo](https://www.facebook.com/marketplace/profile/100092834417781) — 1 publicaciones
 - [Saul Sandoval](https://www.facebook.com/marketplace/profile/100002207614834) — 1 publicaciones
 - [Saúl Plata](https://www.facebook.com/marketplace/profile/100002324416812) — 1 publicaciones
@@ -1160,6 +1170,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Siluet Slim](https://www.facebook.com/marketplace/profile/61578108706357) — 1 publicaciones
 - [Sinuhe CM](https://www.facebook.com/marketplace/profile/100003504426112) — 1 publicaciones
 - [Sofia Ram](https://www.facebook.com/marketplace/profile/61578339055261) — 1 publicaciones
+- [Sol Gutiérrez](https://www.facebook.com/marketplace/profile/61553497591662) — 1 publicaciones
 - [Soto J Alv](https://www.facebook.com/marketplace/profile/100011437093516) — 1 publicaciones
 - [Sotto Juanon](https://www.facebook.com/marketplace/profile/100001494227788) — 1 publicaciones
 - [Sportclothing LM](https://www.facebook.com/marketplace/profile/61564774321865) — 1 publicaciones
@@ -1189,6 +1200,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Ventas Gustavo](https://www.facebook.com/marketplace/profile/100006859452395) — 1 publicaciones
 - [Verduras Power](https://www.facebook.com/marketplace/profile/100030884730382) — 1 publicaciones
 - [Victor Almaraz](https://www.facebook.com/marketplace/profile/61570027910292) — 1 publicaciones
+- [Victor Apodaca](https://www.facebook.com/marketplace/profile/628243784) — 1 publicaciones
 - [Victor Ciax](https://www.facebook.com/marketplace/profile/100063832595001) — 1 publicaciones
 - [Victor Dejesus](https://www.facebook.com/marketplace/profile/61572258155660) — 1 publicaciones
 - [Victor Echevarria](https://www.facebook.com/marketplace/profile/100052059224214) — 1 publicaciones
@@ -1232,6 +1244,7 @@ Total: 1237 vendedores, 2205 anuncios con vendedor identificado (3 anuncios de l
 - [Yunia Bañuelos](https://www.facebook.com/marketplace/profile/100000785376318) — 1 publicaciones
 - [Yunibia Solis Yiyita](https://www.facebook.com/marketplace/profile/100003568165510) — 1 publicaciones
 - [Yunive Gastelum](https://www.facebook.com/marketplace/profile/100015068897315) — 1 publicaciones
+- [Yuri Corrales](https://www.facebook.com/marketplace/profile/100009291334105) — 1 publicaciones
 - [Zahamar EA](https://www.facebook.com/marketplace/profile/100006292714303) — 1 publicaciones
 - [Zaid Sebastián](https://www.facebook.com/marketplace/profile/100010181237155) — 1 publicaciones
 - [Zamver Zamver](https://www.facebook.com/marketplace/profile/100004525335955) — 1 publicaciones

@@ -55,6 +55,7 @@ Total: 151 anuncios disponibles.
 - 2026-07-27 15:32 — [Cargador para consola Nintendo](https://www.facebook.com/marketplace/item/2589144904871344) — $250 — Vendedor: Ivan Lopez
 - 2026-06-20 09:26 — [Nuevos KZ In-Ear para Gaming solo $250](https://www.facebook.com/marketplace/item/1576613974139934) — $250 — Vendedor: Lilia Vazquez
 - 2026-06-19 23:14 — [Nuevo KZ Gale - Auriculares HiFi In-Ear para Gaming](https://www.facebook.com/marketplace/item/1528078338942562) — $250 — Vendedor: Lilia Vazquez
+- 2026-11-26 17:18 — [Control Arcade sin palanca LEER BIEN DESCRIPCIÓN PARA MÁS DETALLES](https://www.facebook.com/marketplace/item/1684169569763317) — $300 — Vendedor: Alan Briceno
 - 2026-11-25 22:07 — [Control Xbox (Sin RB y LB)](https://www.facebook.com/marketplace/item/1250307577326568) — $300 — Vendedor: Pedro Soto
 - 2026-11-23 11:33 — [Bateria Recargable para control Xbox X|S](https://www.facebook.com/marketplace/item/1468363385498744) — $300 — Vendedor: Jose Bojorquez
 - 2026-11-20 18:40 — [Control 🎮 MOBILE 🎮](https://www.facebook.com/marketplace/item/1656130732622954) — $300 — Vendedor: Johan Leal
@@ -73,6 +74,7 @@ Total: 151 anuncios disponibles.
 - 2026-10-31 11:24 — [Controles para consolas](https://www.facebook.com/marketplace/item/1521016003190029) — $399 — Vendedor: Jesus Cota
 - 2026-08-30 14:03 — [Controles PC , nintendo switch, celular](https://www.facebook.com/marketplace/item/931314909438191) — $399 — Vendedor: Electronicajr Mochis
 - 2026-08-30 13:56 — [Control nintendo switch , PC , celular Android y iPhone](https://www.facebook.com/marketplace/item/2765987477149976) — $399 — Vendedor: Electronicajr Mochis
+- 2026-07-15 13:50 — [Control de juegos Bluetooth para celular Android/IOS](https://www.facebook.com/marketplace/item/1348987123409236) — $399 — Vendedor: Jesus Vega Mendoza
 - 2026-11-17 20:42 — [Control de Xbox](https://www.facebook.com/marketplace/item/3776954765787496) — $400 — Vendedor: Alvarito Barraza
 - 2026-11-16 08:44 — [Control para SWITCH 1 y 2 o PC](https://www.facebook.com/marketplace/item/3037491639945236) — $400 — Vendedor: Elioth Perez
 - 2026-11-12 07:59 — [Estuche para control de xbox élite](https://www.facebook.com/marketplace/item/2115305829858638) — $400 — Vendedor: Edgar Jamil Galaviz
@@ -98,8 +100,6 @@ Total: 151 anuncios disponibles.
 - 2026-07-30 10:41 — [Controles para videojuegos](https://www.facebook.com/marketplace/item/2051342138821110) — $500 — Vendedor: Paula Valenzuela
 - 2026-07-28 17:12 — [Control GameSir SWITCH PC ANDROID IOS](https://www.facebook.com/marketplace/item/2886639271729418) — $500 — Vendedor: Buena Vida
 - 2026-06-06 14:44 — [Audífonos Bluetooth KZ CAROL PRO LM](https://www.facebook.com/marketplace/item/2854810871523987) — $500 — Vendedor: Beto LM
-- 2026-11-18 22:01 — [Vendo control gamesir kaleid flux](https://www.facebook.com/marketplace/item/1517075683594370) — $550 — Vendedor: Pery Lopez
-- 2026-11-18 21:56 — [Vendo control gamesir kaleid flux](https://www.facebook.com/marketplace/item/1152914637212523) — $550 — Vendedor: Pedro Carrazco
 - 2026-11-01 15:33 — [8bitdo](https://www.facebook.com/marketplace/item/1833935207753499) — $550 — Vendedor: Rafael Aguilar
 - 2026-10-22 23:47 — [Control para Xbox, pc, Android](https://www.facebook.com/marketplace/item/1113754024828411) — $550 — Vendedor: Jairo Ochoa
 - 2026-10-17 15:29 — [Control de xbox](https://www.facebook.com/marketplace/item/1597942745143538) — $550 — Vendedor: Sesilio Cesar

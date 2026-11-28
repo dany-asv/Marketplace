@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 128 anuncios disponibles.
+Total: 129 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -85,6 +85,7 @@ Total: 128 anuncios disponibles.
 - 2026-08-10 15:18 — [Ps4](https://www.facebook.com/marketplace/item/1875729600499668) — $2.800 — Vendedor: Ernesto Fontes
 - 2026-02-27 10:41 — [Ps4 pro](https://www.facebook.com/marketplace/item/1249279214013686) — $2.800 — Vendedor: Cinthya Olguin
 - 2026-10-06 14:30 — [PlayStation 4 slim 1TB /2 controles/4 juegos](https://www.facebook.com/marketplace/item/1639322484374470) — $2.850 — Vendedor: Jorge Armenta Almeida
+- 2026-11-13 19:26 — [PLAYSTATION 4 PRO (MAGICA/CHIPEADA) [Vendo o Cambio]](https://www.facebook.com/marketplace/item/1177569301264963) — $2.900 — Vendedor: Leonardo Vazquez
 - 2026-11-08 10:31 — [PlayStation 4 PS4 Slim 1T + Control + 2 juegos](https://www.facebook.com/marketplace/item/1122866130112043) — $2.900 — Vendedor: Mónica LV
 - 2026-10-23 19:10 — [en venta playstation 4 edición limitada](https://www.facebook.com/marketplace/item/1846350353224172) — $2.900 — Vendedor: Siito Ck
 - 2026-09-28 21:48 — [Play Station 4](https://www.facebook.com/marketplace/item/1796968591615701) — $2.900 — Vendedor: Enrique Montoya

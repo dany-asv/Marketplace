@@ -53,7 +53,6 @@ Total: 265 anuncios disponibles.
 - 2026-08-04 11:50 — [Juego para nintendo switch barato](https://www.facebook.com/marketplace/item/1312614357612432) — $111 — Vendedor: Chappy Chappy
 - 2026-03-18 20:23 — [Juego Mario + Rabbids para Nintendo SWITCH 1,2](https://www.facebook.com/marketplace/item/2273773806479903) — $123 — Vendedor: Berenays Luque
 - 2026-03-02 12:32 — [Juegos de Nintendo switch](https://www.facebook.com/marketplace/item/1228216336175686) — $123 — Vendedor: Cinthya Olguin
-- 2026-11-26 01:53 — [Nintendo switch caja](https://www.facebook.com/marketplace/item/2648708602267408) — $200 — Vendedor: Francisco Javier Leyva Duran
 - 2026-11-25 01:59 — [Juego De Lego Para La Nintendo Switch](https://www.facebook.com/marketplace/item/2151999975402603) — $200 — Vendedor: Juan Espinoza
 - 2026-11-13 12:39 — [Dragon quest teasures Nintendo switch](https://www.facebook.com/marketplace/item/3037086919980228) — $200 — Vendedor: Iram A. Payan
 - 2025-12-23 11:47 — [- HUMAN FALL FLAT](https://www.facebook.com/marketplace/item/1412438200297784) — $200 — Vendedor: Víctor Iván Araujo
@@ -187,6 +186,7 @@ Total: 265 anuncios disponibles.
 - 2026-07-26 17:27 — [Juegos switch 650 cada uno](https://www.facebook.com/marketplace/item/1543523994169947) — $650 — Vendedor: Antonio Lopez
 - 2026-06-01 10:12 — [Juegos baratos para switch 650 cada uno](https://www.facebook.com/marketplace/item/1711947366671449) — $650 — Vendedor: Antonio Lopez
 - 2026-04-24 13:07 — [Juegos Nintendo Swich](https://www.facebook.com/marketplace/item/1332308562078399) — $650 — Vendedor: Angel Navarrete
+- 2026-11-27 13:57 — [Juegos de nintendo switch](https://www.facebook.com/marketplace/item/1783479549412527) — $700 — Vendedor: Carlos Miranda
 - 2026-11-09 11:38 — [Juegos nintendo switch](https://www.facebook.com/marketplace/item/2282702859247683) — $700 — Vendedor: Sebastián H Vidales
 - 2026-11-01 19:42 — [Mario Kart 8 Deluxe](https://www.facebook.com/marketplace/item/1115096998014298) — $700 — Vendedor: Diego LV
 - 2026-10-18 13:40 — [Mario Kart 8deluxe](https://www.facebook.com/marketplace/item/1443474684372719) — $700 — Vendedor: Robles Jazive
