@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 156 anuncios disponibles.
+Total: 165 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -70,6 +70,7 @@ Total: 156 anuncios disponibles.
 - 2026-07-09 11:35 — [chipeo psp y pongo juegos de diferentes consolas (también de switch)](https://www.facebook.com/marketplace/item/2090132611586269) — $300 — Vendedor: Adrian Corrales Vega
 - 2026-10-27 07:55 — [Mákina con muchos juegos clásicos y modernos..miles..$3500 tel.6681993508](https://www.facebook.com/marketplace/item/1584985079561237) — $350 — Vendedor: Daniel López
 - 2026-06-21 10:14 — [Consola arcade con 21 juegos, nuevo.](https://www.facebook.com/marketplace/item/981602491339807) — $450 — Vendedor: José Miguel
+- 2026-11-25 14:10 — [🚨🔥 ¡78,000 JUEGOS! 🔥🚨 Tablero Arcade Nuevo Con Luces LED ¡Garantía En Caja!](https://www.facebook.com/marketplace/item/1793315498593110) — $499 — Vendedor: Jose Flores
 - 2026-11-23 22:10 — [Venta de videojuegos Game stick incluye memoria y controles inalámbricos](https://www.facebook.com/marketplace/item/1139424605399012) — $500 — Vendedor: Dayanna Fuentes Lara
 - 2026-11-23 20:09 — [🎮 Consola Gamestick m8 (20,000 juegos)](https://www.facebook.com/marketplace/item/2349273742300705) — $500 — Vendedor: Antonio Vazquez
 - 2026-11-04 16:30 — [Venta de videojuegos Game stick más de 10mil juegos retro](https://www.facebook.com/marketplace/item/1439119825077545) — $500 — Vendedor: Oscar Ivan Aguilar Arredondo
@@ -81,6 +82,7 @@ Total: 156 anuncios disponibles.
 - 2026-10-07 15:15 — [Videojuegos 🎮🎮](https://www.facebook.com/marketplace/item/1131792462760854) — $500 — Vendedor: Dayanna Fuentes Lara
 - 2026-10-03 20:18 — [2+xbox](https://www.facebook.com/marketplace/item/2484481448709884) — $500 — Vendedor: Asis Romaas
 - 2026-08-10 15:53 — [🎮CONSOLA GAMESTICK 4K, 2 MANDOS INALAMBRICOS, 20000 JUEGOS🎮](https://www.facebook.com/marketplace/item/977985645264954) — $500 — Vendedor: Ashly Shyadani
+- 2026-07-20 00:56 — [Venta de videojuegos incluye más de 20 mil juegos 2 controles inalambricos 🎮🎮 memoria de 64 GB](https://www.facebook.com/marketplace/item/1395954089046023) — $500 — Vendedor: Oscar Ivan Aguilar Arredondo
 - 2026-11-22 20:32 — [🎮 Consola Gamestick M15, 20000 juegos 🎮](https://www.facebook.com/marketplace/item/2349480069148819) — $550 — Vendedor: Antonio Vazquez
 - 2026-11-10 16:34 — [Videojuegos 🎮🎮 Nuevos Disponibles](https://www.facebook.com/marketplace/item/4551287355140693) — $550 — Vendedor: Dayanna Fuentes Lara
 - 2026-10-07 08:37 — [Game stick 2 🎮🎮](https://www.facebook.com/marketplace/item/1577052357491268) — $550 — Vendedor: Jazmin Fuentes
@@ -92,8 +94,12 @@ Total: 156 anuncios disponibles.
 - 2026-11-10 14:07 — [Consola M15 Pro 4K +20000 Juegos](https://www.facebook.com/marketplace/item/2671169333355846) — $650 — Vendedor: Charly Galaviz
 - 2026-11-10 11:42 — [Consola M14 Pro 4K +20000 Juegos](https://www.facebook.com/marketplace/item/2179267716185712) — $650 — Vendedor: Charly J Acosta
 - 2026-10-25 22:20 — [Consola de videojuegos X9 para niños, pantalla de 5.5", más de 5 mil juegos y multimedia](https://www.facebook.com/marketplace/item/1776038363513362) — $650 — Vendedor: Angel SG
+- 2026-11-28 12:51 — [Consola retro flash back llena de juegos](https://www.facebook.com/marketplace/item/29179701078361067) — $666 — Vendedor: Chappy Chappy
 - 2026-10-06 13:51 — [Consola K36 64gb, 17 mil juegos, NINTENDO, NDS, N64, PLAYSTATION, PSP, NEO GEO, CAPCOM, GBA Y MAS](https://www.facebook.com/marketplace/item/1769355634349726) — $699 — Vendedor: Angel SG
 - 2026-10-18 07:29 — [Se vende videojuego portátil más de 2000 juegos](https://www.facebook.com/marketplace/item/1411826867219885) — $700 — Vendedor: Erubiel Garcia Parra
+- 2026-11-25 14:46 — [🔴REMATO TABLERO ARCADE🔴NAVIDAD MAGICA 78 MIL JUEGOS✅️TOTALMENTE NJEVOS CON 3 MESES GARANTIA‼️🏡🛵](https://www.facebook.com/marketplace/item/1139297395557834) — $799 — Vendedor: Jose Flores
+- 2026-11-27 06:41 — [Xbox](https://www.facebook.com/marketplace/item/1137794522558957) — $800 — Vendedor: Ivan Urias
+- 2026-11-27 06:39 — [Xbox](https://www.facebook.com/marketplace/item/1722235316097592) — $800 — Vendedor: Ivan Bojorquez
 - 2026-06-24 13:30 — [Xbox plus](https://www.facebook.com/marketplace/item/1555927689549495) — $800 — Vendedor: Ders Rsde
 - 2026-11-26 23:38 — [🎮 Retro X12 | Mario🍄‍🟫 KOF, Street Fighter🥊🥋 y más🎪🚀envío a domicilio🛵🏡 3 Meses de garantía](https://www.facebook.com/marketplace/item/965332659774402) — $900 — Vendedor: Paola Zepeda
 - 2026-11-15 16:32 — [♦️CONSOLA🕹R36S♦️👾15 MIL JUEGOS TOP‼️VIDEOJUEGOS ARCADE Y DESTACADOS✅️NINTENDO ❗️🏡🛵💨](https://www.facebook.com/marketplace/item/1432057545578922) — $950 — Vendedor: Eduardo Llamas
@@ -152,6 +158,7 @@ Total: 156 anuncios disponibles.
 - 2026-06-30 09:11 — [Consola Xbox C/Controles](https://www.facebook.com/marketplace/item/1014939507565770) — $2.500 — Vendedor: Montesito Empeños
 - 2026-08-18 14:35 — [Xbox](https://www.facebook.com/marketplace/item/1993012311399597) — $3.500 — Vendedor: Miriam Lizarraga
 - 2026-02-17 12:03 — [Xbox one fat y ps4](https://www.facebook.com/marketplace/item/1968159517448551) — $3.500 — Vendedor: Alan Figueroa
+- 2026-11-28 00:18 — [Remate pc gamer juegos ligeros](https://www.facebook.com/marketplace/item/1349322070586299) — $4.400 — Vendedor: Martin B. González
 - 2026-10-13 00:45 — [Sega cdx](https://www.facebook.com/marketplace/item/1721243378942564) — $4.500 — Vendedor: Jose Ramon Gonzalez Rivera
 - 2026-02-19 17:48 — [en venta](https://www.facebook.com/marketplace/item/2670565656632331) — $5.000 — Vendedor: Daniel Navarro
 - 2026-09-01 18:58 — [MÁQUINITAS RETRO 32 PULGADAS GRANDES REMATE DE $ 8500 A ULTIMO PRECIO.$5,500 CADA UNA, 6682585124](https://www.facebook.com/marketplace/item/1564037967980113) — $5.500 — Vendedor: Jorge Enrique Lauren
@@ -162,6 +169,8 @@ Total: 156 anuncios disponibles.
 - 2026-11-05 12:28 — [Asus Rog Ally Z1 Extreme con SteamOS](https://www.facebook.com/marketplace/item/29231060263172063) — $8.000 — Vendedor: Miguel Vinsmoke
 - 2026-10-12 16:31 — [PC GAMER](https://www.facebook.com/marketplace/item/1103375522448272) — $9.000 — Vendedor: Jesus VC
 - 2026-11-08 10:18 — [Pc gamer](https://www.facebook.com/marketplace/item/4599814786962739) — $10.000 — Vendedor: Santiago Corrales Esquer
+- 2026-11-25 19:46 — [PC GAMER COMPLETA + MONITOR 180Hz](https://www.facebook.com/marketplace/item/1444637377753721) — $10.500 — Vendedor: Fernando Sanchez
+- 2026-11-25 22:05 — [Pc gamer completa](https://www.facebook.com/marketplace/item/1802028517574474) — $12.000 — Vendedor: Pepe Veldez
 - 2026-07-22 13:03 — [Computadora gamer ryzen 7 rtx 5060ti gamer y edición renderizado 🔶solo venta🔶](https://www.facebook.com/marketplace/item/1080625824634473) — $28.499 — Vendedor: Saul Hernandez
 - 2026-11-13 08:39 — [Inf.6681162962](https://www.facebook.com/marketplace/item/1548899253765704) — $123.456 — Vendedor: Pablo Altamirano
 - 2025-12-25 11:59 — [Venta PostNavideña 25Dic2025](https://www.facebook.com/marketplace/item/886274910461386) — $5.555.555 — Vendedor: Mi Ge Ru

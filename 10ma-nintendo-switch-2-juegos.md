@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 19 anuncios disponibles.
+Total: 20 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -16,6 +16,7 @@ Total: 19 anuncios disponibles.
 - 2026-11-10 19:01 — [Street figther 6 juego Nintendo switch 2 years 1-2](https://www.facebook.com/marketplace/item/1441329714219484) — $1 — Vendedor: Iram A. Payan
 - 2026-10-31 20:27 — [Switch 2 juegos nuevos Hades 2 Ciber punk pokopia street figther 6 orbitals metroid](https://www.facebook.com/marketplace/item/1812846470034930) — $1 — Vendedor: Iram A. Payan
 - 2026-11-10 07:42 — [Zelda foil Nintendo switch 2](https://www.facebook.com/marketplace/item/1544480564402064) — $50 — Vendedor: Iram A. Payan
+- 2026-11-29 07:44 — [Juegos Switch 2](https://www.facebook.com/marketplace/item/2215462516064455) — $500 — Vendedor: Gerardo Recio
 - 2026-07-23 20:21 — [Pacman switch 2 está en perfectas condiciones](https://www.facebook.com/marketplace/item/872268125621808) — $500 — Vendedor: Antoni Tony
 - 2026-11-01 16:56 — [Vendo o cambio juegos por de switch 2 y 1](https://www.facebook.com/marketplace/item/1556796989800019) — $650 — Vendedor: Jose Rios
 - 2026-08-25 19:55 — [Daemon x machín Nintendo switch 2 , no Mario no Zelda](https://www.facebook.com/marketplace/item/2301118587345865) — $650 — Vendedor: Orlando Alfredo Souza

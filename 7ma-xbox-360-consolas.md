@@ -6,14 +6,14 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 24 anuncios disponibles.
+Total: 26 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
 - 2026-10-22 14:52 — [XBOX 360 PARA PIEZAS](https://www.facebook.com/marketplace/item/2384952625580781) — GRATIS — Vendedor: Mario Ruelas
 - 2026-10-26 23:31 — [Vendo xbox con sus cables y un control no está chipiado](https://www.facebook.com/marketplace/item/1822248852108388) — $500 — Vendedor: Alan Valenzuela
 - 2026-10-25 15:38 — [Consola xbox](https://www.facebook.com/marketplace/item/991728247327616) — $500 — Vendedor: Asis Romaas
-- 2026-11-18 18:47 — [Xbox 360 con un juego](https://www.facebook.com/marketplace/item/1611153690227687) — $900 — Vendedor: Dante Esquer
+- 2026-10-10 20:58 — [Xbox360](https://www.facebook.com/marketplace/item/2078842879418977) — $500 — Vendedor: Oscar Navarrete
 - 2026-11-22 19:12 — [Xbox 360 edición modern warfare 3](https://www.facebook.com/marketplace/item/1126425390307469) — $1.000 — Vendedor: Luis BF
 - 2026-11-11 17:32 — [Xbox 360 slim](https://www.facebook.com/marketplace/item/1704020704613803) — $1.000 — Vendedor: Arturo Ramos
 - 2026-08-11 22:29 — [Xbox 360](https://www.facebook.com/marketplace/item/1063581566537864) — $1.100 — Vendedor: Ernesto Fontes
@@ -28,6 +28,8 @@ Total: 24 anuncios disponibles.
 - 2026-11-06 10:09 — [Xbox 360 con 4 juegos](https://www.facebook.com/marketplace/item/2165838467360363) — $1.600 — Vendedor: Eduardo Infante
 - 2026-11-03 03:04 — [Xbox 360 chipeado](https://www.facebook.com/marketplace/item/802610282947465) — $1.600 — Vendedor: America Ruiz
 - 2026-07-21 14:10 — [XBOX+360](https://www.facebook.com/marketplace/item/1042378982061920) — $1.700 — Vendedor: Ramiro Armenta
+- 2026-11-29 18:44 — [Xbox 360 todos sus cables](https://www.facebook.com/marketplace/item/1161782920023239) — $1.800 — Vendedor: Dylan Santi
+- 2026-11-28 20:13 — [Consola Xbox 360](https://www.facebook.com/marketplace/item/4220469068256432) — $2.000 — Vendedor: Tadeo Mariscal
 - 2026-11-27 16:43 — [Xbox 360 chipeado](https://www.facebook.com/marketplace/item/2054139228483650) — $2.500 — Vendedor: Alejandra Garcia
 - 2026-11-27 08:57 — [Xbox 360](https://www.facebook.com/marketplace/item/1739762244178501) — $2.500 — Vendedor: Yuri Corrales
 - 2026-11-15 17:17 — [Xbox 360 Chipeado](https://www.facebook.com/marketplace/item/1115499034450210) — $2.500 — Vendedor: Angel Almuina

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 24 anuncios disponibles.
+Total: 23 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -14,7 +14,6 @@ Total: 24 anuncios disponibles.
 - 2026-07-29 13:23 — [Juegos para Xbox 360 original de 50 y 100 c/u](https://www.facebook.com/marketplace/item/4401802750136699) — $50 — Vendedor: Stargames Valenzuela
 - 2026-07-14 11:05 — [Juegos Xbox 360 OFERTA ESPECIAL](https://www.facebook.com/marketplace/item/980731861632568) — $70 — Vendedor: Dey GE
 - 2026-08-30 21:04 — [Juegos Para Xbox 360 Retro](https://www.facebook.com/marketplace/item/28618831474469936) — $100 — Vendedor: Alejandra Flores
-- 2026-11-26 18:35 — [Juegos para Xbox 360](https://www.facebook.com/marketplace/item/1759996791729017) — $150 — Vendedor: Diego Sampognia
 - 2026-10-08 12:04 — [JUEGOS XBOX 360](https://www.facebook.com/marketplace/item/28766057249657692) — $150 — Vendedor: Luis Carlos Ayala Miranda
 - 2026-11-27 12:49 — [¡Gears of War Xbox 360!](https://www.facebook.com/marketplace/item/40301841826130366) — $170 — Vendedor: Marmolería Verdugo
 - 2026-11-27 12:43 — [¡Gears of War Xbox 360!](https://www.facebook.com/marketplace/item/1161478172912378) — $170 — Vendedor: Marmoleria Verdugo

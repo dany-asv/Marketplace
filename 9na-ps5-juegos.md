@@ -27,6 +27,7 @@ Total: 41 anuncios disponibles.
 - 2026-11-12 00:23 — [FC2025 PS5](https://www.facebook.com/marketplace/item/1662883065372491) — $500 — Vendedor: Dante Esquer
 - 2026-11-08 21:30 — [Fc24 ps5 nuevo](https://www.facebook.com/marketplace/item/1064257223332785) — $500 — Vendedor: Jose Nose
 - 2026-10-26 17:58 — [Juegos ps5 diferentes precios](https://www.facebook.com/marketplace/item/2130992907521483) — $500 — Vendedor: Antonio Lopez
+- 2026-08-25 13:50 — [Fc 25 para play 5 nuevo](https://www.facebook.com/marketplace/item/2105185070071741) — $500 — Vendedor: Stargames Valenzuela
 - 2026-08-12 21:46 — [Juego de ps5](https://www.facebook.com/marketplace/item/1624486672580272) — $500 — Vendedor: Gris Ochoa Miranda
 - 2026-08-11 21:49 — [Discos de PlayStation 5](https://www.facebook.com/marketplace/item/1021185537191836) — $500 — Vendedor: Johana Sotelo
 - 2026-07-08 21:40 — [🎮"UFC 5 (PS5) o Cambio "🎮 leer descripción.....](https://www.facebook.com/marketplace/item/1674624370288619) — $500 — Vendedor: Jose Luis Bravo
@@ -35,7 +36,6 @@ Total: 41 anuncios disponibles.
 - 2026-07-25 17:44 — [Call of Duty Black Ops 6 para Ps5 Nuevo Barato 🔥🎮 Playstation 5](https://www.facebook.com/marketplace/item/1048879148096607) — $599 — Vendedor: Jose Manuel Lopez
 - 2026-11-27 20:07 — [Fifa 2026 ps5](https://www.facebook.com/marketplace/item/1695959755225362) — $600 — Vendedor: Carlos Acosta Palomarez
 - 2026-11-17 09:19 — [Gran Turismo 7 y Astro Bot PS5 - Códigos de descarga](https://www.facebook.com/marketplace/item/1667846451391737) — $600 — Vendedor: Eduardo Alarcon
-- 2026-10-11 12:03 — [Sillent hill Townfall PS5](https://www.facebook.com/marketplace/item/1115472197556304) — $600 — Vendedor: Roberto Ortega
 - 2026-10-03 19:27 — [Juegos de playstation 5 ps5](https://www.facebook.com/marketplace/item/2166624194267260) — $600 — Vendedor: Jesus Antonio Gonzalez Alvarez
 - 2026-11-15 11:40 — [Juegos PS5](https://www.facebook.com/marketplace/item/1141286178871583) — $650 — Vendedor: Edel Muñoz Combs
 - 2026-11-23 21:19 — [FIFA 26 PS5](https://www.facebook.com/marketplace/item/1896075301747261) — $700 — Vendedor: Viviana Quintero

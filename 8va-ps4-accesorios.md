@@ -17,11 +17,11 @@ Total: 16 anuncios disponibles.
 - 2026-05-19 19:59 — [Videojuegos para ps4/venta/cambio por control en buen estado](https://www.facebook.com/marketplace/item/854196450437974) — $300 — Vendedor: Francisco Ct
 - 2026-11-19 09:48 — [Control PS4](https://www.facebook.com/marketplace/item/1874630527238810) — $350 — Vendedor: Lalo Almada
 - 2026-11-11 02:21 — [Controles inalambricos para Playstation4](https://www.facebook.com/marketplace/item/1167456929275365) — $400 — Vendedor: Miguel Lozano
-- 2026-10-23 09:50 — [Control ps4](https://www.facebook.com/marketplace/item/1732290314529767) — $449 — Vendedor: Jesus Cota
 - 2026-11-19 11:01 — [Cargador control PS4](https://www.facebook.com/marketplace/item/972103155622225) — $500 — Vendedor: Oscar Acosta
 - 2026-11-05 19:27 — [Control ps4](https://www.facebook.com/marketplace/item/29251037347853144) — $500 — Vendedor: Carlos Orduño
 - 2026-11-02 10:25 — [Base Enfriadora y Cargador de Controles DOBE para PS4 / Slim / Pro](https://www.facebook.com/marketplace/item/1430520839295160) — $500 — Vendedor: Gustavo A. Araujo Bleizeffer
 - 2026-10-14 17:14 — [Controles de ps4](https://www.facebook.com/marketplace/item/4062297833902249) — $500 — Vendedor: Israel Arellanes Flores
+- 2026-09-18 15:41 — [Base Enfriadora y Cargador de Controles DOBE para PS4 / Slim / Pro](https://www.facebook.com/marketplace/item/1314700257275629) — $500 — Vendedor: Gustavo A. Araujo Bleizeffer
 - 2026-10-05 10:17 — [fifia 2022 y mando de ps4 cambio o vendo](https://www.facebook.com/marketplace/item/1029803073447350) — $600 — Vendedor: Israel Arellanes Flores
 - 2026-07-18 16:13 — [Joysticks PS4](https://www.facebook.com/marketplace/item/1500718491359561) — $600 — Vendedor: Ulises Valenzuela Ochoa
 - 2026-11-09 10:58 — [Control ps4 original](https://www.facebook.com/marketplace/item/1007004928427751) — $700 — Vendedor: Luis Rey

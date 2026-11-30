@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 10 anuncios disponibles.
+Total: 11 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -17,6 +17,7 @@ Total: 10 anuncios disponibles.
 - 2026-08-05 13:05 — [Adaptador micro sd para psp](https://www.facebook.com/marketplace/item/1137326385520989) — $120 — Vendedor: Stargames Valenzuela
 - 2026-07-08 21:45 — [Cargador psp slim y fat](https://www.facebook.com/marketplace/item/2095209771433203) — $150 — Vendedor: Alma Valdez
 - 2026-09-17 21:23 — [Batería psp Slim](https://www.facebook.com/marketplace/item/1087246167216395) — $250 — Vendedor: Alma Valdez
+- 2026-06-17 05:36 — [Batería para PSP modelos 2000 y 3000](https://www.facebook.com/marketplace/item/1725922731929330) — $280 — Vendedor: Plays Hacks
 - 2026-05-29 19:56 — [Bateria psp](https://www.facebook.com/marketplace/item/977717168317116) — $290 — Vendedor: Alma Valdez
 - 2026-08-23 09:22 — [MINI SISTEMA DE SONIDO LOGIC 3 PSP](https://www.facebook.com/marketplace/item/1413288464234700) — $400 — Vendedor: Montesito Indep
 - 2026-09-02 01:00 — [Memoria Para Psp con Micro Sd de 32gb con 25 a 30 juegos de psp](https://www.facebook.com/marketplace/item/1099210565794602) — $450 — Vendedor: Ana Julia Ahumada

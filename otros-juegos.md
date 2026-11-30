@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 209 anuncios disponibles.
+Total: 208 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -165,7 +165,6 @@ Total: 209 anuncios disponibles.
 - 2026-07-07 22:01 — [Juego PlayStation Call of Duty WW2](https://www.facebook.com/marketplace/item/1990993595116282) — $700 — Vendedor: Semilla Césped Bermuda Pasto
 - 2026-07-07 21:59 — [Juego PlayStation Spiderman Miles Morales](https://www.facebook.com/marketplace/item/3128693940673835) — $700 — Vendedor: Semilla Césped Bermuda Pasto
 - 2026-07-07 21:54 — [Juego PlayStation MineCraft Edición Especial](https://www.facebook.com/marketplace/item/1006672368829737) — $700 — Vendedor: Semilla Césped Bermuda Pasto
-- 2026-07-02 16:57 — [God of War Ragnarök (con código de armadura)](https://www.facebook.com/marketplace/item/2121660778396649) — $700 — Vendedor: Jesus VC
 - 2026-06-22 20:17 — [Luigis mansión 3](https://www.facebook.com/marketplace/item/27242296318769031) — $700 — Vendedor: Bianey Alejandra Muñoz Herrera
 - 2026-06-22 15:17 — [Cambio pokemon violet por super smash bros](https://www.facebook.com/marketplace/item/1306163944831031) — $700 — Vendedor: Jose Villegas
 - 2026-04-16 20:16 — [Métroid , Zelda ,no Mario no Pokémon](https://www.facebook.com/marketplace/item/1262453598880728) — $700 — Vendedor: Orlando Alfredo Souza

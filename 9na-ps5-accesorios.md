@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 48 anuncios disponibles.
+Total: 49 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -28,6 +28,7 @@ Total: 48 anuncios disponibles.
 - 2026-11-02 11:46 — [Enfriador y cargado de ps5](https://www.facebook.com/marketplace/item/1656019812825880) — $600 — Vendedor: Manuel Ochoa
 - 2026-05-25 13:47 — [control play 5 en buen estado](https://www.facebook.com/marketplace/item/852512740690051) — $600 — Vendedor: Marelly Yalita
 - 2026-10-19 18:48 — [Base de Carga Rápida Original para Dualsense, Ps5](https://www.facebook.com/marketplace/item/1081749371345142) — $699 — Vendedor: Charo Buelna
+- 2026-11-29 13:12 — [Control ps5](https://www.facebook.com/marketplace/item/1942596950446161) — $700 — Vendedor: Guy Miranda
 - 2026-11-24 22:47 — [Control de PS5](https://www.facebook.com/marketplace/item/2349767082448359) — $750 — Vendedor: Eleazar Iribe Valdes
 - 2026-11-27 17:36 — [Control PS5](https://www.facebook.com/marketplace/item/2118636875518666) — $800 — Vendedor: Sol Gutiérrez
 - 2026-11-23 13:54 — [HDMI play station 5](https://www.facebook.com/marketplace/item/1189703020408871) — $800 — Vendedor: Yonoki Joestar

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 10 anuncios disponibles.
+Total: 11 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -18,5 +18,6 @@ Total: 10 anuncios disponibles.
 - 2026-10-06 06:42 — [Se vende 2 PSP 1700 por los 2](https://www.facebook.com/marketplace/item/843689805493547) — $1.700 — Vendedor: Efren Si
 - 2026-10-30 15:25 — [Psp 3000💥](https://www.facebook.com/marketplace/item/1618295946436535) — $1.900 — Vendedor: Saul Romanviggo
 - 2026-11-19 12:24 — [Psp Go](https://www.facebook.com/marketplace/item/29156378854027537) — $2.000 — Vendedor: Aldair Villa
+- 2026-11-28 12:01 — [Psp Go](https://www.facebook.com/marketplace/item/1462419791983604) — $2.400 — Vendedor: Aldair Villa
 - 2026-07-17 18:09 — [PSP BLOSS PINK MEMORIA 128 GB](https://www.facebook.com/marketplace/item/1593375702304770) — $3.100 — Vendedor: Francisco Walker
 - 2026-01-01 23:34 — [Psp 4 slim](https://www.facebook.com/marketplace/item/722971860533378) — $4.200 — Vendedor: Jose Garcia

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 138 anuncios disponibles.
+Total: 134 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -53,9 +53,6 @@ Total: 138 anuncios disponibles.
 - 2026-09-04 23:07 — [Asaasins credd orings](https://www.facebook.com/marketplace/item/1630370878684729) — $200 — Vendedor: Ivan Aguero
 - 2026-08-19 18:04 — [Juegos de play4](https://www.facebook.com/marketplace/item/1066316089147605) — $200 — Vendedor: Tadeo Borq
 - 2026-07-27 13:46 — [Dragon ball fighterz ps4](https://www.facebook.com/marketplace/item/979519035132389) — $200 — Vendedor: Luis Javier Valenzuela
-- 2026-07-27 13:40 — [Dragon ball xenoverse 2 ps4](https://www.facebook.com/marketplace/item/1686231562607755) — $200 — Vendedor: Luis Javier Valenzuela
-- 2026-07-27 13:39 — [Dissidia NT ps4](https://www.facebook.com/marketplace/item/1068399376126405) — $200 — Vendedor: Luis Javier Valenzuela
-- 2026-07-27 13:38 — [God eater 2 ps4](https://www.facebook.com/marketplace/item/1010160758498099) — $200 — Vendedor: Luis Javier Valenzuela
 - 2026-06-14 15:12 — [Subnautica below Zero ps4/5](https://www.facebook.com/marketplace/item/1721054665584817) — $200 — Vendedor: David Lopez
 - 2026-06-03 01:37 — [Juegos de ps4 se van en 200 cada uno](https://www.facebook.com/marketplace/item/2035066090414626) — $200 — Vendedor: Antonio Lopez
 - 2026-06-01 10:12 — [Juegos ps4 diferentes precios desde 200 hasta 350](https://www.facebook.com/marketplace/item/1316980433207427) — $200 — Vendedor: Antonio Lopez
@@ -89,7 +86,6 @@ Total: 138 anuncios disponibles.
 - 2026-08-24 12:20 — [Juegos ps4](https://www.facebook.com/marketplace/item/1679870486439860) — $300 — Vendedor: Jesus Cuevas
 - 2026-08-19 18:15 — [Juego play 4](https://www.facebook.com/marketplace/item/1032813219535030) — $300 — Vendedor: Tadeo Borq
 - 2026-08-18 16:09 — [FIFA 19 PARA PS4](https://www.facebook.com/marketplace/item/1884408475853425) — $300 — Vendedor: Fernando Quintero
-- 2026-07-27 13:48 — [Tales of arise ps4](https://www.facebook.com/marketplace/item/1315980677190672) — $300 — Vendedor: Luis Javier Valenzuela
 - 2026-07-27 13:37 — [Megaman battle network legacy collection ps4](https://www.facebook.com/marketplace/item/1049598010980912) — $300 — Vendedor: Luis Javier Valenzuela
 - 2026-07-26 04:19 — [Juego+ps4](https://www.facebook.com/marketplace/item/1750194595978021) — $300 — Vendedor: Luis Lopez
 - 2026-07-14 14:27 — [Star wars jedi Fallen Order](https://www.facebook.com/marketplace/item/1031125246547786) — $300 — Vendedor: Eduardo Infante
