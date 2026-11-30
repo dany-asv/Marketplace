@@ -7,7 +7,7 @@ Lista completa de anuncios disponibles de videojuegos en Facebook Marketplace, L
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 - Vendedores ordenados por número de publicaciones: [vendedores.md](vendedores.md).
 
-Total: 2254 anuncios disponibles.
+Total: 2252 anuncios disponibles.
 
 ## Anuncios por plataforma
 
@@ -104,7 +104,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
       - [Lite](9na-nintendo-switch-lite-consolas.md) — 39 anuncios
       - [Normal](9na-nintendo-switch-normal-consolas.md) — 152 anuncios
       - [Customs](9na-nintendo-switch-customs-consolas.md) — 42 anuncios
-    - [Juegos](9na-nintendo-switch-juegos.md) — 261 anuncios
+    - [Juegos](9na-nintendo-switch-juegos.md) — 260 anuncios
     - [Accesorios](9na-nintendo-switch-accesorios.md) — 83 anuncios
   - PlayStation 5 (PS5):
     - [Consolas](9na-ps5-consolas.md) — 24 anuncios
@@ -113,7 +113,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
   - Xbox Series X/S:
     - [Consolas](9na-xbox-series-consolas.md) — 64 anuncios
     - [Juegos](9na-xbox-series-juegos.md) — 3 anuncios
-    - [Accesorios](9na-xbox-series-accesorios.md) — 18 anuncios
+    - [Accesorios](9na-xbox-series-accesorios.md) — 17 anuncios
 - 10ma generación:
   - Nintendo Switch 2:
     - [Consolas](10ma-nintendo-switch-2-consolas.md) — 25 anuncios
@@ -144,7 +144,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-29 10:09 — [Nintendo Switch OLED con juegos](https://www.facebook.com/marketplace/item/1471433281051967) — $8.450 — Usado - Como nuevo — Los Mochis — Vendedor: Linda Marianni
 - 2026-11-29 07:44 — [Juegos Switch 2](https://www.facebook.com/marketplace/item/2215462516064455) — $500 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Gerardo Recio
 - 2026-11-29 03:59 — [Vendo Nintendo switch con juegos](https://www.facebook.com/marketplace/item/2742537359515858) — $4.000 — Usado - Como nuevo — Los Mochis — Vendedor: Daniel Mendoza
-- 2026-11-29 00:13 — [Control Xbox series azul](https://www.facebook.com/marketplace/item/1462896099300916) — $500 — Usado - Como nuevo — Los Mochis — Vendedor: Angel Antonio
 - 2026-11-28 22:13 — [Nintendo swicht 1](https://www.facebook.com/marketplace/item/1868158537525692) — $2.800 — Usado - Buen estado — Los Mochis — Vendedor: Jose Alfredo
 - 2026-11-28 21:46 — [Xbox Series S](https://www.facebook.com/marketplace/item/1691305629113685) — $6.000 — Nuevo — Los Mochis — Vendedor: Roman Mora
 - 2026-11-28 21:39 — [Volante logitech g920](https://www.facebook.com/marketplace/item/2732044500584953) — $5.500 — Usado - Como nuevo — Los Mochis — Vendedor: Nadia Limon
@@ -162,7 +161,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-28 10:40 — [Nintendo switch](https://www.facebook.com/marketplace/item/1850412179231411) — $3.300 — Usado - Buen estado — Los Mochis — Vendedor: Jaime Hernandez
 - 2026-11-28 10:37 — [$4,900 NUEVO Nintendo Swicth OLED + Smb Wonder + 3M Nso](https://www.facebook.com/marketplace/item/1795211352266583) — $4.900 — Nuevo — Los Mochis — Vendedor: HcJr Rivera
 - 2026-11-28 09:49 — [¡Consola Xbox One!](https://www.facebook.com/marketplace/item/2715078745596244) — $1.600 — Usado - Buen estado — Los Mochis — Vendedor: Marmoleria Verdugo
-- 2026-11-28 08:41 — [Pokémon Diamante Brillante Nintendo Switch ( A tratar)](https://www.facebook.com/marketplace/item/1147846861467519) — $650 — Usado - Como nuevo — Los Mochis — Vendedor: Alfonso Sañudo
 - 2026-11-28 00:18 — [Remate pc gamer juegos ligeros](https://www.facebook.com/marketplace/item/1349322070586299) — $4.400 — Usado - Buen estado — Los Mochis — Vendedor: Martin B. González
 - 2026-11-27 23:46 — [Tabla para diversos juegos de nintendo wii](https://www.facebook.com/marketplace/item/1704920978090766) — $500 — Usado - Como nuevo — Los Mochis — Vendedor: Emanuel Aguilar
 - 2026-11-27 23:31 — [Nintendo 3ds xl está en buenas condiciones viene con un estuche de Zelda,cargador original y r4 con](https://www.facebook.com/marketplace/item/1692552192380296) — $3.500 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony

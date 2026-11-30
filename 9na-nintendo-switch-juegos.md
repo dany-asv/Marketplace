@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 261 anuncios disponibles.
+Total: 260 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -169,7 +169,6 @@ Total: 261 anuncios disponibles.
 - 2026-05-07 17:28 — [Videojuego splatoon 2 para Nintendo switch](https://www.facebook.com/marketplace/item/1004877451887327) — $600 — Vendedor: Cesar Garcia
 - 2026-04-19 16:29 — [Juegos de nintendo swich 600 cada uno](https://www.facebook.com/marketplace/item/2242193869917821) — $600 — Vendedor: Lorenia Leon
 - 2026-01-16 18:38 — [Juegos de switch $](https://www.facebook.com/marketplace/item/1559651945373112) — $600 — Vendedor: Carlos Avila
-- 2026-11-28 08:41 — [Pokémon Diamante Brillante Nintendo Switch ( A tratar)](https://www.facebook.com/marketplace/item/1147846861467519) — $650 — Vendedor: Alfonso Sañudo
 - 2026-11-17 15:25 — [Juegos de Nintendo switch 650 cada uno](https://www.facebook.com/marketplace/item/1416353141567187) — $650 — Vendedor: Antoni Tony
 - 2026-11-10 18:56 — [Juegos switch 650 cada uno](https://www.facebook.com/marketplace/item/1652233933301629) — $650 — Vendedor: Antonio Lopez
 - 2026-10-25 23:56 — [Nintendo baratos 600 cada uno](https://www.facebook.com/marketplace/item/2502894996867525) — $650 — Vendedor: Daniela Veg

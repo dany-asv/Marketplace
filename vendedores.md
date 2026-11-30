@@ -3,7 +3,7 @@ Vendedores ordenados de mayor a menor número de publicaciones disponibles de vi
 - El nombre de cada vendedor es una liga a su perfil de Marketplace.
 - La palomita ✓ marca a los vendedores de la Whitelist de Daniel.
 - Los nombres son los que muestra Facebook.
-Total: 1274 vendedores, 2251 anuncios con vendedor identificado (3 anuncios de la lista no tienen vendedor identificado).
+Total: 1272 vendedores, 2249 anuncios con vendedor identificado (3 anuncios de la lista no tienen vendedor identificado).
 ## Vendedores (de mayor a menor número de publicaciones)
 - [Antonio Lopez](https://www.facebook.com/marketplace/profile/100040731070103) — 41 publicaciones ✓
 - [Ivan Lopez](https://www.facebook.com/marketplace/profile/100021428154020) — 33 publicaciones ✓
@@ -380,7 +380,6 @@ Total: 1274 vendedores, 2251 anuncios con vendedor identificado (3 anuncios de l
 - [Alexis Herrera](https://www.facebook.com/marketplace/profile/100010870411630) — 1 publicaciones
 - [Alexis Valdez](https://www.facebook.com/marketplace/profile/100027894241232) — 1 publicaciones
 - [Alfonso Gutierrez](https://www.facebook.com/marketplace/profile/61592344974054) — 1 publicaciones
-- [Alfonso Sañudo](https://www.facebook.com/marketplace/profile/100001122975021) — 1 publicaciones
 - [Alfredo Cota](https://www.facebook.com/marketplace/profile/100070771495141) — 1 publicaciones
 - [Alis Robles](https://www.facebook.com/marketplace/profile/100034448223197) — 1 publicaciones
 - [Allan Acevez](https://www.facebook.com/marketplace/profile/100009306957136) — 1 publicaciones
@@ -411,7 +410,6 @@ Total: 1274 vendedores, 2251 anuncios con vendedor identificado (3 anuncios de l
 - [Andres Mellado](https://www.facebook.com/marketplace/profile/61556882990759) — 1 publicaciones
 - [Andy Rubio](https://www.facebook.com/marketplace/profile/100000989485912) — 1 publicaciones
 - [Angel Almuina](https://www.facebook.com/marketplace/profile/100007128280179) — 1 publicaciones
-- [Angel Antonio](https://www.facebook.com/marketplace/profile/61588623977241) — 1 publicaciones
 - [Angel Corona](https://www.facebook.com/marketplace/profile/100018430142554) — 1 publicaciones
 - [Angel Eduardo](https://www.facebook.com/marketplace/profile/100003906044455) — 1 publicaciones
 - [Angel GI](https://www.facebook.com/marketplace/profile/100071871619970) — 1 publicaciones
