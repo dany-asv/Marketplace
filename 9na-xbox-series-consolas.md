@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 64 anuncios disponibles.
+Total: 63 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -23,7 +23,6 @@ Total: 64 anuncios disponibles.
 - 2026-11-14 08:41 — [Vendo Xbox series s](https://www.facebook.com/marketplace/item/3562438340597082) — $3.000 — Vendedor: Manuel Viz
 - 2026-06-02 18:13 — [XBOX SERIES S DE 512 GB SIN NINGUNA FALLA Y AUDIFONOS GAMER](https://www.facebook.com/marketplace/item/3116837352037833) — $3.500 — Vendedor: Vanessa García Pérez
 - 2026-09-30 15:22 — [Xbox series S](https://www.facebook.com/marketplace/item/1343410297685550) — $3.800 — Vendedor: KA CE
-- 2026-09-14 12:00 — [Xbox Series S 512GB](https://www.facebook.com/marketplace/item/1230274505962796) — $3.800 — Vendedor: Victor Juárez
 - 2026-09-11 16:11 — [Xbox series S](https://www.facebook.com/marketplace/item/982705448192150) — $3.800 — Vendedor: KA CE
 - 2026-08-24 18:56 — [Xbox series S](https://www.facebook.com/marketplace/item/826541263814108) — $3.800 — Vendedor: KA CE
 - 2026-08-19 14:42 — [xbox series s $3800](https://www.facebook.com/marketplace/item/2486954775105828) — $3.800 — Vendedor: Tarará Pappa Tarará

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 83 anuncios disponibles.
+Total: 82 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -37,7 +37,6 @@ Total: 83 anuncios disponibles.
 - 2026-07-23 06:38 — [Funda Viaje Switch/Switch Oled](https://www.facebook.com/marketplace/item/1019935304201385) — $200 — Vendedor: Gerardo Recio
 - 2026-04-17 18:38 — [Estuche Nintendo switch muy buen estado $280](https://www.facebook.com/marketplace/item/1680377603116707) — $200 — Vendedor: Lluvia Gálvez
 - 2025-10-13 19:33 — [Funda para el Nintendo switch 1](https://www.facebook.com/marketplace/item/1387449993384792) — $200 — Vendedor: Cortes Audeves Jose Guadalupe
-- 2026-11-14 12:45 — [Estuche pikachu 3D nintendo switch](https://www.facebook.com/marketplace/item/1530267892274163) — $240 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-07 19:55 — [Estuche grande switch mario edicion](https://www.facebook.com/marketplace/item/990503590184181) — $240 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-07 08:41 — [Estuche pikachu 3D nintendo switch](https://www.facebook.com/marketplace/item/2233742620536631) — $240 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-07 08:41 — [Estuche grande switch blanco](https://www.facebook.com/marketplace/item/1405341581680894) — $250 — Vendedor: Jesus Gilberto Alvarez Vega
@@ -58,6 +57,7 @@ Total: 83 anuncios disponibles.
 - 2026-11-26 01:52 — [Bateria nueva Nintendo switch 1](https://www.facebook.com/marketplace/item/1466489252262815) — $400 — Vendedor: Francisco Javier Leyva Duran
 - 2026-11-11 20:53 — [Estuche Nintendo Switch](https://www.facebook.com/marketplace/item/966784922827906) — $400 — Vendedor: Robles Jazive
 - 2026-09-25 13:22 — [Control Nintendo Switch Mario](https://www.facebook.com/marketplace/item/1117920197232501) — $400 — Vendedor: Ricardo Lopez
+- 2026-08-05 13:05 — [Cargador generico buena calidad para nintendo switch](https://www.facebook.com/marketplace/item/2265034354256527) — $400 — Vendedor: Stargames Valenzuela
 - 2026-07-13 15:43 — [Control nintendo Switch](https://www.facebook.com/marketplace/item/2440017549829342) — $400 — Vendedor: Jorge Trs
 - 2026-06-03 01:37 — [Dock, cargador y grips originales para Nintendo switch, 400 Dock o cargador y 100 los grips](https://www.facebook.com/marketplace/item/26314380001570791) — $400 — Vendedor: Antonio Lopez
 - 2026-08-02 12:23 — [Control para Nintendo switch](https://www.facebook.com/marketplace/item/1605132834564040) — $444 — Vendedor: Chappy Chappy
@@ -86,7 +86,6 @@ Total: 83 anuncios disponibles.
 - 2026-09-06 00:27 — [Joy cons para Nintendo swict](https://www.facebook.com/marketplace/item/1962822177741143) — $1.100 — Vendedor: Karlita Martinez
 - 2026-11-20 10:12 — [Batería para nintendo Switch de larga duración](https://www.facebook.com/marketplace/item/1167472999140887) — $1.250 — Vendedor: Manuel Ochoa
 - 2024-08-05 16:56 — [Control pro Nintendo switch](https://www.facebook.com/marketplace/item/2173331779714464) — $1.400 — Vendedor: Sergio Sandoval'v
-- 2026-11-21 09:08 — [Control gamesir nintendo switch 1 y 2, iPhone, Android, celulares, tablet y pc.](https://www.facebook.com/marketplace/item/1116794358019947) — $1.500 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-03-29 16:02 — [Nintendo Switch Joy-Cons blue and orange](https://www.facebook.com/marketplace/item/2243182649842065) — $1.500 — Vendedor: Misael Garcia
 - 2026-11-21 09:08 — [Gamesir control PC y nintendo switch](https://www.facebook.com/marketplace/item/1136761902541911) — $1.700 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-07 19:55 — [Gamesir control PC y nintendo switch](https://www.facebook.com/marketplace/item/1559326676095449) — $1.700 — Vendedor: Jesus Gilberto Alvarez Vega

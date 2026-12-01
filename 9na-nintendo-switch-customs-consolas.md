@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 42 anuncios disponibles.
+Total: 43 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -35,6 +35,7 @@ Total: 42 anuncios disponibles.
 - 2026-02-18 15:38 — [Switch con magia](https://www.facebook.com/marketplace/item/1869427640382285) — $3.500 — Vendedor: Flaco Donde Estas
 - 2026-09-10 19:00 — [Vendo nintendo switch hack](https://www.facebook.com/marketplace/item/2509919082863406) — $3.700 — Vendedor: Pedro Escalante
 - 2026-07-06 14:15 — [Nintendo Switch Chipeada 128gb](https://www.facebook.com/marketplace/item/1000258752611983) — $3.799 — Vendedor: Martin Navarro Nuñez
+- 2026-11-30 23:33 — [Nintendo switch Liberada 256 gb](https://www.facebook.com/marketplace/item/1114414988298767) — $3.800 — Vendedor: Daniela Trejo
 - 2026-11-29 16:09 — [Nintendo Switch Liberada (256 gb)](https://www.facebook.com/marketplace/item/1463987395931242) — $3.800 — Vendedor: Daniela Trejo
 - 2026-07-29 13:23 — [Nintendo Switch Lite exelente estado con chip y 10 a 15 juegos al gusto, cristal y estuche de regalo](https://www.facebook.com/marketplace/item/1342101971414155) — $3.800 — Vendedor: Stargames Valenzuela
 - 2026-05-05 08:39 — [Nintendo Switch Lite con Magia y 20 juegos el regalo perfecto](https://www.facebook.com/marketplace/item/5366447590246916) — $3.800 — Vendedor: Vicente Munguia

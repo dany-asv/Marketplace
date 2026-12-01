@@ -11,7 +11,6 @@ Total: 24 anuncios disponibles.
 ## Disponibles (de menor a mayor precio)
 
 - 2026-07-04 05:28 — [Ps5](https://www.facebook.com/marketplace/item/875638918463914) — GRATIS — Vendedor: Emir Bcn
-- 2026-11-25 10:16 — [PlayStation 5 Slim](https://www.facebook.com/marketplace/item/29058223927133716) — $123 — Vendedor: Emi CM
 - 2026-08-19 15:28 — [PlayStation 5](https://www.facebook.com/marketplace/item/1728037538499285) — $6.000 — Vendedor: Julio Castro
 - 2026-08-19 09:53 — [PlayStation 5](https://www.facebook.com/marketplace/item/2261418584653193) — $6.700 — Vendedor: Julio Castro
 - 2026-08-29 13:53 — [PlayStation 5](https://www.facebook.com/marketplace/item/886747690982549) — $7.000 — Vendedor: Julio Castro
@@ -31,6 +30,7 @@ Total: 24 anuncios disponibles.
 - 2026-11-22 11:01 — [Play station 5 TOTALMENTE NUEVA](https://www.facebook.com/marketplace/item/1124199823563526) — $12.999 — Vendedor: Nick Valladares
 - 2026-11-30 03:25 — [PS5 nuevo incluye lo de la foto](https://www.facebook.com/marketplace/item/3008238326220598) — $13.200 — Vendedor: Jesslyn Escarrega
 - 2026-11-30 01:04 — [🎮🔥 ¡PLAYSTATION 5 SLIM DIGITAL EN VENTA! 🔥🎮](https://www.facebook.com/marketplace/item/2207429030120719) — $13.499 — Vendedor: Jesslyn Escarrega
+- 2026-11-30 01:00 — [Play 5 NUEVO empacado para regalo 🎁](https://www.facebook.com/marketplace/item/1859701831849891) — $13.499 — Vendedor: Jesslyn Escarrega
 - 2026-11-11 06:35 — [Ps5 pro 4tb SSD](https://www.facebook.com/marketplace/item/2353400685405589) — $14.000 — Vendedor: Jose Nava
 - 2026-11-16 16:10 — [Ps5 slim edición 30 aniversario](https://www.facebook.com/marketplace/item/2032969994063475) — $16.000 — Vendedor: Helen Lopezgax
 - 2026-07-17 17:05 — [PS5](https://www.facebook.com/marketplace/item/1748307049846660) — $111.111 — Vendedor: Aidali Armentta

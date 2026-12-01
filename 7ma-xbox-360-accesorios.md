@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 16 anuncios disponibles.
+Total: 17 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -26,3 +26,4 @@ Total: 16 anuncios disponibles.
 - 2026-11-16 12:11 — [Fuente para xbox 360](https://www.facebook.com/marketplace/item/1078450235217093) — $444 — Vendedor: Chappy Chappy
 - 2026-09-23 11:20 — [Control de xbox 360 bien cuidado precio negociable](https://www.facebook.com/marketplace/item/4552627928317902) — $500 — Vendedor: Iker Torres
 - 2026-11-11 14:32 — [Control para XBOX 360](https://www.facebook.com/marketplace/item/3371230653076185) — $600 — Vendedor: Awa De Horchata
+- 2026-10-17 19:29 — [Piezas de xbox 350](https://www.facebook.com/marketplace/item/2292939114823358) — $800 — Vendedor: Alberto Mapo
