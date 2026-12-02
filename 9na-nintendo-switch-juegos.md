@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 262 anuncios disponibles.
+Total: 263 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -112,6 +112,8 @@ Total: 262 anuncios disponibles.
 - 2026-04-18 10:51 — [Mortal Kombat 11 Nintendo Switch.](https://www.facebook.com/marketplace/item/1004236295504613) — $450 — Vendedor: Andres Apodaca
 - 2025-10-23 07:11 — [Juegos Nintendo switch](https://www.facebook.com/marketplace/item/1143880284380678) — $450 — Vendedor: Abel Galindo
 - 2026-10-15 14:59 — [Juegos nintendo swich](https://www.facebook.com/marketplace/item/1091363723742296) — $499 — Vendedor: Jesus Cota
+- 2026-12-01 15:15 — [Juegos Nintendo switch](https://www.facebook.com/marketplace/item/1544690490950149) — $500 — Vendedor: Heber Barraza
+- 2026-12-01 15:12 — [Juegos Nintendo switch](https://www.facebook.com/marketplace/item/2235819950333128) — $500 — Vendedor: Heber Barraza
 - 2026-11-17 15:19 — [Juegos de Nintendo switch sin caja en 500 cada uno, el de sin carátula es el pokémon let's go evee](https://www.facebook.com/marketplace/item/1292669206359621) — $500 — Vendedor: Antoni Tony
 - 2026-11-11 14:28 — [Juegos Nintendo switch solo cartucho en $500$ cada uno](https://www.facebook.com/marketplace/item/1149055554337650) — $500 — Vendedor: Antonio Lopez
 - 2026-11-09 22:02 — [Pokémon sword](https://www.facebook.com/marketplace/item/2583687232099404) — $500 — Vendedor: Alejandro Cital Garcia
@@ -208,7 +210,6 @@ Total: 262 anuncios disponibles.
 - 2026-10-28 17:54 — [Omori juego Nintendo switch](https://www.facebook.com/marketplace/item/1098333916379914) — $750 — Vendedor: Janeth Gutierrez
 - 2026-10-16 17:03 — [Super Mario 3D world + Bowser fury](https://www.facebook.com/marketplace/item/1769880007424268) — $750 — Vendedor: Miguel Serrano
 - 2026-07-13 15:44 — [Mario Kart 8 Deluxe y Súper Mario Oddysey](https://www.facebook.com/marketplace/item/1305094178279725) — $750 — Vendedor: Jorge Trs
-- 2026-11-29 12:42 — [Caja de Nintendo switch](https://www.facebook.com/marketplace/item/1677862607178014) — $800 — Vendedor: Kevin Leyva Sánchez
 - 2026-11-24 22:11 — [Juegos para Nintendo Switch](https://www.facebook.com/marketplace/item/1489252920080475) — $800 — Vendedor: Maybeth Lopez
 - 2026-11-15 09:07 — [Dragon Ball sparking zero juego Nintendo switch](https://www.facebook.com/marketplace/item/2341833969908938) — $800 — Vendedor: Iram A. Payan
 - 2026-11-04 17:00 — [Se venden Juegos para Nintendo switch](https://www.facebook.com/marketplace/item/1956339339080429) — $800 — Vendedor: Pau Almada

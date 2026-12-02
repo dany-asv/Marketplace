@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 17 anuncios disponibles.
+Total: 19 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -19,6 +19,8 @@ Total: 17 anuncios disponibles.
 - 2026-07-27 15:32 — [Rca componente xbox 360 y accesorios](https://www.facebook.com/marketplace/item/2196658771129317) — $111 — Vendedor: Ivan Lopez
 - 2026-07-27 15:32 — [Piezas para xbox 360](https://www.facebook.com/marketplace/item/1775114223908876) — $200 — Vendedor: Ivan Lopez
 - 2026-09-24 00:19 — [Control xbox 360](https://www.facebook.com/marketplace/item/1840542203774373) — $250 — Vendedor: Cota Alberto
+- 2026-09-15 11:34 — [CONTROL ALAMBRICO PARA VIDEOJUEGO XBOX USB ($) -> JXB360](https://www.facebook.com/marketplace/item/1807881376953296) — $255 — Vendedor: Karla Lopez
+- 2026-11-28 23:16 — [Control Xbox 360 |Garantía/Cambios](https://www.facebook.com/marketplace/item/1406776471534553) — $300 — Vendedor: Carlos Carlon
 - 2026-08-06 10:02 — [Fuente de poder Xbox 360 Slim](https://www.facebook.com/marketplace/item/979706751757986) — $300 — Vendedor: Guadalupe Parra
 - 2026-07-15 13:50 — [Xbox 360 control alambrico - gamepad, videojuegos, cable](https://www.facebook.com/marketplace/item/1308916137681659) — $350 — Vendedor: Jesus Vega Mendoza
 - 2026-11-11 18:20 — [Controles de xbox 360 sin tapas y kinect](https://www.facebook.com/marketplace/item/1498144648867215) — $400 — Vendedor: Cas Hym

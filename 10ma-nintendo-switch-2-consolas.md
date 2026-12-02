@@ -20,11 +20,11 @@ Total: 25 anuncios disponibles.
 - 2026-05-19 12:31 — [Nintendo Switch 2 Mario Kart World Bundle](https://www.facebook.com/marketplace/item/1001638485607494) — $8.500 — Vendedor: Ever Castro Roman
 - 2026-05-19 12:29 — [Nintendo Switch 2 Mario Kart World Bundle](https://www.facebook.com/marketplace/item/1550719713149670) — $8.500 — Vendedor: Ever Castro Roman
 - 2026-03-16 20:52 — [Venta Nintendo swtch 2](https://www.facebook.com/marketplace/item/26034555929547901) — $8.500 — Vendedor: Mario Chavez
+- 2026-12-01 07:30 — [Nintendo Switch 2 | 10 Juegos | Accesorios Originales | Estuche](https://www.facebook.com/marketplace/item/1874984537262970) — $8.900 — Vendedor: Vicente Munguia
 - 2026-11-19 15:01 — [Nintendo Switch 2](https://www.facebook.com/marketplace/item/1819011446891740) — $8.900 — Vendedor: Ricardo Becerril
 - 2025-12-05 20:53 — [Nintendo Switch 2](https://www.facebook.com/marketplace/item/2589519004752900) — $8.998 — Vendedor: Gael Castro
 - 2026-08-03 17:25 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/1085686273935006) — $9.000 — Vendedor: Yamil Aceves
 - 2026-02-10 17:25 — [Nintendo switch 2, edición bundle](https://www.facebook.com/marketplace/item/2055811375212897) — $9.000 — Vendedor: Bruno Astorga
-- 2026-11-29 18:59 — [Nintendo switch 2 + 4 juegos](https://www.facebook.com/marketplace/item/1806989957189449) — $9.500 — Vendedor: José Carlos Corrales
 - 2026-11-29 18:27 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/1735562354572810) — $9.500 — Vendedor: Adrian Achoy
 - 2026-11-24 18:59 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/1144857338369239) — $9.500 — Vendedor: Adrian Achoy
 - 2026-11-20 19:19 — [Nintendo Switch 2](https://www.facebook.com/marketplace/item/2494031064736161) — $10.000 — Vendedor: Juan Manuel Osuna

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 82 anuncios disponibles.
+Total: 81 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -25,10 +25,10 @@ Total: 82 anuncios disponibles.
 - 2026-07-27 15:36 — [Accesorios para cargar Nintendo switch](https://www.facebook.com/marketplace/item/1049915067433242) — $111 — Vendedor: Ivan Lopez
 - 2026-07-27 15:32 — [Doc para nintendo switch](https://www.facebook.com/marketplace/item/2510350166148024) — $111 — Vendedor: Ivan Lopez
 - 2026-11-26 02:07 — [Nintendo switch correas joycons](https://www.facebook.com/marketplace/item/1783770166253056) — $120 — Vendedor: Francisco Javier Leyva Duran
-- 2026-11-16 22:10 — [Control Nyxi wizard 1 para switch 1 y 2 Memoria 128 gb compatible para switch 1](https://www.facebook.com/marketplace/item/1055893444189247) — $123 — Vendedor: Lizeth Manzanarez
 - 2026-11-15 13:14 — [Control para switch inalámbrico](https://www.facebook.com/marketplace/item/2219951648605744) — $150 — Vendedor: Rafael Aguilar
 - 2026-09-02 01:00 — [Funda para nintendo switch normal, oled y lite](https://www.facebook.com/marketplace/item/1048618724709558) — $150 — Vendedor: Ana Julia Ahumada
 - 2026-08-20 11:42 — [Par de correas para joycons/controles nintendo Switch - Joycons](https://www.facebook.com/marketplace/item/1610268643846929) — $150 — Vendedor: Roberto Vega
+- 2026-12-01 15:17 — [Estuche para Nintendo Switch Nuevo](https://www.facebook.com/marketplace/item/1812434763387926) — $200 — Vendedor: Jano Sarabia
 - 2026-10-23 20:09 — [Funda para Nintendo Switch Lite](https://www.facebook.com/marketplace/item/996232606852477) — $200 — Vendedor: Jose Zuniga
 - 2026-08-28 18:16 — [Control de nintento](https://www.facebook.com/marketplace/item/2533099033779714) — $200 — Vendedor: Elvira Palazuelos
 - 2026-08-19 15:16 — [Grip para Nintendo switch](https://www.facebook.com/marketplace/item/1060892116344128) — $200 — Vendedor: Jose Antonio Menendez
@@ -65,7 +65,6 @@ Total: 82 anuncios disponibles.
 - 2026-10-31 17:25 — [Dock para Nintendo Switch v1](https://www.facebook.com/marketplace/item/1113138388237829) — $500 — Vendedor: Bryan Luna
 - 2026-10-09 21:29 — [Controles de nintendo switch de Mario alambrico](https://www.facebook.com/marketplace/item/1846566753367970) — $500 — Vendedor: Viri Rivera
 - 2026-09-16 14:45 — [Joycons para nintendo switch marca nyxi](https://www.facebook.com/marketplace/item/1020584107676648) — $500 — Vendedor: Ele Gand
-- 2026-09-06 14:59 — [Juegos Nintendo Switch, control y micro sd.](https://www.facebook.com/marketplace/item/1371307245215369) — $500 — Vendedor: Andrea Angulo
 - 2026-08-30 10:45 — [Sruche de nintendo Swich 1](https://www.facebook.com/marketplace/item/2063506827805805) — $500 — Vendedor: Daniel Robles
 - 2026-06-03 01:37 — [Dock Nintendo switch está como nuevo sin ningún detalle](https://www.facebook.com/marketplace/item/1336366645087190) — $550 — Vendedor: Antonio Lopez
 - 2026-10-23 18:50 — [Adaptador para nintendo Switch](https://www.facebook.com/marketplace/item/1583286243549923) — $600 — Vendedor: Manuel Ochoa

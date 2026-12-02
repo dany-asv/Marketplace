@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 165 anuncios disponibles.
+Total: 174 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -65,13 +65,16 @@ Total: 165 anuncios disponibles.
 - 2026-11-09 18:20 — [Mini Consola Retro con 620 Juegos](https://www.facebook.com/marketplace/item/1736654974693805) — $250 — Vendedor: Ariagna Armenta
 - 2026-11-02 21:06 — [🕹️🔥 ¡TABLERO ARCADE! REVIVE LA ÉPOCA DE LOS VIDEOJUEGOS](https://www.facebook.com/marketplace/item/2319670242187170) — $250 — Vendedor: Oscar Gonzales
 - 2026-09-30 00:25 — [Mantenimiento consolas xbox](https://www.facebook.com/marketplace/item/872203189210802) — $250 — Vendedor: Sportclothing LM
+- 2026-08-11 12:59 — [🎮CONSOLA MINI NES CLASICO 620 JUEGOS, 2 CONTROLES 🎮](https://www.facebook.com/marketplace/item/1624841915867750) — $299 — Vendedor: Antonio Vazquez
 - 2026-06-03 11:17 — [Consolas de videojuegos desde $299, portatil y para tv](https://www.facebook.com/marketplace/item/1737797677239236) — $299 — Vendedor: Angel SG
 - 2026-07-23 15:40 — [MAGIA para Playstation 5 y Playstation 4](https://www.facebook.com/marketplace/item/895752070259719) — $300 — Vendedor: Jose Carlos Ohashi
 - 2026-07-09 11:35 — [chipeo psp y pongo juegos de diferentes consolas (también de switch)](https://www.facebook.com/marketplace/item/2090132611586269) — $300 — Vendedor: Adrian Corrales Vega
 - 2026-10-27 07:55 — [Mákina con muchos juegos clásicos y modernos..miles..$3500 tel.6681993508](https://www.facebook.com/marketplace/item/1584985079561237) — $350 — Vendedor: Daniel López
 - 2026-06-21 10:14 — [Consola arcade con 21 juegos, nuevo.](https://www.facebook.com/marketplace/item/981602491339807) — $450 — Vendedor: José Miguel
+- 2026-12-02 02:30 — [CONSOLA CON MAS DE 10,000 JUEGOS](https://www.facebook.com/marketplace/item/845145612026969) — $480 — Vendedor: Neto E Castro
 - 2026-11-30 11:34 — [Consola m8](https://www.facebook.com/marketplace/item/1668682411471680) — $499 — Vendedor: Ashly Shyadani
 - 2026-11-25 14:10 — [🚨🔥 ¡78,000 JUEGOS! 🔥🚨 Tablero Arcade Nuevo Con Luces LED ¡Garantía En Caja!](https://www.facebook.com/marketplace/item/1793315498593110) — $499 — Vendedor: Jose Flores
+- 2026-11-26 10:38 — [consola x7](https://www.facebook.com/marketplace/item/4133466446949348) — $500 — Vendedor: Kitglou Nalga
 - 2026-11-23 22:10 — [Venta de videojuegos Game stick incluye memoria y controles inalámbricos](https://www.facebook.com/marketplace/item/1139424605399012) — $500 — Vendedor: Dayanna Fuentes Lara
 - 2026-11-23 20:09 — [🎮 Consola Gamestick m8 (20,000 juegos)](https://www.facebook.com/marketplace/item/2349273742300705) — $500 — Vendedor: Antonio Vazquez
 - 2026-11-04 16:30 — [Venta de videojuegos Game stick más de 10mil juegos retro](https://www.facebook.com/marketplace/item/1439119825077545) — $500 — Vendedor: Oscar Ivan Aguilar Arredondo
@@ -89,6 +92,9 @@ Total: 165 anuncios disponibles.
 - 2026-11-10 16:34 — [Videojuegos 🎮🎮 Nuevos Disponibles](https://www.facebook.com/marketplace/item/4551287355140693) — $550 — Vendedor: Dayanna Fuentes Lara
 - 2026-10-07 08:37 — [Game stick 2 🎮🎮](https://www.facebook.com/marketplace/item/1577052357491268) — $550 — Vendedor: Jazmin Fuentes
 - 2026-10-15 07:18 — [Chipeo PS3 HEN Desde $570 - Incluye Tienda con Todos los Juegos - Servicio Profesional](https://www.facebook.com/marketplace/item/1426287806329676) — $570 — Vendedor: Alberto Heredia
+- 2026-12-01 15:10 — [🎁🎧Consola con retro 2 🎮🖥🎮 controles inalámbricos 2.4G 7 Conexión HDMI (calidad 4K)](https://www.facebook.com/marketplace/item/2336007677192481) — $600 — Vendedor: Zepeda Valentina
+- 2026-12-01 15:09 — [❗️GAME STICK ULTRA❗️4K 30,000 JUEGOS💥2 CONTROLES TIPO PS5‼️ SERVICIO A DOMICILIO✅️🏡🛵💨](https://www.facebook.com/marketplace/item/1043362872119381) — $600 — Vendedor: Zepeda Valentina
+- 2026-12-01 15:06 — [🟥Game Stick Pro🟥🎮 ❗️4K❗️30 Mil Juegos✅️2 Controles✅️3 Meses Garantia✅️Envios A Domicilio✅️🏡](https://www.facebook.com/marketplace/item/2276899476224820) — $600 — Vendedor: Zepeda Valentina
 - 2026-11-11 17:13 — [🛑🎮GAME STICK PRO🎅🛑30 MIL JUEGOS 44 EMULADORES‼️XBOX🕳PS🕳PSP🕳NINTENDO🕳NEO GEO🕳N64🕳ATARI✅️](https://www.facebook.com/marketplace/item/2009144643105951) — $600 — Vendedor: Eduardo Llamas
 - 2026-09-26 09:17 — [‼️SUPER CONSOLA 30 MIL JUEGOS‼️ATARI,GAME BOY,XBOX,NEO GEO,NINTENDO,N64,ETC✅️🆕️🏡🛵💨](https://www.facebook.com/marketplace/item/1621089452735443) — $600 — Vendedor: Eduardo Llamas
 - 2026-11-11 16:18 — [Consola M15 Pro 4K con +20000 Juegos](https://www.facebook.com/marketplace/item/1855719722280149) — $650 — Vendedor: Jose Torres
@@ -99,6 +105,7 @@ Total: 165 anuncios disponibles.
 - 2026-11-28 12:51 — [Consola retro flash back llena de juegos](https://www.facebook.com/marketplace/item/29179701078361067) — $666 — Vendedor: Chappy Chappy
 - 2026-10-06 13:51 — [Consola K36 64gb, 17 mil juegos, NINTENDO, NDS, N64, PLAYSTATION, PSP, NEO GEO, CAPCOM, GBA Y MAS](https://www.facebook.com/marketplace/item/1769355634349726) — $699 — Vendedor: Angel SG
 - 2026-10-18 07:29 — [Se vende videojuego portátil más de 2000 juegos](https://www.facebook.com/marketplace/item/1411826867219885) — $700 — Vendedor: Erubiel Garcia Parra
+- 2026-12-01 23:07 — [Consola R36S](https://www.facebook.com/marketplace/item/1679339160238239) — $799 — Vendedor: Alin Cm
 - 2026-11-25 14:46 — [🔴REMATO TABLERO ARCADE🔴NAVIDAD MAGICA 78 MIL JUEGOS✅️TOTALMENTE NJEVOS CON 3 MESES GARANTIA‼️🏡🛵](https://www.facebook.com/marketplace/item/1139297395557834) — $799 — Vendedor: Jose Flores
 - 2026-11-27 06:41 — [Xbox](https://www.facebook.com/marketplace/item/1137794522558957) — $800 — Vendedor: Ivan Urias
 - 2026-11-27 06:39 — [Xbox](https://www.facebook.com/marketplace/item/1722235316097592) — $800 — Vendedor: Ivan Bojorquez
@@ -127,6 +134,7 @@ Total: 165 anuncios disponibles.
 - 2026-09-27 13:12 — [CONSOLA X80💥TIPO NINTENDO SWITCH✅️JUEGOS 3D💥60 MIL JUEGOS 1 AÑO DE GARANTIA👌ENVIOS A DOMICILIO](https://www.facebook.com/marketplace/item/1419647873635382) — $1.500 — Vendedor: Eduardo Llamas
 - 2026-08-20 11:08 — [Nintendo con un juego y un control](https://www.facebook.com/marketplace/item/1071608498708028) — $1.500 — Vendedor: Juan Velazquez
 - 2025-12-01 18:37 — [Televisión análoga](https://www.facebook.com/marketplace/item/1623570255272841) — $1.500 — Vendedor: Mara Soto
+- 2026-11-30 10:16 — [Consola xbox 360 vendo o cambio por xbox one o play 4](https://www.facebook.com/marketplace/item/1015922614271493) — $2.000 — Vendedor: Tadeo Mariscal
 - 2026-11-13 20:14 — [Tablero Maquinita Pandora💥70 Mil Juegos Clasicos,Consola Retro‼️Emuladores Top✅️Videojuegos Top✅️🎮](https://www.facebook.com/marketplace/item/1473520258073335) — $2.100 — Vendedor: Eduardo Llamas
 - 2026-11-13 20:11 — [Tablero Pandora Pro Plus👾🕹CONSOLA Árcade Retro 70 Mil Juegos🎮‼️Videojuegos Top 4K🏡🛵💨](https://www.facebook.com/marketplace/item/2473003429775757) — $2.100 — Vendedor: Eduardo Llamas
 - 2026-11-13 19:32 — [👌 Conexión sencilla🔌🎮🖥️🎮 (VGA y más) y 3D Pandora Pro ¡Configuración en minutos!](https://www.facebook.com/marketplace/item/978820278174809) — $2.100 — Vendedor: Manuel Rojo
@@ -140,6 +148,7 @@ Total: 165 anuncios disponibles.
 - 2026-11-02 20:13 — [Tablero Pandora Pro Plus👾🕹CONSOLA Árcade Retro 70 Mil Juegos🎮‼️Videojuegos Top 4K🏡🛵💨](https://www.facebook.com/marketplace/item/1679688227165301) — $2.100 — Vendedor: Eduardo Llamas
 - 2026-11-22 13:51 — [$ consola de Arcade con un vergo de juegos](https://www.facebook.com/marketplace/item/1102720942755783) — $2.200 — Vendedor: Ernesto Soto Juárez
 - 2026-11-10 22:19 — [Xbox se va calado incluye todo lo de imagen](https://www.facebook.com/marketplace/item/1113405767994910) — $2.200 — Vendedor: Salma Beltran
+- 2026-09-30 01:14 — [Xbox en muy buenas condiciones](https://www.facebook.com/marketplace/item/3485501088296290) — $2.200 — Vendedor: S Chiquis G Ch
 - 2026-11-16 14:45 — [PlayStation](https://www.facebook.com/marketplace/item/1756912518750357) — $2.300 — Vendedor: Axel Camacho
 - 2026-08-21 08:28 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/2527343991074980) — $2.499 — Vendedor: Deled LM
 - 2026-08-16 19:51 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/4122671664689790) — $2.499 — Vendedor: Dulcilandia Dulcería

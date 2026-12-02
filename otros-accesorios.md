@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 159 anuncios disponibles.
+Total: 160 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -58,6 +58,7 @@ Total: 159 anuncios disponibles.
 - 2026-07-27 15:32 — [Cargador para consola Nintendo](https://www.facebook.com/marketplace/item/2589144904871344) — $250 — Vendedor: Ivan Lopez
 - 2026-06-20 09:26 — [Nuevos KZ In-Ear para Gaming solo $250](https://www.facebook.com/marketplace/item/1576613974139934) — $250 — Vendedor: Lilia Vazquez
 - 2026-06-19 23:14 — [Nuevo KZ Gale - Auriculares HiFi In-Ear para Gaming](https://www.facebook.com/marketplace/item/1528078338942562) — $250 — Vendedor: Lilia Vazquez
+- 2026-07-25 13:51 — [Control xbox 360/Slim/PC alambrico gamepad](https://www.facebook.com/marketplace/item/2493279527842680) — $280 — Vendedor: Roberto Vega
 - 2026-11-26 17:18 — [Control Arcade sin palanca LEER BIEN DESCRIPCIÓN PARA MÁS DETALLES](https://www.facebook.com/marketplace/item/1684169569763317) — $300 — Vendedor: Alan Briceno
 - 2026-11-25 22:07 — [Control Xbox (Sin RB y LB)](https://www.facebook.com/marketplace/item/1250307577326568) — $300 — Vendedor: Pedro Soto
 - 2026-11-23 11:33 — [Bateria Recargable para control Xbox X|S](https://www.facebook.com/marketplace/item/1468363385498744) — $300 — Vendedor: Jose Bojorquez
@@ -92,8 +93,6 @@ Total: 159 anuncios disponibles.
 - 2026-09-06 00:20 — [Maletín para guardar Nintendo y sus accesorios](https://www.facebook.com/marketplace/item/2117470195646406) — $450 — Vendedor: Karlita Martinez
 - 2026-08-03 09:10 — [Control Playstation 4 / Playstation 3 / PC Ps3,ps4,pc, gamepad, inalámbrico](https://www.facebook.com/marketplace/item/1852207016188941) — $450 — Vendedor: Jesus Vega Mendoza
 - 2026-08-03 09:09 — [Control inalámbrico para Playstation 4, PS 3 y PC](https://www.facebook.com/marketplace/item/1542507743450075) — $450 — Vendedor: Irving Vega
-- 2026-11-13 14:04 — [Control gamer Retro 8BitDo Pro 2](https://www.facebook.com/marketplace/item/29753004494291760) — $470 — Vendedor: Julio Hernández
-- 2026-11-12 21:00 — [COTROL CON HALL EFFECT, DE ALTA CALIDAD DISEÑO RETRO](https://www.facebook.com/marketplace/item/1402202558651976) — $470 — Vendedor: HM Smart Home
 - 2026-11-12 20:13 — [CONTROL GAMER CON HALL EFFECT, DE ALTA CALIDAD DISEÑO RETRO](https://www.facebook.com/marketplace/item/1607909690535889) — $470 — Vendedor: Paulette Montoya
 - 2026-09-28 00:31 — [Soporte recargable para controles](https://www.facebook.com/marketplace/item/1745053106791450) — $499 — Vendedor: Diego Ruiz
 - 2026-11-25 21:56 — [Control Xbox](https://www.facebook.com/marketplace/item/997198082970264) — $500 — Vendedor: Pedro Soto
@@ -124,6 +123,7 @@ Total: 159 anuncios disponibles.
 - 2026-11-26 22:37 — [Control Xbox al 100](https://www.facebook.com/marketplace/item/1458497413136879) — $900 — Vendedor: Daniel Gonzalez
 - 2026-11-19 09:05 — [Control Xbox series, one y pc](https://www.facebook.com/marketplace/item/2378773422935665) — $900 — Vendedor: KA CE
 - 2026-11-18 10:27 — [Controles Xbox series, one, pc](https://www.facebook.com/marketplace/item/2120556252163009) — $900 — Vendedor: KA CE
+- 2026-10-31 11:55 — [Control Xbox series S, x, One, pc y celular](https://www.facebook.com/marketplace/item/2246263749569751) — $900 — Vendedor: KA CE
 - 2026-06-26 12:28 — [Control Xbox series S, X, One Pc y celular](https://www.facebook.com/marketplace/item/1044873627896442) — $900 — Vendedor: KA CE
 - 2026-06-22 19:56 — [Controles hori split pad pro](https://www.facebook.com/marketplace/item/1773597353808712) — $900 — Vendedor: Bianey Alejandra Muñoz Herrera
 - 2026-11-17 16:53 — [Xbox control](https://www.facebook.com/marketplace/item/1130274739924215) — $1.000 — Vendedor: Vinicio Serrano
@@ -137,6 +137,7 @@ Total: 159 anuncios disponibles.
 - 2026-11-30 20:42 — [Control xbox nano](https://www.facebook.com/marketplace/item/2923575544671796) — $1.500 — Vendedor: Daniel Gaspar
 - 2026-11-30 10:31 — [Control gamesir nintendo switch 1 y 2, iPhone, Android, celulares, tablet y pc.](https://www.facebook.com/marketplace/item/1481532744158338) — $1.500 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-30 10:31 — [Gamesir control PC y nintendo switch](https://www.facebook.com/marketplace/item/1414013880537587) — $1.700 — Vendedor: Jesus Gilberto Alvarez Vega
+- 2026-12-01 15:54 — [Control Series Élite 2 para Xbox, Pc, móvil](https://www.facebook.com/marketplace/item/1619211686628553) — $1.800 — Vendedor: KA CE
 - 2026-11-18 12:32 — [Control Xbox Elite Series](https://www.facebook.com/marketplace/item/1151460890680998) — $2.000 — Vendedor: Jesus Miguel Montoya Machado
 - 2026-10-30 12:01 — [Control Xbox Elite Core 2](https://www.facebook.com/marketplace/item/1103033145935488) — $2.000 — Vendedor: Miguel Armenta
 - 2026-11-21 16:39 — [Volante para xbox o pc](https://www.facebook.com/marketplace/item/2299151080880105) — $2.200 — Vendedor: Carol Vega

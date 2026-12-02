@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 49 anuncios disponibles.
+Total: 50 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -49,6 +49,7 @@ Total: 49 anuncios disponibles.
 - 2026-11-23 21:19 — [Control de play station 5](https://www.facebook.com/marketplace/item/2947089965648964) — $1.500 — Vendedor: Lizbeth Velazquillo
 - 2026-11-19 17:56 — [Control inalámbrico Ps5](https://www.facebook.com/marketplace/item/1565625582249899) — $1.600 — Vendedor: Gabriel Contreras
 - 2026-07-25 17:44 — [Control PS5 God of War Edición Limitada NUEVO Sellado 🔥🎮 Playstation 5](https://www.facebook.com/marketplace/item/1720357735955190) — $1.699 — Vendedor: Jose Manuel Lopez
+- 2026-11-30 03:35 — [Control rosa para PS5](https://www.facebook.com/marketplace/item/1619304099513133) — $1.999 — Vendedor: Jesslyn Escarrega
 - 2026-11-12 17:06 — [Auriculares play station 5](https://www.facebook.com/marketplace/item/1081426001591618) — $2.000 — Vendedor: هوبر راموس
 - 2026-11-24 08:05 — [Control PS5 GTVI](https://www.facebook.com/marketplace/item/1453257933450911) — $2.300 — Vendedor: Yair Galindo
 - 2026-11-20 09:02 — [Control de ps5 edición limitada GTA VI](https://www.facebook.com/marketplace/item/1113206288214557) — $2.300 — Vendedor: Enrique Sepulveda

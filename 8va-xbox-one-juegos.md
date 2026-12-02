@@ -6,14 +6,12 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 21 anuncios disponibles.
+Total: 19 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
-- 2026-11-21 21:42 — [Vendo juegos para Xbox one](https://www.facebook.com/marketplace/item/29373356165665420) — GRATIS — Vendedor: Pery Lopez
 - 2026-11-18 09:58 — [Juegos para Xbox One S](https://www.facebook.com/marketplace/item/1153335560886174) — GRATIS — Vendedor: Jesus Villanueva
 - 2026-11-16 13:14 — [Juegos de Xbox One](https://www.facebook.com/marketplace/item/29028589746808531) — GRATIS — Vendedor: Luis Humberto Rios
-- 2026-11-13 14:52 — [Vendo o cambio juegos de Xbox one y control gamesir](https://www.facebook.com/marketplace/item/1579355263949685) — GRATIS — Vendedor: Pedro Carrazco
 - 2026-10-30 12:25 — [Juegos Xbox one](https://www.facebook.com/marketplace/item/28755313227430548) — GRATIS — Vendedor: Brian Quintero
 - 2026-08-20 23:57 — [Vendo lote de 4 juegos FIFA para Xbox One, todo jalando al 100, sin rayones, caja y disco. - FIFA 1](https://www.facebook.com/marketplace/item/1755370969213209) — GRATIS — Vendedor: Nahum Olea
 - 2026-07-18 18:54 — [Juegos de xbox one](https://www.facebook.com/marketplace/item/1659492621824540) — GRATIS — Vendedor: Alex Almeida

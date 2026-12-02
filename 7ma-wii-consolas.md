@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 23 anuncios disponibles.
+Total: 24 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -29,6 +29,7 @@ Total: 23 anuncios disponibles.
 - 2026-11-12 17:00 — [Consola Wii](https://www.facebook.com/marketplace/item/2160544954560223) — $1.500 — Vendedor: César López
 - 2026-07-02 21:41 — [Vendo wii chipeada](https://www.facebook.com/marketplace/item/700652899810170) — $1.500 — Vendedor: Rosa Cota
 - 2026-04-18 21:47 — [Nintendo Wii consola](https://www.facebook.com/marketplace/item/1001446305545915) — $1.500 — Vendedor: Nuvia Caro
+- 2026-12-01 23:39 — [Nintendo Wii chipeado](https://www.facebook.com/marketplace/item/1776072766827360) — $1.600 — Vendedor: Fernando Hernandez
 - 2026-11-02 14:18 — [Wii](https://www.facebook.com/marketplace/item/1692110809146392) — $1.800 — Vendedor: Audrey Baillet
 - 2026-06-08 14:14 — [Nintendo Wii](https://www.facebook.com/marketplace/item/1029065206210146) — $2.500 — Vendedor: Dulce Palma
 - 2026-09-28 13:41 — [🎮 Nintendo Wii /](https://www.facebook.com/marketplace/item/1679176883762577) — $2.700 — Vendedor: Isa Angulo

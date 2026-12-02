@@ -33,9 +33,11 @@ Total: 127 anuncios disponibles.
 - 2025-06-09 10:19 — [Play station 4 slim buen estado 500 Gb vendo o cambio por algo de mi agrado](https://www.facebook.com/marketplace/item/574245225730063) — $1.600 — Vendedor: Oscar Montoya
 - 2026-11-23 22:27 — [PlayStation 4](https://www.facebook.com/marketplace/item/1968940317413541) — $1.800 — Vendedor: Juan Leyva
 - 2026-06-11 15:21 — [PlayStation 4](https://www.facebook.com/marketplace/item/1757764265651282) — $1.800 — Vendedor: Elisa Valenzuela
-- 2026-11-19 15:01 — [Play 4](https://www.facebook.com/marketplace/item/3674901902670927) — $1.900 — Vendedor: Ernesto Zepeda
 - 2026-09-22 13:11 — [Playstation 4](https://www.facebook.com/marketplace/item/1511485934113322) — $1.900 — Vendedor: Bladimir Bermudez
 - 2026-11-30 19:03 — [PlayStation 4](https://www.facebook.com/marketplace/item/1788621785768601) — $2.000 — Vendedor: Juan Leyva
+- 2026-11-28 19:46 — [Ps4](https://www.facebook.com/marketplace/item/1470382528640217) — $2.000 — Vendedor: Fxer Kndy
+- 2026-11-28 12:42 — [Ps4 Fat](https://www.facebook.com/marketplace/item/2056031738412253) — $2.000 — Vendedor: Cindy Cota
+- 2026-11-27 13:09 — [ps4](https://www.facebook.com/marketplace/item/1947143896268130) — $2.000 — Vendedor: Yael Valenzuela
 - 2026-11-06 13:09 — [Play 4](https://www.facebook.com/marketplace/item/1818973499125873) — $2.000 — Vendedor: Guillermo Rosas
 - 2026-11-06 13:06 — [Ps4 1tb](https://www.facebook.com/marketplace/item/2216358428948379) — $2.000 — Vendedor: Ruben Archivaldo
 - 2026-11-03 15:03 — [Pley 4](https://www.facebook.com/marketplace/item/1563813242177251) — $2.000 — Vendedor: Brandon Salazar
@@ -77,7 +79,6 @@ Total: 127 anuncios disponibles.
 - 2026-03-20 16:19 — [Play station 4](https://www.facebook.com/marketplace/item/1635850437452187) — $2.500 — Vendedor: Juega Con Migo
 - 2026-01-27 09:11 — [Ps4 versión Slim 500 GB 13.02 precio a tratar](https://www.facebook.com/marketplace/item/2157728531646277) — $2.500 — Vendedor: Carlos Moreno Lopez
 - 2026-04-20 09:59 — [Ps4 con juegos incluidos](https://www.facebook.com/marketplace/item/1615310136418071) — $2.600 — Vendedor: Juega Con Migo
-- 2026-11-29 21:00 — [PlayStation 4 pro](https://www.facebook.com/marketplace/item/2642667766179298) — $2.700 — Vendedor: Joshua Conejo
 - 2026-10-21 19:49 — [💥Playstation 4 💥incluye 1 juego](https://www.facebook.com/marketplace/item/1111055978073747) — $2.700 — Vendedor: Pau Bojorquez
 - 2026-10-14 02:45 — [Ps4 pro versión 13.50 con 1 control y todos sus cables el control es genérico pero funciona](https://www.facebook.com/marketplace/item/2211133333137186) — $2.750 — Vendedor: Antoni Tony
 - 2026-11-13 16:18 — [Ps4](https://www.facebook.com/marketplace/item/1665700791867854) — $2.800 — Vendedor: Orlando Montes
@@ -103,7 +104,6 @@ Total: 127 anuncios disponibles.
 - 2026-07-16 14:57 — [Ps4 slim Está En Juan José rios](https://www.facebook.com/marketplace/item/2454973898313631) — $3.000 — Vendedor: Manuel Sanchez Vejas
 - 2026-07-01 20:05 — [Se vende play station 4 slim](https://www.facebook.com/marketplace/item/1309006601258565) — $3.000 — Vendedor: Acosta Ramon
 - 2026-06-27 10:03 — [Ps4](https://www.facebook.com/marketplace/item/1778722806625285) — $3.000 — Vendedor: Jesus Edumale
-- 2026-06-26 10:55 — [Ps4](https://www.facebook.com/marketplace/item/892521183889685) — $3.000 — Vendedor: Anthony López Armenta
 - 2026-03-07 13:18 — [PS4](https://www.facebook.com/marketplace/item/1341800471314312) — $3.000 — Vendedor: Mafer Quiñonez
 - 2026-02-19 15:12 — [🎮 PS4 Slim 1TB + 5+ Juegos | Muy buen estado](https://www.facebook.com/marketplace/item/1532012604528190) — $3.000 — Vendedor: Juande Lopez Robles
 - 2026-02-16 21:25 — [Play Station 4 SLIM](https://www.facebook.com/marketplace/item/849960688029561) — $3.000 — Vendedor: Josue RV

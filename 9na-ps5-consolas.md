@@ -20,11 +20,11 @@ Total: 24 anuncios disponibles.
 - 2026-10-09 14:23 — [PlayStation 5 + Juego + base de carga](https://www.facebook.com/marketplace/item/1570437731521786) — $8.000 — Vendedor: Julio Castro
 - 2026-06-21 23:06 — [Ps5 salimos digital y discp](https://www.facebook.com/marketplace/item/1535600208167358) — $8.000 — Vendedor: Abraham Peralta Sr.
 - 2026-11-18 19:57 — [Playstation 5](https://www.facebook.com/marketplace/item/1141110318316005) — $8.500 — Vendedor: Josue Iras
+- 2026-12-01 12:41 — [PlayStation 5 con lector Blu-ray (Modelo CFI-1215A - 825 GB)](https://www.facebook.com/marketplace/item/1509521384608172) — $9.500 — Vendedor: Soto Yair
 - 2026-11-22 17:51 — [Ps5 Slim 1 tb](https://www.facebook.com/marketplace/item/1157492806916523) — $10.500 — Vendedor: Guerrero Raul
 - 2026-11-23 15:30 — [Ps5 fat con lector](https://www.facebook.com/marketplace/item/1143054698431579) — $11.000 — Vendedor: Pepe Pancho
+- 2026-12-01 22:43 — [PlayStation 5 Slim 1TB Versión con lector de discos](https://www.facebook.com/marketplace/item/1191302863432860) — $11.500 — Vendedor: José Miguel Ledón
 - 2026-11-20 15:34 — [Ps5](https://www.facebook.com/marketplace/item/2634005337044663) — $12.000 — Vendedor: Ivan Ungson
-- 2026-11-19 23:59 — [Play station 5 NUEVA SELLADA✨](https://www.facebook.com/marketplace/item/1432969915657150) — $12.500 — Vendedor: Nick Valladares
-- 2026-11-24 09:51 — [Play station 5 Nueva totalmente ✨](https://www.facebook.com/marketplace/item/1663538261893871) — $12.999 — Vendedor: Nick Valladares
 - 2026-11-24 09:48 — [Play station 5 NUEVA SELLADA✨](https://www.facebook.com/marketplace/item/2335656693923241) — $12.999 — Vendedor: Alexander Ayala
 - 2026-11-22 11:05 — [Play station 5 NUEVA SELLADA ✨](https://www.facebook.com/marketplace/item/994587923212744) — $12.999 — Vendedor: Alexander Ayala
 - 2026-11-22 11:01 — [Play station 5 TOTALMENTE NUEVA](https://www.facebook.com/marketplace/item/1124199823563526) — $12.999 — Vendedor: Nick Valladares

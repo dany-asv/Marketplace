@@ -40,6 +40,7 @@ Total: 63 anuncios disponibles.
 - 2026-05-23 22:34 — [Xbox Series S de OPORTUNIDAD](https://www.facebook.com/marketplace/item/27209679722004533) — $4.500 — Vendedor: David Preciado
 - 2026-07-01 10:00 — [Xbox serie s](https://www.facebook.com/marketplace/item/1298044689077509) — $4.999 — Vendedor: Casa Mazatlán Matriz
 - 2026-11-20 15:16 — [xbox series s con GTA6](https://www.facebook.com/marketplace/item/1848382596502829) — $5.000 — Vendedor: Tarará Pappa Tarará
+- 2026-12-01 14:13 — [VENDO XBOX SERIES S](https://www.facebook.com/marketplace/item/2227147958229912) — $5.200 — Vendedor: Luis Carrillo
 - 2026-11-22 12:11 — [Xbox Series S 512gb](https://www.facebook.com/marketplace/item/1883813799440710) — $5.500 — Vendedor: Victor Juárez
 - 2026-11-22 12:10 — [Xbox Series S 512gb](https://www.facebook.com/marketplace/item/2772684186538756) — $5.500 — Vendedor: Victor Juárez
 - 2026-11-19 20:32 — [Xbox Series S](https://www.facebook.com/marketplace/item/2633433353838557) — $5.500 — Vendedor: Victor Juárez
@@ -64,7 +65,6 @@ Total: 63 anuncios disponibles.
 - 2026-08-15 23:40 — [Xbox series s](https://www.facebook.com/marketplace/item/2593939507738461) — $7.000 — Vendedor: Suelen Aparecida
 - 2026-11-21 21:06 — [Xbox serie s](https://www.facebook.com/marketplace/item/1335017895354640) — $7.500 — Vendedor: Eduardo Baldenebro
 - 2026-10-12 15:57 — [Xbox series](https://www.facebook.com/marketplace/item/1665410331904428) — $7.500 — Vendedor: Treler Anahis
-- 2026-11-29 15:24 — [Xbox Series S 1TB](https://www.facebook.com/marketplace/item/2264482611081133) — $8.000 — Vendedor: José Luis González Estrada
 - 2026-11-13 22:55 — [XBOX SERIES S](https://www.facebook.com/marketplace/item/1126326743588910) — $8.999 — Vendedor: Jesus Valdez
 - 2026-11-24 23:59 — [XBOX SERIES X envío gratis](https://www.facebook.com/marketplace/item/1133570609524684) — $11.900 — Vendedor: Jesús Montes
 - 2026-11-26 18:44 — [Xbox series x](https://www.facebook.com/marketplace/item/2203062733962638) — $13.000 — Vendedor: جاستيلوم دانيال
