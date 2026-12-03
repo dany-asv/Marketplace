@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 24 anuncios disponibles.
+Total: 25 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -34,3 +34,4 @@ Total: 24 anuncios disponibles.
 - 2026-11-15 12:05 — [5 juegos Xbox 360 todos por $600](https://www.facebook.com/marketplace/item/1160799573563758) — $600 — Vendedor: Xhavi Manzanarez
 - 2026-11-15 12:04 — [5 juegos Xbox 360 todos por $600](https://www.facebook.com/marketplace/item/2199088517308928) — $600 — Vendedor: Xhavi Manzanarez
 - 2026-11-18 15:22 — [Discos de Xbox 360 información en la descripción $$](https://www.facebook.com/marketplace/item/1366233108777640) — $900 — Vendedor: Diego Ventura
+- 2026-11-29 19:02 — [Chavo Kart usado](https://www.facebook.com/marketplace/item/2042103219771150) — $1.000 — Vendedor: Dylan Santi

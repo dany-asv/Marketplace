@@ -6,12 +6,13 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 44 anuncios disponibles.
+Total: 49 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
 - 2026-11-17 15:45 — [Nintendo switch oled edición Zelda chipeada 256gb](https://www.facebook.com/marketplace/item/3481680098700457) — GRATIS — Vendedor: Eros Celis
 - 2026-09-10 19:08 — [Nintendo swich chipeado](https://www.facebook.com/marketplace/item/1637118264697418) — GRATIS — Vendedor: Rodriguez Angel
+- 2026-06-12 14:10 — [Switch Normal Lite OLED drift pantalla bateria magia juegos digitales](https://www.facebook.com/marketplace/item/984183594592215) — GRATIS — Vendedor: Vicente Munguia
 - 2026-05-16 11:10 — [NINTENDO SWITCH Libera su potencial Juegos Android y mucho mas](https://www.facebook.com/marketplace/item/2912777539059903) — GRATIS — Vendedor: Vicente Munguia
 - 2026-04-21 13:08 — [Magia para nintendo switch garantizado local establecido](https://www.facebook.com/marketplace/item/5296821210542171) — GRATIS — Vendedor: Vicente Munguia
 - 2026-04-10 17:29 — [CHIPEO NINTENDO SWITCH!!! JUEGOS POPULARES!!!](https://www.facebook.com/marketplace/item/1434723114454125) — GRATIS — Vendedor: Andrea Lopez
@@ -53,4 +54,8 @@ Total: 44 anuncios disponibles.
 - 2026-11-25 12:16 — [Nintendo switch oled chipeada con 49 juegos con emulaladores en caja y accesorios](https://www.facebook.com/marketplace/item/1132960282672345) — $6.500 — Vendedor: Rodriguez Cl
 - 2026-11-24 11:58 — [Nintendo switch oled edición Pokémon](https://www.facebook.com/marketplace/item/30487081660892530) — $6.500 — Vendedor: Marte Verdugo Gil
 - 2026-11-05 17:07 — [Nintendo switch oled chipeada con 33 juegos incluidos en caja con accesorios originales $6500](https://www.facebook.com/marketplace/item/1017064471417768) — $6.500 — Vendedor: Rodriguez Cl
+- 2026-12-02 16:36 — [Nintendo switch oled edición Zelda chiepada 20 juegos a elegir caja y accesorios](https://www.facebook.com/marketplace/item/2776606869425033) — $6.900 — Vendedor: Rodriguez Cl
+- 2026-12-02 15:30 — [Nintendo switch oled edición mario bros en caja funda y accesorios chipeada con 25 juegos](https://www.facebook.com/marketplace/item/1516081403732373) — $6.900 — Vendedor: Rodriguez Cl
+- 2026-12-02 15:28 — [Nintendo switch oled edición splatoon 3 chiepada con 25 juegos](https://www.facebook.com/marketplace/item/1151492724515654) — $6.900 — Vendedor: Rodriguez Cl
+- 2026-12-02 15:27 — [Nintendo switch oled edición pokemo chiepada con 40 juegos](https://www.facebook.com/marketplace/item/4423384844640523) — $6.900 — Vendedor: Rodriguez Cl
 - 2026-11-29 23:01 — [Nintendo Switch OLED | Chipeada | 39 Juegos | En Caja](https://www.facebook.com/marketplace/item/2138258600165812) — $6.900 — Vendedor: Vicente Munguia

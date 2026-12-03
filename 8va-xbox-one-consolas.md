@@ -6,20 +6,20 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 103 anuncios disponibles.
+Total: 107 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
 - 2026-11-22 13:49 — [Xbox one s se cambia por laptop](https://www.facebook.com/marketplace/item/1222921956730670) — GRATIS — Vendedor: Luigi Perez
 - 2026-10-15 09:48 — [Xbox one x (PARA REFACCIONES)](https://www.facebook.com/marketplace/item/983419331474849) — GRATIS — Vendedor: Soto J Alv
 - 2026-08-18 22:22 — [X box one s](https://www.facebook.com/marketplace/item/1789999382354093) — GRATIS — Vendedor: Brenda Luque Gastelum
-- 2026-07-02 19:08 — [Xbox one consola de video juegos](https://www.facebook.com/marketplace/item/1675314380209332) — GRATIS — Vendedor: Diegon Perron
 - 2026-11-19 19:26 — [Xbox one](https://www.facebook.com/marketplace/item/1718246443248101) — $2 — Vendedor: Natanael Zalas
 - 2026-10-06 09:56 — [Xbox one s](https://www.facebook.com/marketplace/item/1665027725028274) — $4 — Vendedor: Jesus Eduardo
 - 2026-11-25 22:28 — [Consola Xbox One (Para Reparación o Piezas)](https://www.facebook.com/marketplace/item/1619396206603842) — $500 — Vendedor: Pedro Soto
 - 2026-11-19 10:30 — [Xbox one reparar/ piezas](https://www.facebook.com/marketplace/item/2131123950839515) — $700 — Vendedor: Carlos Barrera
 - 2026-11-24 06:04 — [Xbox one fat para reparación o piezas](https://www.facebook.com/marketplace/item/1937180530602658) — $755 — Vendedor: Saul Pacheco
 - 2026-11-25 12:08 — [Xbox one normal con todos sus cables sin control](https://www.facebook.com/marketplace/item/1520583753278916) — $999 — Vendedor: Antoni Tony
+- 2026-12-02 14:01 — [Xbox one negro](https://www.facebook.com/marketplace/item/1167906242364030) — $1.000 — Vendedor: JM Ochoa
 - 2026-11-17 19:25 — [Xbox one s](https://www.facebook.com/marketplace/item/1962609144715610) — $1.000 — Vendedor: Kdidjdufj Kxixjxukf
 - 2026-11-05 16:02 — [Consolas xbox one para reparar o refaccion ,1 prende y se apaga ,la otra no prende,int.inbox](https://www.facebook.com/marketplace/item/1147644514632597) — $1.000 — Vendedor: Cristian Reyes
 - 2026-07-03 11:08 — [Se vende Xbox one 500 gb](https://www.facebook.com/marketplace/item/1537292831216459) — $1.000 — Vendedor: Jesus Balderrama
@@ -44,12 +44,14 @@ Total: 103 anuncios disponibles.
 - 2026-11-15 22:30 — [Xbox one 1tb](https://www.facebook.com/marketplace/item/1688688382775535) — $1.700 — Vendedor: Josemiguel Vizcarra
 - 2026-11-13 06:53 — [Xbox one, 2 controles y juegos digitales](https://www.facebook.com/marketplace/item/1892108945541837) — $1.700 — Vendedor: Yajahira Torres Soto
 - 2026-10-17 15:20 — [Xbox one un control el otro no prendió](https://www.facebook.com/marketplace/item/1428099455956846) — $1.700 — Vendedor: Ezequiel Valdez
+- 2026-12-02 17:44 — [Xbox one S](https://www.facebook.com/marketplace/item/1703537644530834) — $1.800 — Vendedor: Dany Gonzalez
 - 2026-11-21 16:36 — [XBOX ONE S 500 GB](https://www.facebook.com/marketplace/item/1042829645497662) — $1.800 — Vendedor: Jose Reyes
 - 2026-10-17 10:06 — [Xbox one fat](https://www.facebook.com/marketplace/item/2200525530899259) — $1.800 — Vendedor: Jesus Bojorquez
 - 2026-07-23 20:20 — [Xbox one s de 1tb con 1 control inalámbrico y sus cables, todo funciona bien solo tiene detallitos e](https://www.facebook.com/marketplace/item/1820119675454237) — $1.800 — Vendedor: Antoni Tony
 - 2026-11-29 18:49 — [Xbox One S (Sin Control)](https://www.facebook.com/marketplace/item/1913760250075218) — $1.900 — Vendedor: Eduardo Guerrero
 - 2026-11-06 15:14 — [Xbox One](https://www.facebook.com/marketplace/item/1001660172998720) — $1.900 — Vendedor: Jisus Escalante
 - 2026-09-14 12:08 — [xbox one](https://www.facebook.com/marketplace/item/1623677052665464) — $1.900 — Vendedor: Sotto Juanon
+- 2026-12-01 19:57 — [Xbox One S](https://www.facebook.com/marketplace/item/1847675679769685) — $2.000 — Vendedor: Dany Gonzalez
 - 2026-11-29 16:31 — [Xbox one fat](https://www.facebook.com/marketplace/item/1190441993640045) — $2.000 — Vendedor: Gael Tarazon
 - 2026-11-25 12:36 — [Xbox one s](https://www.facebook.com/marketplace/item/1166763925717878) — $2.000 — Vendedor: Miriam Salcedo
 - 2026-11-12 17:37 — [Xbox one s de 512](https://www.facebook.com/marketplace/item/1789933245612703) — $2.000 — Vendedor: Bianca Espinoza
@@ -85,6 +87,7 @@ Total: 103 anuncios disponibles.
 - 2026-10-02 19:12 — [Xbox one x 1T](https://www.facebook.com/marketplace/item/2215120659421045) — $2.600 — Vendedor: Saul Lopez
 - 2026-11-08 00:27 — [Xbox one S de 1 tera](https://www.facebook.com/marketplace/item/1132394109682783) — $2.700 — Vendedor: Markis Lz
 - 2026-06-03 19:45 — [Xbox one S 1tb](https://www.facebook.com/marketplace/item/2056711251550748) — $2.800 — Vendedor: RG Bustamante
+- 2026-12-02 12:21 — [XBOX ONE S](https://www.facebook.com/marketplace/item/1486947900209825) — $3.000 — Vendedor: Karen Guzman
 - 2026-11-28 21:33 — [Consola xbox One S edición ilimitada de minecraft+3 controles+cables+juegos -3,000](https://www.facebook.com/marketplace/item/1468917485212619) — $3.000 — Vendedor: Ferr Bt
 - 2026-11-27 12:01 — [Xbox one S de 1T](https://www.facebook.com/marketplace/item/1851430302861674) — $3.000 — Vendedor: David González
 - 2026-11-22 12:44 — [Xbox one S](https://www.facebook.com/marketplace/item/2566330467177893) — $3.000 — Vendedor: Luis Trueba
@@ -95,6 +98,7 @@ Total: 103 anuncios disponibles.
 - 2026-12-01 15:52 — [Xbox One S con 2 controles](https://www.facebook.com/marketplace/item/1940440003987037) — $3.300 — Vendedor: KA CE
 - 2026-11-18 16:18 — [Xbox one s](https://www.facebook.com/marketplace/item/2208067957254628) — $3.300 — Vendedor: Nadia Aragon
 - 2026-08-05 08:37 — [🔴Consola Xbox One S](https://www.facebook.com/marketplace/item/1052615480567925) — $3.400 — Vendedor: Montesito Leyva
+- 2026-12-02 20:15 — [Xbox One S](https://www.facebook.com/marketplace/item/32132063659717481) — $3.500 — Vendedor: Rodrigo Hernandez
 - 2026-12-01 11:04 — [Xbox One Edición Call of Duty (Sentinel Task Force)](https://www.facebook.com/marketplace/item/1024561166671364) — $3.500 — Vendedor: Eduardo ML
 - 2026-11-22 23:52 — [Xbox one s (1 TB)](https://www.facebook.com/marketplace/item/1492230369457144) — $3.500 — Vendedor: Alex Uribe
 - 2026-11-21 13:09 — [Xbox One](https://www.facebook.com/marketplace/item/2051655308868534) — $3.500 — Vendedor: Victor Echevarria

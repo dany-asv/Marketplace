@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 127 anuncios disponibles.
+Total: 129 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -26,6 +26,7 @@ Total: 127 anuncios disponibles.
 - 2026-09-07 07:12 — [Ps4](https://www.facebook.com/marketplace/item/1698594647911507) — $200 — Vendedor: Daniel Palacios
 - 2025-12-08 01:14 — [Video para ps4](https://www.facebook.com/marketplace/item/1425794382295880) — $950 — Vendedor: Alonso Vlz
 - 2026-11-22 17:11 — [Ps4 chipiada](https://www.facebook.com/marketplace/item/1887356292618908) — $1.300 — Vendedor: Juan Flores
+- 2026-11-17 16:46 — [Play Station 4](https://www.facebook.com/marketplace/item/2647526252376382) — $1.500 — Vendedor: Alejandro Fierro
 - 2026-11-08 12:04 — [Ps4](https://www.facebook.com/marketplace/item/1167132786270740) — $1.500 — Vendedor: Luis Rey
 - 2026-09-12 15:02 — [Vendo ps4 fat 500 gb](https://www.facebook.com/marketplace/item/1001959296235355) — $1.500 — Vendedor: Isabel Marquez
 - 2026-05-16 13:01 — [Ps4](https://www.facebook.com/marketplace/item/1678170283333636) — $1.500 — Vendedor: Axl Soto
@@ -93,6 +94,7 @@ Total: 127 anuncios disponibles.
 - 2026-08-24 08:19 — [🔴 Playstation 4](https://www.facebook.com/marketplace/item/1988477228533621) — $2.900 — Vendedor: Montesito Leyva
 - 2026-08-05 14:57 — [PLAYSTATION FAT (ps4) incluye control de spiderman y dos juegos (days gone) (injustice 2)](https://www.facebook.com/marketplace/item/1036014959350391) — $2.900 — Vendedor: Roberto Valenzuela
 - 2026-08-14 09:25 — [Ps4 con varios juegos, ps plus y periféricos completos sin detalles](https://www.facebook.com/marketplace/item/1367928004848573) — $2.999 — Vendedor: Danielito Soto
+- 2026-12-02 11:32 — [PLAYSTATION 4](https://www.facebook.com/marketplace/item/2428570494636475) — $3.000 — Vendedor: Caro Jackson
 - 2026-11-06 17:52 — [Play station 4 en venta sin fallas dos controles](https://www.facebook.com/marketplace/item/1129822423273774) — $3.000 — Vendedor: Adan Uribe
 - 2026-10-17 13:48 — [Play Station 4](https://www.facebook.com/marketplace/item/1850780232947855) — $3.000 — Vendedor: Adriel D. Aguirre Lopez
 - 2026-09-29 09:58 — [Playstation 4 cable de corriente, cargador,control y 1 juego ... RESTAURADO (no se acepta cambio)](https://www.facebook.com/marketplace/item/1381650580352552) — $3.000 — Vendedor: Jhosephina Zemag

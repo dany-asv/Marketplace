@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 210 anuncios disponibles.
+Total: 211 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -118,6 +118,7 @@ Total: 210 anuncios disponibles.
 - 2026-06-12 18:01 — [Juegos Ps4-Ps5](https://www.facebook.com/marketplace/item/1552417576245577) — $499 — Vendedor: Maria CL
 - 2026-11-25 20:17 — [Se venden videojuegos](https://www.facebook.com/marketplace/item/2208636650082985) — $500 — Vendedor: Jazmin Invitaciones Digitales
 - 2026-11-25 20:16 — [Se venden videojuegos](https://www.facebook.com/marketplace/item/1489949003232417) — $500 — Vendedor: Jazmin Invitaciones Digitales
+- 2026-11-23 16:32 — [FIFA 2026 NUEVO](https://www.facebook.com/marketplace/item/29554873700810776) — $500 — Vendedor: Agueda Valdez
 - 2026-11-12 00:28 — [JUEGOS PS5 PS4](https://www.facebook.com/marketplace/item/4150726945058000) — $500 — Vendedor: Dante Esquer
 - 2026-11-10 16:22 — [Se vende videojuegos](https://www.facebook.com/marketplace/item/998895912926631) — $500 — Vendedor: Jazmin Invitaciones Digitales
 - 2026-11-10 16:20 — [Se venden videojuegos](https://www.facebook.com/marketplace/item/1483446283640714) — $500 — Vendedor: Jazmin Invitaciones Digitales

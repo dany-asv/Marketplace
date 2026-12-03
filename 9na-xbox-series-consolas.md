@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 63 anuncios disponibles.
+Total: 61 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -34,7 +34,6 @@ Total: 63 anuncios disponibles.
 - 2026-11-12 13:18 — [Xbox Series S](https://www.facebook.com/marketplace/item/1812497573362067) — $4.000 — Vendedor: Alexis Herrera
 - 2026-10-12 11:08 — [Xbox series S](https://www.facebook.com/marketplace/item/2001903044099661) — $4.000 — Vendedor: Fernando Espinoza
 - 2026-09-09 15:46 — [Xbox series S](https://www.facebook.com/marketplace/item/1153619076990595) — $4.000 — Vendedor: Ochia Oscar
-- 2026-09-04 14:40 — [Xbox Series S](https://www.facebook.com/marketplace/item/1600511058440729) — $4.000 — Vendedor: Victor Juárez
 - 2026-10-18 22:32 — [Xbox series S](https://www.facebook.com/marketplace/item/1934202568030559) — $4.500 — Vendedor: Julio Castro
 - 2026-08-19 15:09 — [Xbox series S (2 controles)](https://www.facebook.com/marketplace/item/28247674024923868) — $4.500 — Vendedor: Julio Castro
 - 2026-05-23 22:34 — [Xbox Series S de OPORTUNIDAD](https://www.facebook.com/marketplace/item/27209679722004533) — $4.500 — Vendedor: David Preciado
@@ -43,7 +42,6 @@ Total: 63 anuncios disponibles.
 - 2026-12-01 14:13 — [VENDO XBOX SERIES S](https://www.facebook.com/marketplace/item/2227147958229912) — $5.200 — Vendedor: Luis Carrillo
 - 2026-11-22 12:11 — [Xbox Series S 512gb](https://www.facebook.com/marketplace/item/1883813799440710) — $5.500 — Vendedor: Victor Juárez
 - 2026-11-22 12:10 — [Xbox Series S 512gb](https://www.facebook.com/marketplace/item/2772684186538756) — $5.500 — Vendedor: Victor Juárez
-- 2026-11-19 20:32 — [Xbox Series S](https://www.facebook.com/marketplace/item/2633433353838557) — $5.500 — Vendedor: Victor Juárez
 - 2026-10-27 15:36 — [Xbox series S](https://www.facebook.com/marketplace/item/1652499659814866) — $5.500 — Vendedor: Cecilia Carrillo
 - 2026-06-30 11:01 — [Xbox series S 512 Gb](https://www.facebook.com/marketplace/item/1725399321934816) — $5.500 — Vendedor: Antonio Sapien
 - 2026-11-28 21:46 — [Xbox Series S](https://www.facebook.com/marketplace/item/1691305629113685) — $6.000 — Vendedor: Roman Mora

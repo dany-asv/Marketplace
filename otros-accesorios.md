@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 160 anuncios disponibles.
+Total: 164 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -49,6 +49,7 @@ Total: 160 anuncios disponibles.
 - 2026-05-29 19:56 — [Cable rca xbox ps3 n64 game cube ps1 ps2 x360e](https://www.facebook.com/marketplace/item/1713292816518615) — $150 — Vendedor: Alma Valdez
 - 2026-05-29 19:56 — [Cable rca ps2 ps3 n64 game cube x360](https://www.facebook.com/marketplace/item/3154935308026262) — $150 — Vendedor: Alma Valdez
 - 2026-08-20 11:03 — [Cargador para Ds Lite, Dsi, 2ds y 3ds, psp, Game boy](https://www.facebook.com/marketplace/item/1728343671701370) — $180 — Vendedor: Stargames Valenzuela
+- 2026-08-30 14:58 — [Mando compatible con nintendo](https://www.facebook.com/marketplace/item/1091526306717383) — $200 — Vendedor: Ivan Espinoza
 - 2026-08-05 13:05 — [Control joystick 🕹️ ps4, Xbox, ps5 y joycon](https://www.facebook.com/marketplace/item/1554609499652759) — $200 — Vendedor: Stargames Valenzuela
 - 2026-08-11 19:45 — [🎮 Soporte para 2 controles y audífonos gamer 🎧](https://www.facebook.com/marketplace/item/2047322689217529) — $210 — Vendedor: Maximiliano Araya
 - 2026-11-27 19:19 — [Audífonos gamer KZ GALE entrada auxiliar S250 y tipo C $350](https://www.facebook.com/marketplace/item/1752982492458744) — $250 — Vendedor: Lilia Vazquez
@@ -82,7 +83,6 @@ Total: 160 anuncios disponibles.
 - 2026-07-15 13:50 — [Control de juegos Bluetooth para celular Android/IOS](https://www.facebook.com/marketplace/item/1348987123409236) — $399 — Vendedor: Jesus Vega Mendoza
 - 2026-11-28 18:03 — [Control thunderobot](https://www.facebook.com/marketplace/item/1876541776706944) — $400 — Vendedor: Ernesto Davalos
 - 2026-11-17 20:42 — [Control de Xbox](https://www.facebook.com/marketplace/item/3776954765787496) — $400 — Vendedor: Alvarito Barraza
-- 2026-11-16 08:44 — [Control para SWITCH 1 y 2 o PC](https://www.facebook.com/marketplace/item/3037491639945236) — $400 — Vendedor: Elioth Perez
 - 2026-11-03 16:43 — [Controles para ps4, Game cube y super nintendo](https://www.facebook.com/marketplace/item/2222182731673283) — $400 — Vendedor: Stargames Valenzuela
 - 2026-10-16 11:21 — [Controles Nintendo y Pc](https://www.facebook.com/marketplace/item/1311639088486440) — $400 — Vendedor: Miguel Armenta
 - 2026-09-01 21:21 — [Control Gamesir nova Lite](https://www.facebook.com/marketplace/item/1066271605894320) — $400 — Vendedor: Miguel Valdez
@@ -95,6 +95,7 @@ Total: 160 anuncios disponibles.
 - 2026-08-03 09:09 — [Control inalámbrico para Playstation 4, PS 3 y PC](https://www.facebook.com/marketplace/item/1542507743450075) — $450 — Vendedor: Irving Vega
 - 2026-11-12 20:13 — [CONTROL GAMER CON HALL EFFECT, DE ALTA CALIDAD DISEÑO RETRO](https://www.facebook.com/marketplace/item/1607909690535889) — $470 — Vendedor: Paulette Montoya
 - 2026-09-28 00:31 — [Soporte recargable para controles](https://www.facebook.com/marketplace/item/1745053106791450) — $499 — Vendedor: Diego Ruiz
+- 2026-07-25 13:51 — [Control PS4,PS3 y PC - computadora](https://www.facebook.com/marketplace/item/1058422296761265) — $499 — Vendedor: Roberto Vega
 - 2026-11-25 21:56 — [Control Xbox](https://www.facebook.com/marketplace/item/997198082970264) — $500 — Vendedor: Pedro Soto
 - 2026-11-25 00:14 — [control de xbox](https://www.facebook.com/marketplace/item/29738391282518700) — $500 — Vendedor: Sebastian Zuñiga
 - 2026-11-21 18:43 — [🔥🎮 ¡PREPARA TU XBOX SERIES S PARA EL GTA 6! 🎮🔥 No esperes a que tu consola falle.](https://www.facebook.com/marketplace/item/2087560951898385) — $500 — Vendedor: Joel Efrain Aguayo
@@ -112,7 +113,9 @@ Total: 160 anuncios disponibles.
 - 2026-11-13 19:58 — [CONTROL QRD FERROX M5](https://www.facebook.com/marketplace/item/1121381627172905) — $600 — Vendedor: Matio Perez
 - 2026-10-22 20:21 — [800 pesos control de xbox acepto cambios](https://www.facebook.com/marketplace/item/1925127148501408) — $600 — Vendedor: Manuel Ochoa
 - 2026-11-16 13:03 — [Aproveche. Audifonos IEM KZ VADER PRO con Switches a solo $650](https://www.facebook.com/marketplace/item/1533400768843860) — $650 — Vendedor: Lilia Vazquez
+- 2026-12-02 20:59 — [Controles Xbox](https://www.facebook.com/marketplace/item/913062885167439) — $699 — Vendedor: Chris Ramirez
 - 2026-11-19 14:09 — [Control Xbox one series todo le funciona sin detalles ni drift](https://www.facebook.com/marketplace/item/30225252963742368) — $699 — Vendedor: Antoni Tony
+- 2026-12-02 18:39 — [Control de Xbox](https://www.facebook.com/marketplace/item/1151350381010354) — $700 — Vendedor: Markitos Quintero
 - 2026-11-25 12:43 — [Control para Xbox](https://www.facebook.com/marketplace/item/1692957779139006) — $700 — Vendedor: Ricardo Gastélum
 - 2026-11-25 07:17 — [Control de xbox rojo](https://www.facebook.com/marketplace/item/1455322366651752) — $700 — Vendedor: Carlos Aviles
 - 2026-11-16 18:31 — [Mouse Gamer Logitech G305](https://www.facebook.com/marketplace/item/2686251115159721) — $800 — Vendedor: Victor Ciax
@@ -134,8 +137,10 @@ Total: 160 anuncios disponibles.
 - 2026-11-10 16:27 — [Volante para videojuegos](https://www.facebook.com/marketplace/item/1465493755011389) — $1.200 — Vendedor: Fer Laurean
 - 2026-10-15 17:30 — [Control Xbox pro](https://www.facebook.com/marketplace/item/2624830337945887) — $1.200 — Vendedor: Jesus Valenzuela
 - 2026-10-31 13:27 — [Capturadora interna ezcap 324B Live Game raw -4k](https://www.facebook.com/marketplace/item/1431366592417284) — $1.250 — Vendedor: Alonso Vlz
+- 2026-12-02 14:16 — [Control gamesir nintendo switch 1 y 2, iPhone, Android, celulares, tablet y pc.](https://www.facebook.com/marketplace/item/1129976896463916) — $1.500 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-30 20:42 — [Control xbox nano](https://www.facebook.com/marketplace/item/2923575544671796) — $1.500 — Vendedor: Daniel Gaspar
 - 2026-11-30 10:31 — [Control gamesir nintendo switch 1 y 2, iPhone, Android, celulares, tablet y pc.](https://www.facebook.com/marketplace/item/1481532744158338) — $1.500 — Vendedor: Jesus Gilberto Alvarez Vega
+- 2026-12-02 14:16 — [Gamesir control PC y nintendo switch](https://www.facebook.com/marketplace/item/1866559228021284) — $1.700 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-30 10:31 — [Gamesir control PC y nintendo switch](https://www.facebook.com/marketplace/item/1414013880537587) — $1.700 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-12-01 15:54 — [Control Series Élite 2 para Xbox, Pc, móvil](https://www.facebook.com/marketplace/item/1619211686628553) — $1.800 — Vendedor: KA CE
 - 2026-11-18 12:32 — [Control Xbox Elite Series](https://www.facebook.com/marketplace/item/1151460890680998) — $2.000 — Vendedor: Jesus Miguel Montoya Machado
@@ -148,7 +153,6 @@ Total: 160 anuncios disponibles.
 - 2026-11-26 16:59 — [Pedales y volante para consola](https://www.facebook.com/marketplace/item/1814404822942809) — $2.800 — Vendedor: Carlos Orduño
 - 2026-11-20 19:27 — [Control gta 6](https://www.facebook.com/marketplace/item/1214200271064531) — $2.800 — Vendedor: Erick Pellegrini Acosta
 - 2026-11-30 23:18 — [Volante Logitech](https://www.facebook.com/marketplace/item/1506310254751229) — $3.000 — Vendedor: Marlo Vega
-- 2026-11-18 14:03 — [Volante LOGITECH G29](https://www.facebook.com/marketplace/item/29525325333730051) — $3.000 — Vendedor: Kislev German
 - 2026-08-24 10:01 — [Volante HORI Racing Wheel APEX RWA PS5 / PS4 + Pedales](https://www.facebook.com/marketplace/item/4870465389907191) — $3.000 — Vendedor: Luis Gonzalez
 - 2026-10-03 16:13 — [🏎️🔥 VOLANTE HORI RACING WHEEL APEX PARA PS5/PS4/PC 🔥](https://www.facebook.com/marketplace/item/1637838897733735) — $3.100 — Vendedor: Joseph Apodaca
 - 2026-10-16 19:24 — [Volante Logitech G920 entrego en Alamos country perfectas condiciones](https://www.facebook.com/marketplace/item/2897779090584136) — $3.200 — Vendedor: Karla Morales

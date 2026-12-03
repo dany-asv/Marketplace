@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 81 anuncios disponibles.
+Total: 83 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -51,6 +51,7 @@ Total: 81 anuncios disponibles.
 - 2026-10-29 13:49 — [Pro controller para switch y PC de la línea evolutiva de gengar](https://www.facebook.com/marketplace/item/1475254827808560) — $350 — Vendedor: Jonh Lopez
 - 2026-09-17 21:20 — [Funda uso rudo nintendo Swich](https://www.facebook.com/marketplace/item/1870834753885268) — $350 — Vendedor: Alma Valdez
 - 2026-08-28 15:50 — [Memoria de 128gb micro SD original para Nintendo switch](https://www.facebook.com/marketplace/item/1128289490198218) — $350 — Vendedor: Antoni Tony
+- 2026-12-02 14:16 — [Estuche Zelda nintendo switch](https://www.facebook.com/marketplace/item/3299161876951328) — $360 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-21 09:08 — [Estuche Zelda nintendo switch](https://www.facebook.com/marketplace/item/1536518151695893) — $360 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-10-09 20:26 — [Cargador nintendo Swich generico](https://www.facebook.com/marketplace/item/4478131282398391) — $390 — Vendedor: Alma Valdez
 - 2026-11-26 02:12 — [Nintendo switch joycons rgb](https://www.facebook.com/marketplace/item/1469461731966539) — $400 — Vendedor: Francisco Javier Leyva Duran
@@ -79,6 +80,7 @@ Total: 81 anuncios disponibles.
 - 2026-10-16 21:53 — [Juego + control de Nintendo switch](https://www.facebook.com/marketplace/item/1088916497222457) — $800 — Vendedor: Iván Sánchez Burgueño
 - 2026-10-16 18:50 — [Control gamer para PC, Android, iOS y Nintendo switch (precio negociable)](https://www.facebook.com/marketplace/item/1151989644059603) — $800 — Vendedor: Armando Armenta
 - 2026-06-29 22:52 — [Joycons Nintendo switch oled en 800 el par están en muy buenas condiciones](https://www.facebook.com/marketplace/item/1731097157887307) — $800 — Vendedor: Antoni Tony
+- 2026-06-22 20:02 — [Controles Nintendo switch](https://www.facebook.com/marketplace/item/1710287466794024) — $800 — Vendedor: Bianey Alejandra Muñoz Herrera
 - 2026-06-09 16:19 — [Dock, cargador y control para Nintendo switch todo original y en buenas condiciones en $800$ todo](https://www.facebook.com/marketplace/item/1373130771358437) — $800 — Vendedor: Antoni Tony
 - 2026-11-17 07:36 — [Base para tele Nintendo swicht](https://www.facebook.com/marketplace/item/1657275099135694) — $900 — Vendedor: Perla Urquidy
 - 2026-08-16 14:04 — [Par de joycon 900 par rosa y verde $800](https://www.facebook.com/marketplace/item/1982253825773260) — $900 — Vendedor: Stargames Valenzuela

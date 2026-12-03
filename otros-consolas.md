@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 174 anuncios disponibles.
+Total: 179 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -57,6 +57,7 @@ Total: 174 anuncios disponibles.
 - 2026-11-07 15:11 — [Consola sup 400 juegos](https://www.facebook.com/marketplace/item/2129461857691504) — $150 — Vendedor: Diana Soto
 - 2026-08-10 23:53 — [CONSOLA MULTIJUEGOS EN LIQUIDACIÓN](https://www.facebook.com/marketplace/item/2473173663177039) — $150 — Vendedor: Santiago Sanchez
 - 2026-11-06 22:02 — [Consola de videojuegos retro para niños, 500 juegos clasicos de nintendo](https://www.facebook.com/marketplace/item/1120271460858118) — $249 — Vendedor: Angel SG
+- 2026-12-01 17:26 — [Mini consola retro con 620 juegos](https://www.facebook.com/marketplace/item/1003263456190783) — $250 — Vendedor: Jose Marquez
 - 2026-11-11 13:48 — [Mini Consola Retro con 620 Juegos](https://www.facebook.com/marketplace/item/1483161533725482) — $250 — Vendedor: Ana Sofía
 - 2026-11-11 12:06 — [Mini Consola Retro con 620 Juegos](https://www.facebook.com/marketplace/item/2618193315306165) — $250 — Vendedor: Karyme Baldenebro
 - 2026-11-10 16:31 — [Mini Consola Retro con 620 Juegos](https://www.facebook.com/marketplace/item/993870053779759) — $250 — Vendedor: Karyme Baldenebro
@@ -94,7 +95,9 @@ Total: 174 anuncios disponibles.
 - 2026-10-15 07:18 — [Chipeo PS3 HEN Desde $570 - Incluye Tienda con Todos los Juegos - Servicio Profesional](https://www.facebook.com/marketplace/item/1426287806329676) — $570 — Vendedor: Alberto Heredia
 - 2026-12-01 15:10 — [🎁🎧Consola con retro 2 🎮🖥🎮 controles inalámbricos 2.4G 7 Conexión HDMI (calidad 4K)](https://www.facebook.com/marketplace/item/2336007677192481) — $600 — Vendedor: Zepeda Valentina
 - 2026-12-01 15:09 — [❗️GAME STICK ULTRA❗️4K 30,000 JUEGOS💥2 CONTROLES TIPO PS5‼️ SERVICIO A DOMICILIO✅️🏡🛵💨](https://www.facebook.com/marketplace/item/1043362872119381) — $600 — Vendedor: Zepeda Valentina
+- 2026-12-01 15:07 — [🎮🚨Consola retro con 2 controles inalámbricos 2.4G 7 Conexión HDMI (calidad 4K) V Plug & Play🎁](https://www.facebook.com/marketplace/item/1464661278442836) — $600 — Vendedor: Zepeda Valentina
 - 2026-12-01 15:06 — [🟥Game Stick Pro🟥🎮 ❗️4K❗️30 Mil Juegos✅️2 Controles✅️3 Meses Garantia✅️Envios A Domicilio✅️🏡](https://www.facebook.com/marketplace/item/2276899476224820) — $600 — Vendedor: Zepeda Valentina
+- 2026-12-01 12:56 — [Game consolé R36s](https://www.facebook.com/marketplace/item/2484524652315677) — $600 — Vendedor: Arisbelly Soto
 - 2026-11-11 17:13 — [🛑🎮GAME STICK PRO🎅🛑30 MIL JUEGOS 44 EMULADORES‼️XBOX🕳PS🕳PSP🕳NINTENDO🕳NEO GEO🕳N64🕳ATARI✅️](https://www.facebook.com/marketplace/item/2009144643105951) — $600 — Vendedor: Eduardo Llamas
 - 2026-09-26 09:17 — [‼️SUPER CONSOLA 30 MIL JUEGOS‼️ATARI,GAME BOY,XBOX,NEO GEO,NINTENDO,N64,ETC✅️🆕️🏡🛵💨](https://www.facebook.com/marketplace/item/1621089452735443) — $600 — Vendedor: Eduardo Llamas
 - 2026-11-11 16:18 — [Consola M15 Pro 4K con +20000 Juegos](https://www.facebook.com/marketplace/item/1855719722280149) — $650 — Vendedor: Jose Torres
@@ -125,11 +128,13 @@ Total: 174 anuncios disponibles.
 - 2026-07-13 14:31 — [Consolas r36s](https://www.facebook.com/marketplace/item/1376565247725425) — $999 — Vendedor: Emilio Montenegro
 - 2026-11-15 20:45 — [Consola de videojuegos retro KS36🎮](https://www.facebook.com/marketplace/item/2230485104236354) — $1.000 — Vendedor: Leonor Elii
 - 2026-11-09 15:17 — [Magia para Xbox Series S y X , juegos de nintendo en Xbox Series S y X](https://www.facebook.com/marketplace/item/2228101624756533) — $1.000 — Vendedor: Persival Carlos Aguilar Mondragon
-- 2026-09-26 13:14 — [Consola game boy](https://www.facebook.com/marketplace/item/1579548780520277) — $1.400 — Vendedor: Miguel Oc
+- 2026-12-01 23:06 — [Consola R36 Ultra](https://www.facebook.com/marketplace/item/1138508012224016) — $1.199 — Vendedor: Alin Cm
+- 2026-12-01 13:17 — [Consola Multijuegos R36 ULTRA](https://www.facebook.com/marketplace/item/29156440057381163) — $1.200 — Vendedor: FP CC
+- 2026-12-01 13:10 — [Consola Multijuegos R36 ULTRA](https://www.facebook.com/marketplace/item/1165978563064799) — $1.200 — Vendedor: Dilan Mateo Muños
+- 2026-12-01 13:01 — [Consola Multijuegos R36 ULTRA](https://www.facebook.com/marketplace/item/1413411267256645) — $1.200 — Vendedor: Jesus Alameda
 - 2026-11-17 07:03 — [‼️Tablero Uso Rudo‼️Retro Arcade Uso Rudo✅️30 Mil Juegos🎮 Sega,Nintendo,Atari,Xbox,Game,Boy Etc😃✅️](https://www.facebook.com/marketplace/item/2696641717511016) — $1.500 — Vendedor: Manuel Rojo
 - 2026-11-11 17:10 — [📛CONSOLA X80📛60 MIL JUEGOS✅️ ADAPTABLE A TV💥 HD 💥 ENVIOS A DOMICILIO‼️GARANTIA DE 1 AÑO👌](https://www.facebook.com/marketplace/item/4685549918397577) — $1.500 — Vendedor: Eduardo Llamas
 - 2026-11-07 18:15 — [Consola M27 NUEVAS](https://www.facebook.com/marketplace/item/1659378839044542) — $1.500 — Vendedor: Zamver Zamver
-- 2026-11-05 13:49 — [Consolas Nintendo retro](https://www.facebook.com/marketplace/item/1808346203699556) — $1.500 — Vendedor: Héctor Peñuelas
 - 2026-09-27 13:13 — [📛CONSOLAS X80 PLUS📛60 MIL JUEGOS✅️ EMULADORES;SEGA/NINTENDO/NEO GEO/ATARI/XBOX/PLAY STATION✅️🏡](https://www.facebook.com/marketplace/item/1329072195819366) — $1.500 — Vendedor: Eduardo Llamas
 - 2026-09-27 13:12 — [CONSOLA X80💥TIPO NINTENDO SWITCH✅️JUEGOS 3D💥60 MIL JUEGOS 1 AÑO DE GARANTIA👌ENVIOS A DOMICILIO](https://www.facebook.com/marketplace/item/1419647873635382) — $1.500 — Vendedor: Eduardo Llamas
 - 2026-08-20 11:08 — [Nintendo con un juego y un control](https://www.facebook.com/marketplace/item/1071608498708028) — $1.500 — Vendedor: Juan Velazquez
@@ -152,6 +157,7 @@ Total: 174 anuncios disponibles.
 - 2026-11-16 14:45 — [PlayStation](https://www.facebook.com/marketplace/item/1756912518750357) — $2.300 — Vendedor: Axel Camacho
 - 2026-08-21 08:28 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/2527343991074980) — $2.499 — Vendedor: Deled LM
 - 2026-08-16 19:51 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/4122671664689790) — $2.499 — Vendedor: Dulcilandia Dulcería
+- 2026-08-13 07:58 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/4158602784275558) — $2.499 — Vendedor: Jesús Padilla
 - 2026-08-10 20:06 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/3930007853971324) — $2.499 — Vendedor: Deled MX
 - 2026-07-18 10:34 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/2304930030249124) — $2.499 — Vendedor: Victoria MX
 - 2026-05-28 16:57 — [Tablero Arcade / Consola Arcade Pandora Box con 28,890 Videojuegos en 1 3D PANDORA PRO](https://www.facebook.com/marketplace/item/2038548433749962) — $2.499 — Vendedor: Sara Jeisel Castro
@@ -179,7 +185,6 @@ Total: 174 anuncios disponibles.
 - 2026-11-05 12:28 — [Asus Rog Ally Z1 Extreme con SteamOS](https://www.facebook.com/marketplace/item/29231060263172063) — $8.000 — Vendedor: Miguel Vinsmoke
 - 2026-10-12 16:31 — [PC GAMER](https://www.facebook.com/marketplace/item/1103375522448272) — $9.000 — Vendedor: Jesus VC
 - 2026-11-08 10:18 — [Pc gamer](https://www.facebook.com/marketplace/item/4599814786962739) — $10.000 — Vendedor: Santiago Corrales Esquer
-- 2026-11-25 19:46 — [PC GAMER COMPLETA + MONITOR 180Hz](https://www.facebook.com/marketplace/item/1444637377753721) — $10.500 — Vendedor: Fernando Sanchez
 - 2026-11-25 22:05 — [Pc gamer completa](https://www.facebook.com/marketplace/item/1802028517574474) — $12.000 — Vendedor: Pepe Veldez
 - 2026-11-13 08:39 — [Inf.6681162962](https://www.facebook.com/marketplace/item/1548899253765704) — $123.456 — Vendedor: Pablo Altamirano
 - 2025-12-25 11:59 — [Venta PostNavideña 25Dic2025](https://www.facebook.com/marketplace/item/886274910461386) — $5.555.555 — Vendedor: Mi Ge Ru

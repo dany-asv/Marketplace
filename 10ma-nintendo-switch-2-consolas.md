@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 25 anuncios disponibles.
+Total: 26 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -33,5 +33,6 @@ Total: 25 anuncios disponibles.
 - 2026-11-18 13:32 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/3214350868899786) — $10.500 — Vendedor: David Cañedo
 - 2026-11-13 09:10 — [Nintendo Switch 2](https://www.facebook.com/marketplace/item/29051586167803770) — $10.500 — Vendedor: Fernando Gonzales
 - 2026-11-24 05:28 — [Nintendo switch 2 edición Mario kart world](https://www.facebook.com/marketplace/item/1881565959936852) — $11.000 — Vendedor: Marte Verdugo Gil
+- 2026-12-02 12:51 — [Nintendo switch 2 NUEVA](https://www.facebook.com/marketplace/item/1413565020594580) — $11.500 — Vendedor: Luis Adrian Verdugo
 - 2026-11-07 18:23 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/1003084698786982) — $11.800 — Vendedor: Josue Iras
 - 2026-11-27 13:13 — [Nintendo Switch 2 Nueva Sellada + The Legend of Zelda: Ocarina of Time](https://www.facebook.com/marketplace/item/913092138483229) — $12.000 — Vendedor: Adolfo Reyes

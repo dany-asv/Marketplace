@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 263 anuncios disponibles.
+Total: 259 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -101,8 +101,6 @@ Total: 263 anuncios disponibles.
 - 2026-06-15 14:40 — [Dragon Ball FighterZ para Switch](https://www.facebook.com/marketplace/item/985266987598836) — $400 — Vendedor: Maria Beatriz Valenzuela
 - 2026-06-15 14:36 — [Dragon Ball FighterZ para Switch](https://www.facebook.com/marketplace/item/958898993905269) — $400 — Vendedor: Maria Beatriz Valenzuela
 - 2026-03-14 15:11 — [Bluey para switch](https://www.facebook.com/marketplace/item/963284813309184) — $400 — Vendedor: Jesus Eduardo
-- 2026-11-26 23:47 — [Pokémon Violeta Nintendo Switch](https://www.facebook.com/marketplace/item/1819463039321757) — $450 — Vendedor: Alexis Valdez
-- 2026-11-23 08:43 — [Mario oddisey Nintendo switch videojuego](https://www.facebook.com/marketplace/item/1819909195984191) — $450 — Vendedor: Iram A. Payan
 - 2026-11-17 15:23 — [Juegos de Nintendo switch 450 cada uno](https://www.facebook.com/marketplace/item/1710249967378891) — $450 — Vendedor: Antoni Tony
 - 2026-11-10 18:58 — [Juegos switch 450 cada uno](https://www.facebook.com/marketplace/item/2349709749159061) — $450 — Vendedor: Antonio Lopez
 - 2026-10-14 11:18 — [Juego para nintendo switch Minecraft](https://www.facebook.com/marketplace/item/1828072735199656) — $450 — Vendedor: Jose Cass
@@ -212,7 +210,6 @@ Total: 263 anuncios disponibles.
 - 2026-07-13 15:44 — [Mario Kart 8 Deluxe y Súper Mario Oddysey](https://www.facebook.com/marketplace/item/1305094178279725) — $750 — Vendedor: Jorge Trs
 - 2026-11-24 22:11 — [Juegos para Nintendo Switch](https://www.facebook.com/marketplace/item/1489252920080475) — $800 — Vendedor: Maybeth Lopez
 - 2026-11-15 09:07 — [Dragon Ball sparking zero juego Nintendo switch](https://www.facebook.com/marketplace/item/2341833969908938) — $800 — Vendedor: Iram A. Payan
-- 2026-11-04 17:00 — [Se venden Juegos para Nintendo switch](https://www.facebook.com/marketplace/item/1956339339080429) — $800 — Vendedor: Pau Almada
 - 2026-11-04 16:50 — [Juegos para Nintendo switch](https://www.facebook.com/marketplace/item/1491051216291993) — $800 — Vendedor: Pau Almada
 - 2026-10-31 20:28 — [Dragon quest 1,2 y 3 Dragon quest monsters switch Nintendo](https://www.facebook.com/marketplace/item/993081613199277) — $800 — Vendedor: Iram A. Payan
 - 2026-10-26 22:40 — [Juegos Nintendo Switch](https://www.facebook.com/marketplace/item/2206227536944739) — $800 — Vendedor: Daniel Romero
@@ -240,7 +237,6 @@ Total: 263 anuncios disponibles.
 - 2026-11-27 19:31 — [Juegos Nintendo S](https://www.facebook.com/marketplace/item/1517355710241266) — $1.000 — Vendedor: Joheli Ruiz
 - 2026-10-17 17:42 — [Juego Zelda Nintendo switch](https://www.facebook.com/marketplace/item/2781219685627548) — $1.000 — Vendedor: Alexia Ruiz
 - 2026-09-21 15:38 — [Juegos Nintendo Switch](https://www.facebook.com/marketplace/item/4155703067895949) — $1.000 — Vendedor: Karyme Medina
-- 2026-08-27 16:10 — [Juegos de nintendo switch 1 y 2](https://www.facebook.com/marketplace/item/3701239560031403) — $1.000 — Vendedor: Ivan Delval
 - 2026-08-20 11:03 — [Juegos nintendo Switch diferentes precios nuevos y usados](https://www.facebook.com/marketplace/item/4508673346075143) — $1.000 — Vendedor: Stargames Valenzuela
 - 2026-05-08 17:16 — [Juego Para Nintendo Switch 1 Pokémon Lets Go Pikachu.](https://www.facebook.com/marketplace/item/1869956253692200) — $1.000 — Vendedor: Emmanuel Enciso
 - 2026-01-26 15:00 — [Variedad de juegos para Swich](https://www.facebook.com/marketplace/item/2407042423049005) — $1.000 — Vendedor: Jimena Enriquez
