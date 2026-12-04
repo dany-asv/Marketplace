@@ -22,4 +22,4 @@ Total: 13 anuncios disponibles.
 - 2026-11-18 13:25 — [3ds xl chipeada con varios juegos descargados y cargador original, solo detalles estéticos](https://www.facebook.com/marketplace/item/1789170725994468) — $3.100 — Vendedor: Antoni Tony
 - 2026-11-10 18:53 — [3ds xl liberada ya con juegos descargados y viene con su cargador original, tiene detalles estéticos] (https://www.facebook.com/marketplace/item/2644437759337641) — $3.300 — Vendedor: Antonio Lopez
 - 2026-11-27 23:31 — [Nintendo 3ds xl está en buenas condiciones viene con un estuche de Zelda,cargador original y r4 con](https://www.facebook.com/marketplace/item/1692552192380296) — $3.500 — Vendedor: Antoni Tony
-- 2026-10-31 19:47 — [NINTENDO NEW 3ds xl](https://www.facebook.com/marketplace/item/4723905931174660) — $3.900 — Vendedor: Marte Verdugo Gil
+- 2026-12-01 21:49 — [3ds xl](https://www.facebook.com/marketplace/item/1683551769963995) — $4.000 — Vendedor: Alberto Moreno

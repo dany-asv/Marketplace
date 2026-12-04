@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 161 anuncios disponibles.
+Total: 160 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -23,13 +23,13 @@ Total: 161 anuncios disponibles.
 - 2026-02-10 21:47 — [Nintendo switch](https://www.facebook.com/marketplace/item/1440054061128241) — $200 — Vendedor: Eduardo Zazueta
 - 2026-09-11 13:41 — [Nintendo switch](https://www.facebook.com/marketplace/item/1083502440934361) — $400 — Vendedor: Bryan Alexis Soto Villela
 - 2026-11-02 17:34 — [Nintendo.](https://www.facebook.com/marketplace/item/1793392465256969) — $800 — Vendedor: Gerardo Ortizz
-- 2026-11-29 12:49 — [Nintendo switch](https://www.facebook.com/marketplace/item/2563678947500824) — $1.000 — Vendedor: Juan Antonio Valdez Nuñez
 - 2026-08-08 17:30 — [Nintendo](https://www.facebook.com/marketplace/item/4492243184388217) — $1.200 — Vendedor: Marlen Polanco
 - 2026-11-28 18:33 — [Nintendo switch](https://www.facebook.com/marketplace/item/2631735500673937) — $1.500 — Vendedor: Asis Romaas
 - 2026-07-28 23:38 — [Nintendo](https://www.facebook.com/marketplace/item/1095344166218595) — $1.500 — Vendedor: Marlen Polanco
 - 2026-11-22 20:10 — [Nintendo Swith](https://www.facebook.com/marketplace/item/1145797151536288) — $1.700 — Vendedor: Pablo Angel Xzl
 - 2026-11-24 17:43 — [Nintendo switch](https://www.facebook.com/marketplace/item/1427087449194474) — $1.800 — Vendedor: Kayra Garcia
 - 2026-11-18 20:42 — [Nintendo Switch ( detalles estéticos por uso ) funciona al 100% se entrega con protector y estuche](https://www.facebook.com/marketplace/item/2060904268066036) — $1.800 — Vendedor: Jorge A Armenta Payan
+- 2026-12-03 20:10 — [Nintendo Switch ROJA Edición Mario - Pura Tablet V2](https://www.facebook.com/marketplace/item/1695497335584516) — $1.900 — Vendedor: Miguel Armenta
 - 2026-11-17 10:38 — [Nintendo switch](https://www.facebook.com/marketplace/item/4227843517513075) — $1.900 — Vendedor: Angel Ibarra
 - 2026-11-11 20:53 — [Nintendo Switch](https://www.facebook.com/marketplace/item/2622661358146733) — $1.900 — Vendedor: Antonio Palafox
 - 2026-11-11 20:52 — [Nintendo Switch](https://www.facebook.com/marketplace/item/1140352575248205) — $1.900 — Vendedor: Antonio Palafox
@@ -46,7 +46,6 @@ Total: 161 anuncios disponibles.
 - 2026-07-12 15:42 — [Nintendo switch](https://www.facebook.com/marketplace/item/1444467884185413) — $2.500 — Vendedor: Joaquin L Beltran
 - 2026-07-06 14:17 — [Nintendo SWITCH](https://www.facebook.com/marketplace/item/1314242077492479) — $2.500 — Vendedor: Paul de la Herrán
 - 2026-06-30 17:21 — [Nintendo switch con sus accesorios y estuche](https://www.facebook.com/marketplace/item/1343294977157166) — $2.500 — Vendedor: Antoni Tony
-- 2026-12-01 16:26 — [Nintendo switch](https://www.facebook.com/marketplace/item/1939573357029900) — $2.700 — Vendedor: Heriberto Guerrero
 - 2026-11-17 14:52 — [Nintendo switch normal con 2 juegos, cuphead y Mario kart también trae todos sus accesorios original](https://www.facebook.com/marketplace/item/1685407260037214) — $2.700 — Vendedor: Antoni Tony
 - 2026-11-11 14:26 — [Nintendo switch en caja con todos sus accesorios originales y una memoria de 32gb de regalo] (https://www.facebook.com/marketplace/item/3037789636559624) — $2.700 — Vendedor: Antonio Lopez
 - 2026-10-20 19:35 — [Nintendo switch](https://www.facebook.com/marketplace/item/978817785304236) — $2.700 — Vendedor: David Cañedo

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 164 anuncios disponibles.
+Total: 167 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -93,6 +93,7 @@ Total: 164 anuncios disponibles.
 - 2026-09-06 00:20 — [Maletín para guardar Nintendo y sus accesorios](https://www.facebook.com/marketplace/item/2117470195646406) — $450 — Vendedor: Karlita Martinez
 - 2026-08-03 09:10 — [Control Playstation 4 / Playstation 3 / PC Ps3,ps4,pc, gamepad, inalámbrico](https://www.facebook.com/marketplace/item/1852207016188941) — $450 — Vendedor: Jesus Vega Mendoza
 - 2026-08-03 09:09 — [Control inalámbrico para Playstation 4, PS 3 y PC](https://www.facebook.com/marketplace/item/1542507743450075) — $450 — Vendedor: Irving Vega
+- 2026-07-14 13:26 — [🔥 Teclado Mecánico RGB Blanco Gamer Motospeed K87S – Como nuevo](https://www.facebook.com/marketplace/item/2221112082144534) — $450 — Vendedor: Elias Dominguez
 - 2026-11-12 20:13 — [CONTROL GAMER CON HALL EFFECT, DE ALTA CALIDAD DISEÑO RETRO](https://www.facebook.com/marketplace/item/1607909690535889) — $470 — Vendedor: Paulette Montoya
 - 2026-09-28 00:31 — [Soporte recargable para controles](https://www.facebook.com/marketplace/item/1745053106791450) — $499 — Vendedor: Diego Ruiz
 - 2026-07-25 13:51 — [Control PS4,PS3 y PC - computadora](https://www.facebook.com/marketplace/item/1058422296761265) — $499 — Vendedor: Roberto Vega
@@ -123,6 +124,7 @@ Total: 164 anuncios disponibles.
 - 2026-10-07 16:28 — [Headset Xbox](https://www.facebook.com/marketplace/item/1127461089937295) — $800 — Vendedor: Alejandro Roiz
 - 2026-11-16 10:42 — [Audífonos steelseries](https://www.facebook.com/marketplace/item/1841916543807852) — $850 — Vendedor: Carlos AG
 - 2026-06-23 19:42 — [Control de play para iphone](https://www.facebook.com/marketplace/item/938369315875687) — $850 — Vendedor: Nayely Guadalupe Elizalde Sauceda
+- 2026-12-03 12:13 — [Control xbox](https://www.facebook.com/marketplace/item/1571068831723829) — $900 — Vendedor: Guzman Curry
 - 2026-11-26 22:37 — [Control Xbox al 100](https://www.facebook.com/marketplace/item/1458497413136879) — $900 — Vendedor: Daniel Gonzalez
 - 2026-11-19 09:05 — [Control Xbox series, one y pc](https://www.facebook.com/marketplace/item/2378773422935665) — $900 — Vendedor: KA CE
 - 2026-11-18 10:27 — [Controles Xbox series, one, pc](https://www.facebook.com/marketplace/item/2120556252163009) — $900 — Vendedor: KA CE
@@ -149,6 +151,7 @@ Total: 164 anuncios disponibles.
 - 2026-11-12 17:55 — [Volante para xbox y computadora](https://www.facebook.com/marketplace/item/28738335302533636) — $2.200 — Vendedor: Luis Vergara Rojo
 - 2026-11-20 00:04 — [Mouse logitech g pro superstrike x2](https://www.facebook.com/marketplace/item/1718428966563144) — $2.500 — Vendedor: Lily  Rom Av
 - 2026-06-22 17:43 — [volante de carreras inalámbrico Hori Apex para PlayStation 4 y 5.](https://www.facebook.com/marketplace/item/27238785295813220) — $2.500 — Vendedor: Maribel Acosta
+- 2026-06-22 11:37 — [Auriculares inalámbricos Pulse 3D ps4,ps5](https://www.facebook.com/marketplace/item/4685443228367766) — $2.500 — Vendedor: Jesus Sandoval
 - 2026-06-06 17:14 — [almacenamientos externos para xbox](https://www.facebook.com/marketplace/item/3888148057987086) — $2.500 — Vendedor: Axel Cuevas
 - 2026-11-26 16:59 — [Pedales y volante para consola](https://www.facebook.com/marketplace/item/1814404822942809) — $2.800 — Vendedor: Carlos Orduño
 - 2026-11-20 19:27 — [Control gta 6](https://www.facebook.com/marketplace/item/1214200271064531) — $2.800 — Vendedor: Erick Pellegrini Acosta

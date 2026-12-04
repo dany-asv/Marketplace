@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 49 anuncios disponibles.
+Total: 54 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -28,6 +28,7 @@ Total: 49 anuncios disponibles.
 - 2025-12-10 14:30 — [Venta instalación de magia](https://www.facebook.com/marketplace/item/1145253867592240) — $1.500 — Vendedor: Jesus Acosta Mendivil
 - 2026-07-14 17:52 — [Nintendo Switch Chipeo](https://www.facebook.com/marketplace/item/2270532780372382) — $1.600 — Vendedor: Chendez Alonso
 - 2026-11-22 00:21 — [Nintendo Switch Lite Magica](https://www.facebook.com/marketplace/item/2239517456629256) — $2.500 — Vendedor: Javier Alan Plcs
+- 2026-12-03 17:17 — [Nintendo Swich Cambio por Xbox series s más diferencia o vendo](https://www.facebook.com/marketplace/item/28372114019131381) — $3.000 — Vendedor: Bogar Issac Espinoza Montero
 - 2026-11-19 20:08 — [Nintendo switch oled](https://www.facebook.com/marketplace/item/4371831376294610) — $3.000 — Vendedor: Jose Carlos Meza Ochoa
 - 2026-11-23 05:51 — [Nintendi switch](https://www.facebook.com/marketplace/item/1526997599239289) — $3.200 — Vendedor: Thiago Herndz
 - 2026-08-28 15:39 — [Nintendo switch chipeado con más de 10 juegos ya descargados con dock, cargador y estuche](https://www.facebook.com/marketplace/item/1339921581642228) — $3.300 — Vendedor: Antoni Tony
@@ -36,7 +37,6 @@ Total: 49 anuncios disponibles.
 - 2026-02-18 15:38 — [Switch con magia](https://www.facebook.com/marketplace/item/1869427640382285) — $3.500 — Vendedor: Flaco Donde Estas
 - 2026-09-10 19:00 — [Vendo nintendo switch hack](https://www.facebook.com/marketplace/item/2509919082863406) — $3.700 — Vendedor: Pedro Escalante
 - 2026-07-06 14:15 — [Nintendo Switch Chipeada 128gb](https://www.facebook.com/marketplace/item/1000258752611983) — $3.799 — Vendedor: Martin Navarro Nuñez
-- 2026-12-01 19:00 — [Nintendo switch con magia](https://www.facebook.com/marketplace/item/1671212854447290) — $3.800 — Vendedor: Ramon Escalante
 - 2026-11-30 23:33 — [Nintendo switch Liberada 256 gb](https://www.facebook.com/marketplace/item/1114414988298767) — $3.800 — Vendedor: Daniela Trejo
 - 2026-11-29 16:09 — [Nintendo Switch Liberada (256 gb)](https://www.facebook.com/marketplace/item/1463987395931242) — $3.800 — Vendedor: Daniela Trejo
 - 2026-07-29 13:23 — [Nintendo Switch Lite exelente estado con chip y 10 a 15 juegos al gusto, cristal y estuche de regalo](https://www.facebook.com/marketplace/item/1342101971414155) — $3.800 — Vendedor: Stargames Valenzuela
@@ -49,11 +49,16 @@ Total: 49 anuncios disponibles.
 - 2026-03-07 17:54 — [se vende nintendo switch oled hakeado agarra juegos originales y hack trai todo sus accesorios](https://www.facebook.com/marketplace/item/4443454319216533) — $5.000 — Vendedor: Lizeth Romero
 - 2026-01-19 19:15 — [Nintendo switch con magia](https://www.facebook.com/marketplace/item/1217032416720474) — $5.000 — Vendedor: Jaciel Cota Castro
 - 2026-11-19 16:49 — [Switch con magia de 1250gb llena de juegos y ports.](https://www.facebook.com/marketplace/item/2048785065834304) — $5.300 — Vendedor: Jac Vega
+- 2026-12-03 22:31 — [Nintendo Switch](https://www.facebook.com/marketplace/item/3535384099977258) — $5.500 — Vendedor: Gilberto Carrillo
 - 2026-08-02 13:28 — [Nintendo Switch oled con magia de 10 a 15 juegos a tu gusto](https://www.facebook.com/marketplace/item/1052219884241969) — $5.900 — Vendedor: Stargames Valenzuela
 - 2026-08-20 00:02 — [Nintendo switch oled chipeada con 30 juegos incluidos en caja y accesorios originales](https://www.facebook.com/marketplace/item/1978215582896210) — $5.999 — Vendedor: Vicente Munguia
 - 2026-11-25 12:16 — [Nintendo switch oled chipeada con 49 juegos con emulaladores en caja y accesorios](https://www.facebook.com/marketplace/item/1132960282672345) — $6.500 — Vendedor: Rodriguez Cl
 - 2026-11-24 11:58 — [Nintendo switch oled edición Pokémon](https://www.facebook.com/marketplace/item/30487081660892530) — $6.500 — Vendedor: Marte Verdugo Gil
 - 2026-11-05 17:07 — [Nintendo switch oled chipeada con 33 juegos incluidos en caja con accesorios originales $6500](https://www.facebook.com/marketplace/item/1017064471417768) — $6.500 — Vendedor: Rodriguez Cl
+- 2026-12-03 12:08 — [nintendo switch oled nueva en caja con accesorios chipeada con 20 juegos incluidos $6900](https://www.facebook.com/marketplace/item/1702185567921083) — $6.900 — Vendedor: Rodriguez Cl
+- 2026-12-03 11:13 — [Nintendo switch oled edición mario bross en caja accesorios originales chipeada con 20 juegos](https://www.facebook.com/marketplace/item/2064745057376944) — $6.900 — Vendedor: Paulina Flores
+- 2026-12-03 11:12 — [Nintendo switch oled edición splantoon 3 en caja con accesorios originales chipeada con 20 juegos](https://www.facebook.com/marketplace/item/1164591286220099) — $6.900 — Vendedor: Paulina Flores
+- 2026-12-03 11:10 — [Nintendo switch oled edición Pokémon en caja accesorios originales chipeada con 30 juegos $6900](https://www.facebook.com/marketplace/item/2897800103934756) — $6.900 — Vendedor: Paulina Flores
 - 2026-12-02 16:36 — [Nintendo switch oled edición Zelda chiepada 20 juegos a elegir caja y accesorios](https://www.facebook.com/marketplace/item/2776606869425033) — $6.900 — Vendedor: Rodriguez Cl
 - 2026-12-02 15:30 — [Nintendo switch oled edición mario bros en caja funda y accesorios chipeada con 25 juegos](https://www.facebook.com/marketplace/item/1516081403732373) — $6.900 — Vendedor: Rodriguez Cl
 - 2026-12-02 15:28 — [Nintendo switch oled edición splatoon 3 chiepada con 25 juegos](https://www.facebook.com/marketplace/item/1151492724515654) — $6.900 — Vendedor: Rodriguez Cl

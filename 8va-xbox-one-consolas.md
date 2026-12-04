@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 107 anuncios disponibles.
+Total: 105 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -75,8 +75,6 @@ Total: 107 anuncios disponibles.
 - 2026-11-30 11:44 — [Xbox One s](https://www.facebook.com/marketplace/item/29199196383085116) — $2.400 — Vendedor: Karen Muñoz
 - 2026-11-19 12:56 — [Xbox One S](https://www.facebook.com/marketplace/item/1619622529357028) — $2.400 — Vendedor: Daniel Zepeda
 - 2026-11-11 15:26 — [Xbox One X](https://www.facebook.com/marketplace/item/1650767393195026) — $2.400 — Vendedor: Ktr Lovecraft
-- 2026-12-01 16:07 — [Xbox one digital](https://www.facebook.com/marketplace/item/960198810357867) — $2.500 — Vendedor: Markitos Quintero
-- 2026-11-30 19:34 — [Consola Xbox one s de 500gb y control original inalámbrico $2500](https://www.facebook.com/marketplace/item/29546311108313892) — $2.500 — Vendedor: Paulina Flores
 - 2026-11-28 07:54 — [Consola Xbox One S 500GB | Control Original Inalámbrico](https://www.facebook.com/marketplace/item/2599024983894665) — $2.500 — Vendedor: Vicente Munguia
 - 2026-11-25 14:05 — [Xbox One](https://www.facebook.com/marketplace/item/1585149583652621) — $2.500 — Vendedor: Carlos Salazar
 - 2026-11-23 18:12 — [Xbox one all digital 1t](https://www.facebook.com/marketplace/item/2504098890117734) — $2.500 — Vendedor: Mauricio Vega

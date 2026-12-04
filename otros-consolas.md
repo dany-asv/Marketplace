@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 179 anuncios disponibles.
+Total: 180 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -108,6 +108,7 @@ Total: 179 anuncios disponibles.
 - 2026-11-28 12:51 — [Consola retro flash back llena de juegos](https://www.facebook.com/marketplace/item/29179701078361067) — $666 — Vendedor: Chappy Chappy
 - 2026-10-06 13:51 — [Consola K36 64gb, 17 mil juegos, NINTENDO, NDS, N64, PLAYSTATION, PSP, NEO GEO, CAPCOM, GBA Y MAS](https://www.facebook.com/marketplace/item/1769355634349726) — $699 — Vendedor: Angel SG
 - 2026-10-18 07:29 — [Se vende videojuego portátil más de 2000 juegos](https://www.facebook.com/marketplace/item/1411826867219885) — $700 — Vendedor: Erubiel Garcia Parra
+- 2026-07-01 23:54 — [Consola portátil R36S con estuche!](https://www.facebook.com/marketplace/item/1054235200885827) — $730 — Vendedor: Francisco Gutiérrez
 - 2026-12-01 23:07 — [Consola R36S](https://www.facebook.com/marketplace/item/1679339160238239) — $799 — Vendedor: Alin Cm
 - 2026-11-25 14:46 — [🔴REMATO TABLERO ARCADE🔴NAVIDAD MAGICA 78 MIL JUEGOS✅️TOTALMENTE NJEVOS CON 3 MESES GARANTIA‼️🏡🛵](https://www.facebook.com/marketplace/item/1139297395557834) — $799 — Vendedor: Jose Flores
 - 2026-11-27 06:41 — [Xbox](https://www.facebook.com/marketplace/item/1137794522558957) — $800 — Vendedor: Ivan Urias

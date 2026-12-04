@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 211 anuncios disponibles.
+Total: 213 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -128,6 +128,7 @@ Total: 211 anuncios disponibles.
 - 2026-09-27 18:14 — [Venta juegos usados](https://www.facebook.com/marketplace/item/1384779526693061) — $500 — Vendedor: Hector Padilla
 - 2026-09-27 14:53 — [Se venden videojuegos](https://www.facebook.com/marketplace/item/1755332999076334) — $500 — Vendedor: Jazmin Invitaciones Digitales
 - 2026-09-10 00:18 — [Juegos](https://www.facebook.com/marketplace/item/1598658118333400) — $500 — Vendedor: Karlita Martinez
+- 2026-08-27 22:03 — [Se vende videojuegos 🎮](https://www.facebook.com/marketplace/item/929385090227759) — $500 — Vendedor: Jazmin Invitaciones Digitales
 - 2026-08-05 19:34 — [Vendo Mario odyssey](https://www.facebook.com/marketplace/item/4387121621603058) — $500 — Vendedor: Victor Dejesus
 - 2026-06-22 20:19 — [Minecraft](https://www.facebook.com/marketplace/item/1152801440389098) — $500 — Vendedor: Bianey Alejandra Muñoz Herrera
 - 2026-06-20 10:17 — [JUEGOS NINTENDO 64 GAMECUBE GAMEBOY SNES](https://www.facebook.com/marketplace/item/1029319096283332) — $500 — Vendedor: Espinoza Alejandro
@@ -184,6 +185,7 @@ Total: 211 anuncios disponibles.
 - 2026-09-12 00:15 — [Mario kart8 deluxe](https://www.facebook.com/marketplace/item/2089036908652380) — $850 — Vendedor: Carolina Burgos
 - 2026-06-27 07:31 — [Zelda BOTW](https://www.facebook.com/marketplace/item/1851653635815332) — $850 — Vendedor: Raul Bonifant
 - 2026-07-22 17:22 — [Videojuego](https://www.facebook.com/marketplace/item/1346620207536454) — $900 — Vendedor: Daniel Osuna
+- 2026-12-01 22:43 — [Vendo video -juegos](https://www.facebook.com/marketplace/item/973586488936019) — $1.000 — Vendedor: Pedro Carrazco
 - 2026-12-01 22:40 — [Vendo video -juegos](https://www.facebook.com/marketplace/item/1155246227248901) — $1.000 — Vendedor: Pery Lopez
 - 2026-11-19 17:05 — [FIFA 2026 Xbox](https://www.facebook.com/marketplace/item/2713135122474918) — $1.000 — Vendedor: Saul Osuna
 - 2026-11-09 11:43 — [Starfox remake](https://www.facebook.com/marketplace/item/983785638119233) — $1.000 — Vendedor: Eduardo Infante

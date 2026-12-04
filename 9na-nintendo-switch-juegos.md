@@ -141,7 +141,6 @@ Total: 259 anuncios disponibles.
 - 2026-11-30 17:07 — [Juegos de Nintendo Switch](https://www.facebook.com/marketplace/item/30353190667601131) — $550 — Vendedor: Yesenia Recio
 - 2026-11-17 15:22 — [Juegos de Nintendo switch 550 cada uno](https://www.facebook.com/marketplace/item/2341940919966012) — $550 — Vendedor: Antoni Tony
 - 2026-11-17 09:03 — [Mario Party Switch](https://www.facebook.com/marketplace/item/5648875265338658) — $550 — Vendedor: Sebastián Nozato
-- 2026-11-16 12:25 — [Juegos de Switch](https://www.facebook.com/marketplace/item/28902284826120953) — $550 — Vendedor: Ulises Valenzuela Ochoa
 - 2026-11-03 12:47 — [Animal Crossing: New Horizons](https://www.facebook.com/marketplace/item/1870903497444882) — $550 — Vendedor: Jose Zuniga
 - 2026-10-07 17:59 — [Juegos Nintendo switch 550 cada uno](https://www.facebook.com/marketplace/item/1890370088901509) — $550 — Vendedor: Antonio Lopez
 - 2026-10-01 19:55 — [Pokémon espada](https://www.facebook.com/marketplace/item/1625291998961200) — $550 — Vendedor: Daniel Castro
@@ -183,6 +182,7 @@ Total: 259 anuncios disponibles.
 - 2026-07-26 17:27 — [Juegos switch 650 cada uno](https://www.facebook.com/marketplace/item/1543523994169947) — $650 — Vendedor: Antonio Lopez
 - 2026-06-01 10:12 — [Juegos baratos para switch 650 cada uno](https://www.facebook.com/marketplace/item/1711947366671449) — $650 — Vendedor: Antonio Lopez
 - 2026-04-24 13:07 — [Juegos Nintendo Swich](https://www.facebook.com/marketplace/item/1332308562078399) — $650 — Vendedor: Angel Navarrete
+- 2026-12-03 11:32 — [Juegos para nintendo switch disponible](https://www.facebook.com/marketplace/item/1722726026150449) — $678 — Vendedor: Rodriguez Cl
 - 2026-11-27 13:57 — [Juegos de nintendo switch](https://www.facebook.com/marketplace/item/1783479549412527) — $700 — Vendedor: Carlos Miranda
 - 2026-11-09 11:38 — [Juegos nintendo switch](https://www.facebook.com/marketplace/item/2282702859247683) — $700 — Vendedor: Sebastián H Vidales
 - 2026-11-01 19:42 — [Mario Kart 8 Deluxe](https://www.facebook.com/marketplace/item/1115096998014298) — $700 — Vendedor: Diego LV

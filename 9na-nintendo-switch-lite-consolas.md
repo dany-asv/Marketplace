@@ -17,7 +17,7 @@ Total: 39 anuncios disponibles.
 - 2026-05-26 14:47 — [Nintendo switch lite](https://www.facebook.com/marketplace/item/863142633494091) — GRATIS — Vendedor: Frida Carolina M. Berrelleza
 - 2026-10-31 13:19 — [NINTENDO SWITCH LITE](https://www.facebook.com/marketplace/item/4550554371825482) — $3 — Vendedor: Viry Montiel
 - 2026-12-02 06:06 — [Nintendo switch lite](https://www.facebook.com/marketplace/item/1851972899330955) — $1.700 — Vendedor: Sergio Lopez
-- 2026-11-18 13:31 — [Switch lite solo consola, ningún detalle se entrega ya cargada](https://www.facebook.com/marketplace/item/1314452584145703) — $1.700 — Vendedor: Antoni Tony
+- 2026-11-30 15:29 — [Switch Lite aparte con 170 3 meses para sacarlo](https://www.facebook.com/marketplace/item/1684086416452754) — $1.700 — Vendedor: Kevin Rodriguez
 - 2026-09-28 11:58 — [Nintendo switch lite](https://www.facebook.com/marketplace/item/1077738021743766) — $1.700 — Vendedor: César Gutiérrez
 - 2026-11-24 23:02 — [Nintendo Switch Lite con accesorios](https://www.facebook.com/marketplace/item/2066588627332769) — $1.900 — Vendedor: Alexa Yamileth
 - 2026-11-26 09:32 — [Nintendo switch lite...con fifa 22 físico memoria 64 gs](https://www.facebook.com/marketplace/item/1439207495048172) — $2.000 — Vendedor: Uriel Antuna

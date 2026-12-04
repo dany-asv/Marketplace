@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 44 anuncios disponibles.
+Total: 45 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -22,6 +22,7 @@ Total: 44 anuncios disponibles.
 - 2026-11-21 12:03 — [Vendo juego WAY OF THE HUNTER COMO NUEVO PARA PS5 !INTACTO SIN RAYONES¡ negociabl e intercambiable](https://www.facebook.com/marketplace/item/2250282039253633) — $450 — Vendedor: Diego Ventura
 - 2026-11-13 12:47 — [Ratchet ps5](https://www.facebook.com/marketplace/item/27397924776572205) — $450 — Vendedor: Iram A. Payan
 - 2026-11-12 00:27 — [FC 24 ps5 $450](https://www.facebook.com/marketplace/item/4062880204006391) — $450 — Vendedor: Dante Esquer
+- 2026-12-04 02:29 — [Spiderman 2 PS5](https://www.facebook.com/marketplace/item/1682852816872046) — $500 — Vendedor: Mariano Armenta
 - 2026-11-18 13:28 — [Juegos ps5 diferentes precios](https://www.facebook.com/marketplace/item/2316959242391360) — $500 — Vendedor: Antoni Tony
 - 2026-11-13 12:42 — [KOF xv ps5](https://www.facebook.com/marketplace/item/1446245057711268) — $500 — Vendedor: Iram A. Payan
 - 2026-11-12 00:23 — [FC2025 PS5](https://www.facebook.com/marketplace/item/1662883065372491) — $500 — Vendedor: Dante Esquer

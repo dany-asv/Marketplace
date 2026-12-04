@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 19 anuncios disponibles.
+Total: 21 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -15,6 +15,7 @@ Total: 19 anuncios disponibles.
 - 2026-11-14 14:14 — [Cajita para baterías xbox 360](https://www.facebook.com/marketplace/item/2355208668632638) — $70 — Vendedor: Juan Sergio Hernandez Araujo
 - 2026-09-25 20:09 — [Tapa para batería control Xbox 360](https://www.facebook.com/marketplace/item/1099720955792658) — $70 — Vendedor: Alma Valdez
 - 2026-07-31 13:24 — [Kinect Xbox 360](https://www.facebook.com/marketplace/item/1058429543384975) — $100 — Vendedor: Carlos Hernandez
+- 2026-08-31 12:45 — [Fuente de poder para xbox 360 fat](https://www.facebook.com/marketplace/item/928219176999622) — $111 — Vendedor: Chappy Chappy
 - 2026-07-27 15:32 — [Disco duro](https://www.facebook.com/marketplace/item/895630423596063) — $111 — Vendedor: Ivan Lopez
 - 2026-07-27 15:32 — [Rca componente xbox 360 y accesorios](https://www.facebook.com/marketplace/item/2196658771129317) — $111 — Vendedor: Ivan Lopez
 - 2026-07-27 15:32 — [Piezas para xbox 360](https://www.facebook.com/marketplace/item/1775114223908876) — $200 — Vendedor: Ivan Lopez
@@ -23,6 +24,7 @@ Total: 19 anuncios disponibles.
 - 2026-11-28 23:16 — [Control Xbox 360 |Garantía/Cambios](https://www.facebook.com/marketplace/item/1406776471534553) — $300 — Vendedor: Carlos Carlon
 - 2026-08-06 10:02 — [Fuente de poder Xbox 360 Slim](https://www.facebook.com/marketplace/item/979706751757986) — $300 — Vendedor: Guadalupe Parra
 - 2026-07-15 13:50 — [Xbox 360 control alambrico - gamepad, videojuegos, cable](https://www.facebook.com/marketplace/item/1308916137681659) — $350 — Vendedor: Jesus Vega Mendoza
+- 2026-12-03 12:05 — [Consola dj y tapete de baile para xbox 360](https://www.facebook.com/marketplace/item/1946699276509374) — $400 — Vendedor: Francisco Mendoza
 - 2026-11-11 18:20 — [Controles de xbox 360 sin tapas y kinect](https://www.facebook.com/marketplace/item/1498144648867215) — $400 — Vendedor: Cas Hym
 - 2026-11-11 18:20 — [Controles de xbox 360 sin tapas y kinect](https://www.facebook.com/marketplace/item/1113085724828901) — $400 — Vendedor: Cas Hym
 - 2026-11-16 12:11 — [Fuente para xbox 360](https://www.facebook.com/marketplace/item/1078450235217093) — $444 — Vendedor: Chappy Chappy

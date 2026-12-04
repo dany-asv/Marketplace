@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 50 anuncios disponibles.
+Total: 52 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -24,12 +24,14 @@ Total: 50 anuncios disponibles.
 - 2026-11-01 17:13 — [Dock de carga para control ps5](https://www.facebook.com/marketplace/item/1837533680896463) — $200 — Vendedor: Antonio Vazquez
 - 2026-08-11 12:59 — [Base de carga dual para controles de ps5](https://www.facebook.com/marketplace/item/1534512198451479) — $250 — Vendedor: Antonio Vazquez
 - 2026-11-17 11:37 — [mando para ps5](https://www.facebook.com/marketplace/item/1457343103182997) — $450 — Vendedor: Isabella Dejesus
+- 2026-09-26 07:59 — [Soporte control PS5](https://www.facebook.com/marketplace/item/1557229429011526) — $500 — Vendedor: Alex Sandoval
 - 2026-10-19 16:59 — [Estuche y accesorios p/control PS5 DualSense Edge](https://www.facebook.com/marketplace/item/1608244566878716) — $550 — Vendedor: Julio Hernández
 - 2026-11-02 11:46 — [Enfriador y cargado de ps5](https://www.facebook.com/marketplace/item/1656019812825880) — $600 — Vendedor: Manuel Ochoa
 - 2026-05-25 13:47 — [control play 5 en buen estado](https://www.facebook.com/marketplace/item/852512740690051) — $600 — Vendedor: Marelly Yalita
 - 2026-10-19 18:48 — [Base de Carga Rápida Original para Dualsense, Ps5](https://www.facebook.com/marketplace/item/1081749371345142) — $699 — Vendedor: Charo Buelna
 - 2026-11-29 13:12 — [Control ps5](https://www.facebook.com/marketplace/item/1942596950446161) — $700 — Vendedor: Guy Miranda
 - 2026-11-24 22:47 — [Control de PS5](https://www.facebook.com/marketplace/item/2349767082448359) — $750 — Vendedor: Eleazar Iribe Valdes
+- 2026-12-03 19:39 — [Control ps5](https://www.facebook.com/marketplace/item/1780786413003160) — $800 — Vendedor: Eduardo Gonzalez
 - 2026-11-27 17:36 — [Control PS5](https://www.facebook.com/marketplace/item/2118636875518666) — $800 — Vendedor: Sol Gutiérrez
 - 2026-11-23 13:54 — [HDMI play station 5](https://www.facebook.com/marketplace/item/1189703020408871) — $800 — Vendedor: Yonoki Joestar
 - 2026-11-10 15:19 — [Control ps5 nuevo](https://www.facebook.com/marketplace/item/29338801355740917) — $900 — Vendedor: Carlos Orduño

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 83 anuncios disponibles.
+Total: 85 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -67,10 +67,12 @@ Total: 83 anuncios disponibles.
 - 2026-10-09 21:29 — [Controles de nintendo switch de Mario alambrico](https://www.facebook.com/marketplace/item/1846566753367970) — $500 — Vendedor: Viri Rivera
 - 2026-09-16 14:45 — [Joycons para nintendo switch marca nyxi](https://www.facebook.com/marketplace/item/1020584107676648) — $500 — Vendedor: Ele Gand
 - 2026-08-30 10:45 — [Sruche de nintendo Swich 1](https://www.facebook.com/marketplace/item/2063506827805805) — $500 — Vendedor: Daniel Robles
+- 2026-12-03 16:25 — [Control Nintendo switch inalámbrico sin detalles todo le funciona](https://www.facebook.com/marketplace/item/1917413372759439) — $550 — Vendedor: Antoni Tony
 - 2026-06-03 01:37 — [Dock Nintendo switch está como nuevo sin ningún detalle](https://www.facebook.com/marketplace/item/1336366645087190) — $550 — Vendedor: Antonio Lopez
 - 2026-10-23 18:50 — [Adaptador para nintendo Switch](https://www.facebook.com/marketplace/item/1583286243549923) — $600 — Vendedor: Manuel Ochoa
 - 2026-10-17 01:08 — [Control+de+nintendo+switch](https://www.facebook.com/marketplace/item/2187288591862246) — $600 — Vendedor: Yunibia Solis Yiyita
 - 2026-03-17 11:11 — [Juego y accesorios Nintendo switch](https://www.facebook.com/marketplace/item/4446315345657843) — $600 — Vendedor: Ángel Peralta
+- 2026-12-03 16:26 — [Control pro inalámbrico Nintendo switch edición Zelda sin detalles todo funciona](https://www.facebook.com/marketplace/item/1191804780076282) — $650 — Vendedor: Antoni Tony
 - 2026-09-24 09:34 — [🎮 JOYCONS PARA NINTENDO SWITCH CON LUZ RGB 🎮](https://www.facebook.com/marketplace/item/1123543230240129) — $650 — Vendedor: Ashly Shyadani
 - 2026-09-01 16:21 — [🎮 JOYCONS PARA NINTENDO SWITCH CON LUZ RGB 🎮](https://www.facebook.com/marketplace/item/1095820839549780) — $650 — Vendedor: Ashly Shyadani
 - 2026-06-29 22:52 — [Joycons originales de Nintendo switch en perfectas condiciones 700 el par](https://www.facebook.com/marketplace/item/1933318124047519) — $650 — Vendedor: Antoni Tony

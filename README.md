@@ -1,13 +1,13 @@
 # Disponibles — Marketplace Los Mochis (videojuegos)
 
-Lista completa de anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa, al 3 de diciembre de 2026. Ordenada de más actual a más viejo según la fecha y hora de publicación (hora de Los Mochis).
+Lista completa de anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa, al 4 de diciembre de 2026. Ordenada de más actual a más viejo según la fecha y hora de publicación (hora de Los Mochis).
 
 - Base: lista de guardados de Daniel, páginas 1 a 128 (2,540 anuncios revisados; la página 129 falló con error 500 de Facebook, así que la lista sigue incompleta después de enero de 2026).
-- Más los anuncios nuevos verificados como disponibles en las revisiones de vigilancia del 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 y 30 de noviembre y 1, 2 y 3 de diciembre de 2026.
+- Más los anuncios nuevos verificados como disponibles en las revisiones de vigilancia del 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 y 30 de noviembre y 1, 2, 3 y 4 de diciembre de 2026.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 - Vendedores ordenados por número de publicaciones: [vendedores.md](vendedores.md).
 
-Total: 2322 anuncios disponibles.
+Total: 2339 anuncios disponibles.
 
 ## Anuncios por plataforma
 
@@ -23,7 +23,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
     - [Consolas](portatiles-game-boy-advance-sp-consolas.md) — 2 anuncios
     - [Accesorios](portatiles-game-boy-advance-sp-accesorios.md) — 1 anuncios
   - PSP:
-    - [Consolas](portatiles-psp-consolas.md) — 11 anuncios
+    - [Consolas](portatiles-psp-consolas.md) — 12 anuncios
     - [Juegos](portatiles-psp-juegos.md) — 3 anuncios
     - [Accesorios](portatiles-psp-accesorios.md) — 11 anuncios
   - PS Vita:
@@ -52,7 +52,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 5ta generación:
   - Nintendo 64 (N64):
     - [Consolas](5ta-nintendo-64-consolas.md) — 12 anuncios
-    - [Juegos](5ta-nintendo-64-juegos.md) — 15 anuncios
+    - [Juegos](5ta-nintendo-64-juegos.md) — 16 anuncios
     - [Accesorios](5ta-nintendo-64-accesorios.md) — 3 anuncios
   - PlayStation 1 (PS1):
     - [Consolas](5ta-ps1-consolas.md) — 7 anuncios
@@ -73,57 +73,78 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
     - [Accesorios](6ta-xbox-clasico-accesorios.md) — 9 anuncios
 - 7ma generación:
   - Wii:
-    - [Consolas](7ma-wii-consolas.md) — 24 anuncios
+    - [Consolas](7ma-wii-consolas.md) — 23 anuncios
     - [Juegos](7ma-wii-juegos.md) — 7 anuncios
     - [Accesorios](7ma-wii-accesorios.md) — 11 anuncios
   - PlayStation 3 (PS3):
-    - [Consolas](7ma-ps3-consolas.md) — 11 anuncios
+    - [Consolas](7ma-ps3-consolas.md) — 12 anuncios
     - [Juegos](7ma-ps3-juegos.md) — 17 anuncios
     - [Accesorios](7ma-ps3-accesorios.md) — 5 anuncios
   - Xbox 360:
     - [Consolas](7ma-xbox-360-consolas.md) — 26 anuncios
     - [Juegos](7ma-xbox-360-juegos.md) — 25 anuncios
-    - [Accesorios](7ma-xbox-360-accesorios.md) — 19 anuncios
+    - [Accesorios](7ma-xbox-360-accesorios.md) — 21 anuncios
 - 8va generación:
   - Wii U:
     - [Consolas](8va-wii-u-consolas.md) — 4 anuncios
     - [Juegos](8va-wii-u-juegos.md) — 5 anuncios
     - [Accesorios](8va-wii-u-accesorios.md) — 1 anuncios
   - PlayStation 4 (PS4):
-    - [Consolas](8va-ps4-consolas.md) — 129 anuncios
+    - [Consolas](8va-ps4-consolas.md) — 130 anuncios
     - [Juegos](8va-ps4-juegos.md) — 133 anuncios
     - [Accesorios](8va-ps4-accesorios.md) — 16 anuncios
   - Xbox One:
-    - [Consolas](8va-xbox-one-consolas.md) — 107 anuncios
-    - [Juegos](8va-xbox-one-juegos.md) — 19 anuncios
-    - [Accesorios](8va-xbox-one-accesorios.md) — 14 anuncios
+    - [Consolas](8va-xbox-one-consolas.md) — 105 anuncios
+    - [Juegos](8va-xbox-one-juegos.md) — 18 anuncios
+    - [Accesorios](8va-xbox-one-accesorios.md) — 15 anuncios
 - 9na generación:
   - Nintendo Switch:
     - Consolas:
-      - [OLED](9na-nintendo-switch-oled-consolas.md) — 131 anuncios
+      - [OLED](9na-nintendo-switch-oled-consolas.md) — 130 anuncios
       - [Lite](9na-nintendo-switch-lite-consolas.md) — 39 anuncios
-      - [Normal](9na-nintendo-switch-normal-consolas.md) — 161 anuncios
-      - [Customs](9na-nintendo-switch-customs-consolas.md) — 49 anuncios
+      - [Normal](9na-nintendo-switch-normal-consolas.md) — 160 anuncios
+      - [Customs](9na-nintendo-switch-customs-consolas.md) — 54 anuncios
     - [Juegos](9na-nintendo-switch-juegos.md) — 259 anuncios
-    - [Accesorios](9na-nintendo-switch-accesorios.md) — 83 anuncios
+    - [Accesorios](9na-nintendo-switch-accesorios.md) — 85 anuncios
   - PlayStation 5 (PS5):
     - [Consolas](9na-ps5-consolas.md) — 23 anuncios
-    - [Juegos](9na-ps5-juegos.md) — 44 anuncios
-    - [Accesorios](9na-ps5-accesorios.md) — 50 anuncios
+    - [Juegos](9na-ps5-juegos.md) — 45 anuncios
+    - [Accesorios](9na-ps5-accesorios.md) — 52 anuncios
   - Xbox Series X/S:
     - [Consolas](9na-xbox-series-consolas.md) — 61 anuncios
     - [Juegos](9na-xbox-series-juegos.md) — 4 anuncios
-    - [Accesorios](9na-xbox-series-accesorios.md) — 18 anuncios
+    - [Accesorios](9na-xbox-series-accesorios.md) — 17 anuncios
 - 10ma generación:
   - Nintendo Switch 2:
-    - [Consolas](10ma-nintendo-switch-2-consolas.md) — 26 anuncios
+    - [Consolas](10ma-nintendo-switch-2-consolas.md) — 27 anuncios
     - [Juegos](10ma-nintendo-switch-2-juegos.md) — 19 anuncios
     - [Accesorios](10ma-nintendo-switch-2-accesorios.md) — 6 anuncios
 - Otros — Multiplataforma o sin plataforma clara:
-  - [Consolas](otros-consolas.md) — 179 anuncios
-  - [Juegos](otros-juegos.md) — 211 anuncios
-  - [Accesorios](otros-accesorios.md) — 164 anuncios
+  - [Consolas](otros-consolas.md) — 180 anuncios
+  - [Juegos](otros-juegos.md) — 213 anuncios
+  - [Accesorios](otros-accesorios.md) — 167 anuncios
 ## Disponibles (de más actual a más viejo)
+- 2026-12-04 02:29 — [Spiderman 2 PS5](https://www.facebook.com/marketplace/item/1682852816872046) — $500 — Usado - Como nuevo — Los Mochis — Vendedor: Mariano Armenta
+- 2026-12-03 22:31 — [Nintendo Switch](https://www.facebook.com/marketplace/item/3535384099977258) — $5.500 — Usado - Como nuevo — Los Mochis — Vendedor: Gilberto Carrillo
+- 2026-12-03 20:23 — [Xbox Series S [sin control]](https://www.facebook.com/marketplace/item/1526990329242274) — $5.500 — Usado - Como nuevo — Los Mochis — Vendedor: LG Miriam
+- 2026-12-03 20:10 — [Nintendo Switch ROJA Edición Mario - Pura Tablet V2](https://www.facebook.com/marketplace/item/1695497335584516) — $1.900 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Miguel Armenta
+- 2026-12-03 19:39 — [Control ps5](https://www.facebook.com/marketplace/item/1780786413003160) — $800 — Usado - Como nuevo — Los Mochis — Vendedor: Eduardo Gonzalez
+- 2026-12-03 17:33 — [Nintendo Switch 2](https://www.facebook.com/marketplace/item/1140695392271533) — $8.500 — Usado - Como nuevo — Los Mochis — Vendedor: Fernando Gonzales
+- 2026-12-03 17:31 — [Control Xbox series](https://www.facebook.com/marketplace/item/2341911929981360) — $850 — Usado - Como nuevo — Los Mochis — Vendedor: Alfonso Wrld
+- 2026-12-03 17:17 — [Nintendo Swich Cambio por Xbox series s más diferencia o vendo](https://www.facebook.com/marketplace/item/28372114019131381) — $3.000 — Usado - Buen estado — Los Mochis — Vendedor: Bogar Issac Espinoza Montero
+- 2026-12-03 16:26 — [Control pro inalámbrico Nintendo switch edición Zelda sin detalles todo funciona](https://www.facebook.com/marketplace/item/1191804780076282) — $650 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
+- 2026-12-03 16:25 — [Control Nintendo switch inalámbrico sin detalles todo le funciona](https://www.facebook.com/marketplace/item/1917413372759439) — $550 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
+- 2026-12-03 14:28 — [Control para Xbox one](https://www.facebook.com/marketplace/item/1670414378429565) — $650 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Ivan Lopez
+- 2026-12-03 12:13 — [Control xbox](https://www.facebook.com/marketplace/item/1571068831723829) — $900 — Usado - Como nuevo — Los Mochis — Vendedor: Guzman Curry
+- 2026-12-03 12:08 — [nintendo switch oled nueva en caja con accesorios chipeada con 20 juegos incluidos $6900](https://www.facebook.com/marketplace/item/1702185567921083) — $6.900 — Nuevo — Los Mochis — Vendedor: Rodriguez Cl
+- 2026-12-03 12:05 — [Consola dj y tapete de baile para xbox 360](https://www.facebook.com/marketplace/item/1946699276509374) — $400 — Usado - Buen estado — Los Mochis — Vendedor: Francisco Mendoza
+- 2026-12-03 11:50 — [Xbox series S](https://www.facebook.com/marketplace/item/995944896472099) — $6.000 — Usado - Como nuevo — Los Mochis — Vendedor: Jesus Beltran
+- 2026-12-03 11:32 — [Juegos para nintendo switch disponible](https://www.facebook.com/marketplace/item/1722726026150449) — $678 — Usado - Como nuevo — Los Mochis — Vendedor: Rodriguez Cl
+- 2026-12-03 11:13 — [Nintendo switch oled edición mario bross en caja accesorios originales chipeada con 20 juegos](https://www.facebook.com/marketplace/item/2064745057376944) — $6.900 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Paulina Flores
+- 2026-12-03 11:13 — [Psp Slim 3000](https://www.facebook.com/marketplace/item/29709893612029537) — $2.000 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Miguel Armenta
+- 2026-12-03 11:12 — [Nintendo switch oled edición splantoon 3 en caja con accesorios originales chipeada con 20 juegos](https://www.facebook.com/marketplace/item/1164591286220099) — $6.900 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Paulina Flores
+- 2026-12-03 11:10 — [Nintendo switch oled edición Pokémon en caja accesorios originales chipeada con 30 juegos $6900](https://www.facebook.com/marketplace/item/2897800103934756) — $6.900 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Paulina Flores
+- 2026-12-02 21:25 — [$4,900 NUEVO Nintendo Swicth OLED + Smb Wonder + 3M Nso](https://www.facebook.com/marketplace/item/1686524906590719) — $4.900 — Usado — Los Mochis — Vendedor: HcJr Rivera
 - 2026-12-02 20:59 — [Controles Xbox](https://www.facebook.com/marketplace/item/913062885167439) — $699 — Usado - Como nuevo — Los Mochis — Vendedor: Chris Ramirez
 - 2026-12-02 20:52 — [Nintendo Switch Oled](https://www.facebook.com/marketplace/item/1192459866793982) — $6.500 — Usado - Como nuevo — Los Mochis — Vendedor: Markitos Quintero
 - 2026-12-02 20:15 — [Xbox One S](https://www.facebook.com/marketplace/item/32132063659717481) — $3.500 — Usado - Buen estado — Los Mochis — Vendedor: Rodrigo Hernandez
@@ -153,15 +174,14 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-12-01 23:39 — [Nintendo Wii chipeado](https://www.facebook.com/marketplace/item/1776072766827360) — $1.600 — Usado - Como nuevo — Los Mochis — Vendedor: Fernando Hernandez
 - 2026-12-01 23:07 — [Consola R36S](https://www.facebook.com/marketplace/item/1679339160238239) — $799 — Nuevo — Los Mochis — Vendedor: Alin Cm
 - 2026-12-01 23:06 — [Consola R36 Ultra](https://www.facebook.com/marketplace/item/1138508012224016) — $1.199 — Nuevo — Los Mochis — Vendedor: Alin Cm
+- 2026-12-01 22:43 — [Vendo video -juegos](https://www.facebook.com/marketplace/item/973586488936019) — $1.000 — Usado — Los Mochis — Vendedor: Pedro Carrazco
 - 2026-12-01 22:43 — [PlayStation 5 Slim 1TB Versión con lector de discos](https://www.facebook.com/marketplace/item/1191302863432860) — $11.500 — Nuevo — Los Mochis — Vendedor: José Miguel Ledón
 - 2026-12-01 22:40 — [Vendo video -juegos](https://www.facebook.com/marketplace/item/1155246227248901) — $1.000 — Usado — Los Mochis — Vendedor: Pery Lopez
+- 2026-12-01 21:49 — [3ds xl](https://www.facebook.com/marketplace/item/1683551769963995) — $4.000 — Usado - Buen estado — Los Mochis — Vendedor: Alberto Moreno
 - 2026-12-01 21:34 — [NINTENDO SWITCH OLED](https://www.facebook.com/marketplace/item/1685457253307027) — $3.200 — Usado - Como nuevo — Los Mochis — Vendedor: Diego Edel
 - 2026-12-01 19:57 — [Xbox One S](https://www.facebook.com/marketplace/item/1847675679769685) — $2.000 — Usado - Buen estado — Los Mochis — Vendedor: Dany Gonzalez
-- 2026-12-01 19:00 — [Nintendo switch con magia](https://www.facebook.com/marketplace/item/1671212854447290) — $3.800 — Usado - Buen estado — Los Mochis — Vendedor: Ramon Escalante
 - 2026-12-01 17:26 — [Mini consola retro con 620 juegos](https://www.facebook.com/marketplace/item/1003263456190783) — $250 — Nuevo — Los Mochis — Vendedor: Jose Marquez
 - 2026-12-01 16:47 — [Nintendo switch oled 64gb](https://www.facebook.com/marketplace/item/1729478135523666) — $3.900 — Usado - Como nuevo — Los Mochis — Vendedor: Danitza Vallejo
-- 2026-12-01 16:26 — [Nintendo switch](https://www.facebook.com/marketplace/item/1939573357029900) — $2.700 — Usado - Como nuevo — Los Mochis — Vendedor: Heriberto Guerrero
-- 2026-12-01 16:07 — [Xbox one digital](https://www.facebook.com/marketplace/item/960198810357867) — $2.500 — Usado - Buen estado — Los Mochis — Vendedor: Markitos Quintero
 - 2026-12-01 15:54 — [Control Series Élite 2 para Xbox, Pc, móvil](https://www.facebook.com/marketplace/item/1619211686628553) — $1.800 — Nuevo — Los Mochis — Vendedor: KA CE
 - 2026-12-01 15:52 — [Xbox One S con 2 controles](https://www.facebook.com/marketplace/item/1940440003987037) — $3.300 — Usado - Como nuevo — Los Mochis — Vendedor: KA CE
 - 2026-12-01 15:19 — [Nintendo switch 1.1](https://www.facebook.com/marketplace/item/1466011305707019) — $3.200 — Usado - Como nuevo — Los Mochis — Vendedor: Heber Barraza
@@ -192,13 +212,13 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-30 21:28 — [Nintendo DS](https://www.facebook.com/marketplace/item/1624563185553375) — $1.600 — Usado - Como nuevo — Los Mochis — Vendedor: Gonzalez Ch
 - 2026-11-30 21:10 — [Astro BOT [PS5] ó Cambio x Mario Kart 8 Deluxe [switch]](https://www.facebook.com/marketplace/item/29445852838382538) — $600 — Usado - Como nuevo — Los Mochis — Vendedor: Jose Carlos Ohashi
 - 2026-11-30 20:42 — [Control xbox nano](https://www.facebook.com/marketplace/item/2923575544671796) — $1.500 — Nuevo — Los Mochis — Vendedor: Daniel Gaspar
-- 2026-11-30 19:34 — [Consola Xbox one s de 500gb y control original inalámbrico $2500](https://www.facebook.com/marketplace/item/29546311108313892) — $2.500 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Paulina Flores
 - 2026-11-30 19:03 — [PlayStation 4](https://www.facebook.com/marketplace/item/1788621785768601) — $2.000 — Usado - Buen estado — Los Mochis — Vendedor: Juan Leyva
 - 2026-11-30 17:28 — [Nintendo dsi con magia](https://www.facebook.com/marketplace/item/1937074783926276) — $1.500 — Usado - Buen estado — Los Mochis — Vendedor: Ernesto Davalos
 - 2026-11-30 17:07 — [Juegos de Nintendo Switch](https://www.facebook.com/marketplace/item/30353190667601131) — $550 — Usado - Como nuevo — Los Mochis — Vendedor: Yesenia Recio
 - 2026-11-30 16:54 — [Mario vs Donkey Kong Nintendo switch](https://www.facebook.com/marketplace/item/1193927279865857) — $600 — Usado - Como nuevo — Los Mochis — Vendedor: Alejo Lopez
 - 2026-11-30 16:16 — [Juegos switch y ps5](https://www.facebook.com/marketplace/item/2614813342335988) — $5.858 — Nuevo — Los Mochis — vendedor en Whitelist de Daniel: Sebastian Souza
 - 2026-11-30 15:31 — [Xbox one s aparte con $240 a un plazo de 3 meses](https://www.facebook.com/marketplace/item/1053218304473091) — $2.400 — Usado - Como nuevo — Los Mochis — Vendedor: Kevin Rodriguez
+- 2026-11-30 15:29 — [Switch Lite aparte con 170 3 meses para sacarlo](https://www.facebook.com/marketplace/item/1684086416452754) — $1.700 — Usado - Aceptable — Los Mochis — Vendedor: Kevin Rodriguez
 - 2026-11-30 13:57 — [Nintendo switch oled con todos sus accesorios originales](https://www.facebook.com/marketplace/item/40198812316433578) — $4.500 — Usado - Como nuevo — Los Mochis — Vendedor: Angiie Maciias
 - 2026-11-30 11:47 — [Nintendo switch](https://www.facebook.com/marketplace/item/2343063799810545) — $4.250 — Usado - Buen estado — Los Mochis — Vendedor: Diego Callejaa
 - 2026-11-30 11:44 — [Xbox One s](https://www.facebook.com/marketplace/item/29199196383085116) — $2.400 — Usado - Buen estado — Los Mochis — Vendedor: Karen Muñoz
@@ -216,7 +236,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-29 19:49 — [Minecraft xbox 360](https://www.facebook.com/marketplace/item/29533988016237286) — $200 — Usado - Como nuevo — Los Mochis — Vendedor: Dylan Santi
 - 2026-11-29 19:29 — [Nintendo switch oled como nueva](https://www.facebook.com/marketplace/item/1650131056581608) — $3.900 — Usado - Como nuevo — Los Mochis — Vendedor: Valentin Rosas
 - 2026-11-29 19:02 — [Chavo Kart usado](https://www.facebook.com/marketplace/item/2042103219771150) — $1.000 — Usado - Buen estado — Los Mochis — Vendedor: Dylan Santi
-- 2026-11-29 18:58 — [NINTENDO SWITCH OLED](https://www.facebook.com/marketplace/item/1852282049119632) — $3.700 — Usado - Como nuevo — Los Mochis — Vendedor: Eduardo Vega
 - 2026-11-29 18:55 — [Nintendo wii](https://www.facebook.com/marketplace/item/1198664852822564) — $1.500 — Usado - Como nuevo — Los Mochis — Vendedor: Dylan Santi
 - 2026-11-29 18:49 — [Xbox One S (Sin Control)](https://www.facebook.com/marketplace/item/1913760250075218) — $1.900 — Usado - Buen estado — Los Mochis — Vendedor: Eduardo Guerrero
 - 2026-11-29 18:44 — [Xbox 360 todos sus cables](https://www.facebook.com/marketplace/item/1161782920023239) — $1.800 — Usado - Buen estado — Los Mochis — Vendedor: Dylan Santi
@@ -225,7 +244,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-29 16:09 — [Nintendo Switch Liberada (256 gb)](https://www.facebook.com/marketplace/item/1463987395931242) — $3.800 — Usado - Buen estado — Los Mochis — Vendedor: Daniela Trejo
 - 2026-11-29 14:43 — [Nintendo switch con juegos](https://www.facebook.com/marketplace/item/2553674811788383) — $3.500 — Usado - Como nuevo — Los Mochis — Vendedor: Daniel Mendoza
 - 2026-11-29 13:12 — [Control ps5](https://www.facebook.com/marketplace/item/1942596950446161) — $700 — Usado - Buen estado — Los Mochis — Vendedor: Guy Miranda
-- 2026-11-29 12:49 — [Nintendo switch](https://www.facebook.com/marketplace/item/2563678947500824) — $1.000 — Usado - Aceptable — Los Mochis — Vendedor: Juan Antonio Valdez Nuñez
 - 2026-11-29 11:10 — [Nintendo switch](https://www.facebook.com/marketplace/item/1173272732100692) — $3.400 — Nuevo — Los Mochis — Vendedor: Josue M Ayala
 - 2026-11-29 10:09 — [Nintendo Switch OLED con juegos](https://www.facebook.com/marketplace/item/1471433281051967) — $8.450 — Usado - Como nuevo — Los Mochis — Vendedor: Linda Marianni
 - 2026-11-29 07:44 — [Juegos Switch 2](https://www.facebook.com/marketplace/item/2215462516064455) — $500 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Gerardo Recio
@@ -346,6 +364,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-24 19:42 — [Xbox series s 512 gb sin caja](https://www.facebook.com/marketplace/item/2379207566233217) — $6.300 — Usado - Como nuevo — Los Mochis — Vendedor: Ángel Peralta
 - 2026-11-24 19:39 — [Xbox Series X](https://www.facebook.com/marketplace/item/1551542210124297) — GRATIS — Nuevo — Los Mochis — Vendedor: Lia Gomita
 - 2026-11-24 19:33 — [Nintendo 64](https://www.facebook.com/marketplace/item/1160453139870515) — $500 — Usado - Aceptable — Los Mochis — Vendedor: Batiz Juan Jr.
+- 2026-11-24 19:30 — [Juegos 64](https://www.facebook.com/marketplace/item/1671571734350719) — $300 — Usado - Buen estado — Los Mochis — Vendedor: Batiz Juan Jr.
 - 2026-11-24 19:29 — [Volante Logitech g29 PC, PS5 y anteriores ,4 y 3](https://www.facebook.com/marketplace/item/1841509426980200) — $3.500 — Usado - Como nuevo — Los Mochis — Vendedor: Christian M. Velázquez Barajas
 - 2026-11-24 18:59 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/1144857338369239) — $9.500 — Nuevo — Los Mochis — Vendedor: Adrian Achoy
 - 2026-11-24 18:46 — [Xbox series s](https://www.facebook.com/marketplace/item/1610199257543645) — $7.000 — Usado - Como nuevo — Los Mochis — Vendedor: Carlos Miranda
@@ -423,8 +442,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-22 13:37 — [Cargador](https://www.facebook.com/marketplace/item/1177986284751839) — $150 — Usado — Los Mochis — Vendedor: Juhfgftjhr Rgerg Regeh
 - 2026-11-22 12:44 — [Xbox one S](https://www.facebook.com/marketplace/item/2566330467177893) — $3.000 — Usado - Buen estado — Los Mochis — Vendedor: Luis Trueba
 - 2026-11-22 12:23 — [Juego Super Mario 3D All-Stars Nintendo Switch | 3 Juegos en 1 | Con Caja](https://www.facebook.com/marketplace/item/1891437705600865) — $1.500 — Usado — Los Mochis — vendedor en Whitelist de Daniel: Vicente Munguia
-- 2026-11-22 12:11 — [Xbox Series S 512gb](https://www.facebook.com/marketplace/item/1883813799440710) — $5.500 — Usado - Buen estado — Los Mochis — Vendedor: Victor Juárez
-- 2026-11-22 12:10 — [Xbox Series S 512gb](https://www.facebook.com/marketplace/item/2772684186538756) — $5.500 — Usado - Buen estado — Los Mochis — Vendedor: Victor Juárez
 - 2026-11-22 11:28 — [Control Xbox](https://www.facebook.com/marketplace/item/1865349854601273) — $1 — Nuevo — Los Mochis — Vendedor: Ricardo Per
 - 2026-11-22 11:05 — [Play station 5 NUEVA SELLADA ✨](https://www.facebook.com/marketplace/item/994587923212744) — $12.999 — Nuevo — Los Mochis — Vendedor: Alexander Ayala
 - 2026-11-22 11:01 — [Play station 5 TOTALMENTE NUEVA](https://www.facebook.com/marketplace/item/1124199823563526) — $12.999 — Nuevo — Los Mochis — Vendedor: Nick Valladares
@@ -524,7 +541,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-18 15:27 — [Mario Oddysey ( sin caja )](https://www.facebook.com/marketplace/item/2325268674698395) — $400 — Usado - Como nuevo — Los Mochis — Vendedor: Jorge A Armenta Payan
 - 2026-11-18 15:22 — [Discos de Xbox 360 información en la descripción $$](https://www.facebook.com/marketplace/item/1366233108777640) — $900 — Usado - Como nuevo — Los Mochis — Vendedor: Diego Ventura
 - 2026-11-18 13:32 — [Nintendo switch 2](https://www.facebook.com/marketplace/item/3214350868899786) — $10.500 — Nuevo — Los Mochis — Vendedor: David Cañedo
-- 2026-11-18 13:31 — [Switch lite solo consola, ningún detalle se entrega ya cargada](https://www.facebook.com/marketplace/item/1314452584145703) — $1.700 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
+- 2026-11-18 13:30 — [Ps3 super slim chipeado de 1tb con 1 control y sus cables, solo detalles esteticos que se muestran](https://www.facebook.com/marketplace/item/3680388885459935) — $1.500 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
 - 2026-11-18 13:28 — [Juegos ps5 diferentes precios](https://www.facebook.com/marketplace/item/2316959242391360) — $500 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
 - 2026-11-18 13:26 — [3ds xl chipeada con varios juegos descargados y cargador original, solo detalles estéticos](https://www.facebook.com/marketplace/item/1113448758139341) — $3.100 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
 - 2026-11-18 13:25 — [3ds xl chipeada con varios juegos descargados y cargador original, solo detalles estéticos](https://www.facebook.com/marketplace/item/1789170725994468) — $3.100 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
@@ -541,6 +558,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-18 09:58 — [Juegos para Xbox One S](https://www.facebook.com/marketplace/item/1153335560886174) — GRATIS — Usado - Como nuevo — Los Mochis — Vendedor: Jesus Villanueva
 - 2026-11-18 09:37 — [Videojuegos nintendo Switch play y wii](https://www.facebook.com/marketplace/item/1666511391778822) — $600 — Usado - Como nuevo — Los Mochis — Vendedor: Rafaela Gastelo Torres
 - 2026-11-18 07:06 — [Juegos Varios](https://www.facebook.com/marketplace/item/1494622755845440) — $5.858 — Nuevo — Los Mochis — vendedor en Whitelist de Daniel: Sebastian Souza
+- 2026-11-17 23:47 — [Pley 4 con 4 discos](https://www.facebook.com/marketplace/item/2240879339823850) — $2.100 — Usado - Buen estado — Los Mochis — Vendedor: Jesus RG
 - 2026-11-17 23:15 — [Nintendo Switch OLED blanca + FC 25- como nueva](https://www.facebook.com/marketplace/item/1432476712200763) — $6.000 — Nuevo — Los Mochis — Vendedor: Mauricio Bustamante
 - 2026-11-17 22:31 — [Se vende juego GTA 5 para xbox series x sin mapa.](https://www.facebook.com/marketplace/item/2909772319408850) — $500 — Nuevo — Los Mochis — Vendedor: Esmy C. Hernandez
 - 2026-11-17 20:43 — [🟡videojuego FIFA 26 / FC 26 Nintendo switch](https://www.facebook.com/marketplace/item/1569869451600272) — $99 — Nuevo — Los Mochis — Vendedor: Juan Vazz
@@ -555,7 +573,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-17 16:19 — [Es el Xbox one s, tiene 250 gb está nuevo Entrega a domicilio ‼️‼️](https://www.facebook.com/marketplace/item/1137935602538629) — $3.500 — Nuevo — Los Mochis — Vendedor: Isa Gill
 - 2026-11-17 16:18 — [venta de xbox one s](https://www.facebook.com/marketplace/item/1093752776998535) — $3.500 — Nuevo — Los Mochis — Vendedor: Isa Gill
 - 2026-11-17 15:45 — [Nintendo switch oled edición Zelda chipeada 256gb](https://www.facebook.com/marketplace/item/3481680098700457) — GRATIS — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Eros Celis
-- 2026-11-17 15:25 — [Nintendo wii con todos sus accesorios originales todo funcionando y también 1 juego en disco](https://www.facebook.com/marketplace/item/1932282934401871) — $700 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
 - 2026-11-17 15:25 — [Juegos de Nintendo switch 650 cada uno](https://www.facebook.com/marketplace/item/1416353141567187) — $650 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
 - 2026-11-17 15:23 — [Juegos de Nintendo switch 450 cada uno](https://www.facebook.com/marketplace/item/1710249967378891) — $450 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
 - 2026-11-17 15:22 — [Juegos de Nintendo switch 550 cada uno](https://www.facebook.com/marketplace/item/2341940919966012) — $550 — Usado - Como nuevo — Los Mochis — vendedor en Whitelist de Daniel: Antoni Tony
@@ -595,7 +612,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-11-16 14:16 — [Videojuegos usados](https://www.facebook.com/marketplace/item/2461039508034702) — GRATIS — Usado - Buen estado — Los Mochis — Vendedor: Mario Olivas
 - 2026-11-16 13:14 — [Juegos de Xbox One](https://www.facebook.com/marketplace/item/29028589746808531) — GRATIS — Usado - Como nuevo — Los Mochis — Vendedor: Luis Humberto Rios
 - 2026-11-16 13:03 — [Aproveche. Audifonos IEM KZ VADER PRO con Switches a solo $650](https://www.facebook.com/marketplace/item/1533400768843860) — $650 — Nuevo — Los Mochis — Vendedor: Lilia Vazquez
-- 2026-11-16 12:25 — [Juegos de Switch](https://www.facebook.com/marketplace/item/28902284826120953) — $550 — Usado - Buen estado — Los Mochis — Vendedor: Ulises Valenzuela Ochoa
 - 2026-11-16 12:18 — [Xbox 360 con 3 controles](https://www.facebook.com/marketplace/item/1480927774236617) — $1.500 — Usado - Aceptable — Los Mochis — Vendedor: Javier Solano Limon
 - 2026-11-16 12:11 — [Control Pro Nintendo Switch 2](https://www.facebook.com/marketplace/item/1664776435287252) — $1.300 — Usado - Como nuevo — Los Mochis — Vendedor: Alberto Rio
 - 2026-11-16 12:11 — [Fuente para xbox 360](https://www.facebook.com/marketplace/item/1078450235217093) — $444 — Usado - Buen estado — Los Mochis — Vendedor: Chappy Chappy
@@ -958,7 +974,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-10-31 20:28 — [Dragon quest 1,2 y 3 Dragon quest monsters switch Nintendo](https://www.facebook.com/marketplace/item/993081613199277) — $800 — Nuevo — Los Mochis — Vendedor: Iram A. Payan
 - 2026-10-31 20:27 — [Switch 2 juegos nuevos Hades 2 Ciber punk pokopia street figther 6 orbitals metroid](https://www.facebook.com/marketplace/item/1812846470034930) — $1 — Nuevo — Los Mochis — Vendedor: Iram A. Payan
 - 2026-10-31 20:26 — [Dragon quest reimagined](https://www.facebook.com/marketplace/item/1778598743420576) — $850 — Nuevo — Los Mochis — Vendedor: Iram A. Payan
-- 2026-10-31 19:47 — [NINTENDO NEW 3ds xl](https://www.facebook.com/marketplace/item/4723905931174660) — $3.900 — Usado - Aceptable — Los Mochis — vendedor en Whitelist de Daniel: Marte Verdugo Gil GamesCel
 - 2026-10-31 18:10 — [Ps3 Chipeado (250gb)](https://www.facebook.com/marketplace/item/1130637489425901) — $1.600 — Usado - Buen estado — Los Mochis — Vendedor: Daniela Trejo
 - 2026-10-31 17:27 — [Switch oled con juegos](https://www.facebook.com/marketplace/item/28825900040408344) — $5.500 — Usado - Como nuevo — Los Mochis — Vendedor: Abimael Lopez
 - 2026-10-31 17:25 — [Dock para Nintendo Switch v1](https://www.facebook.com/marketplace/item/1113138388237829) — $500 — Usado - Buen estado — Los Mochis — Vendedor: Bryan Luna
@@ -1052,7 +1067,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-10-24 10:56 — [Juegos de Nintendo 64 originales $350 c/u](https://www.facebook.com/marketplace/item/1100684352730381) — $350 — Usado - Aceptable — Los Mochis — Vendedor: Jano Sarabia
 - 2026-10-23 21:57 — [3 Juegos para nintendo switch en sus cajas los tres x $900 o 400 c/u](https://www.facebook.com/marketplace/item/28753549204313379) — $400 — Usado - Como nuevo — Los Mochis — Vendedor: Miguel A-c
 - 2026-10-23 20:54 — [V E N T A O C A M B I O Nintendo Switch oled](https://www.facebook.com/marketplace/item/1166892549128180) — $12 — Usado - Como nuevo — Los Mochis — Vendedor: Mela Perez Prado
-- 2026-10-23 20:52 — [Nintendo Switch Oled + Pro Controller](https://www.facebook.com/marketplace/item/1328956549238855) — $3.999 — Usado - Como nuevo — Los Mochis — Vendedor: Mario Ricardo Carbajal
 - 2026-10-23 20:09 — [Funda para Nintendo Switch Lite](https://www.facebook.com/marketplace/item/996232606852477) — $200 — Usado - Como nuevo — Los Mochis — Vendedor: Jose Zuniga
 - 2026-10-23 19:10 — [en venta playstation 4 edición limitada](https://www.facebook.com/marketplace/item/1846350353224172) — $2.900 — Usado - Como nuevo — Los Mochis — Vendedor: Siito Ck
 - 2026-10-23 18:50 — [Adaptador para nintendo Switch](https://www.facebook.com/marketplace/item/1583286243549923) — $600 — Nuevo — Los Mochis — Vendedor: Manuel Ochoa
@@ -1134,7 +1148,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-10-16 12:34 — [Juegos ps4 nuevo y seminuevos](https://www.facebook.com/marketplace/item/2241172466440453) — $600 — Usado - Como nuevo — Los Mochis — Vendedor: Miguel Armenta
 - 2026-10-16 11:21 — [Controles Nintendo y Pc](https://www.facebook.com/marketplace/item/1311639088486440) — $400 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Miguel Armenta
 - 2026-10-16 10:40 — [Vendo discos de juego God of Wars,FIFA 18, FC23,the last of us 250c/u](https://www.facebook.com/marketplace/item/1661986658794511) — $250 — Usado - Como nuevo — Los Mochis — Vendedor: Felic Berrelleza
-- 2026-10-16 01:47 — [Control Xbox Series | GARANTÍA/CAMBIOS](https://www.facebook.com/marketplace/item/1599180251170381) — $700 — Usado - Como nuevo — Los Mochis — Vendedor: Carlos Carlon
 - 2026-10-15 20:46 — [JUEGOS PS4 PLAYSTATION 4](https://www.facebook.com/marketplace/item/1656820959286192) — $300 — Usado - Como nuevo — Los Mochis — Vendedor: Zaid Sebastián
 - 2026-10-15 17:30 — [Control Xbox pro](https://www.facebook.com/marketplace/item/2624830337945887) — $1.200 — Nuevo — Los Mochis — Vendedor: Jesus Valenzuela
 - 2026-10-15 15:12 — [Myflash Magic-NS (Nintendo Switch) Rev. 1.2](https://www.facebook.com/marketplace/item/1657311709098835) — $500 — Usado - Buen estado — Los Mochis — Vendedor: Juan Sergio Hernandez Araujo
@@ -1211,7 +1224,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-10-09 17:02 — [Videojuegos para Xbox 360 recién pulidos y calados](https://www.facebook.com/marketplace/item/2280767365799605) — $200 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Stargames Valenzuela
 - 2026-10-09 15:11 — [Juegos Nintendo switch!](https://www.facebook.com/marketplace/item/1423383919121188) — $5 — Usado - Como nuevo — Los Mochis — Vendedor: Heber Barraza
 - 2026-10-09 14:23 — [PlayStation 5 + Juego + base de carga](https://www.facebook.com/marketplace/item/1570437731521786) — $8.000 — Usado - Buen estado — Los Mochis — Vendedor: Julio Castro
-- 2026-10-09 14:09 — [Se vende farcry animal Xbox One 💿](https://www.facebook.com/marketplace/item/1568137417949824) — $250 — Usado - Como nuevo — Los Mochis — Vendedor: Ariel Montoya
 - 2026-10-09 13:54 — [Nintendo Switch Lite Rosa](https://www.facebook.com/marketplace/item/1836019150883947) — $2.000 — Usado - Como nuevo — Los Mochis — Vendedor: Alexa Yamileth
 - 2026-10-09 11:36 — [Minecraft para nintendo switch $500](https://www.facebook.com/marketplace/item/1070036992574829) — $500 — Usado - Como nuevo — Los Mochis — Vendedor: Juan Soto
 - 2026-10-08 20:20 — [Lote juegos Xbox 360 en 300](https://www.facebook.com/marketplace/item/2175703623290886) — $300 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Jurguen Camacho
@@ -1330,6 +1342,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-09-26 10:53 — [Pokémon black](https://www.facebook.com/marketplace/item/1633000018621871) — $2.000 — Usado - Buen estado — Los Mochis — Vendedor: Alan Inzunza
 - 2026-09-26 09:29 — [Videojuego Nintendo Splatoon 3](https://www.facebook.com/marketplace/item/1735863357490831) — $800 — Nuevo — Los Mochis — Vendedor: Luis Luis
 - 2026-09-26 09:17 — [‼️SUPER CONSOLA 30 MIL JUEGOS‼️ATARI,GAME BOY,XBOX,NEO GEO,NINTENDO,N64,ETC✅️🆕️🏡🛵💨](https://www.facebook.com/marketplace/item/1621089452735443) — $600 — Nuevo — Los Mochis — Vendedor: Eduardo Llamas
+- 2026-09-26 07:59 — [Soporte control PS5](https://www.facebook.com/marketplace/item/1557229429011526) — $500 — Nuevo — Los Mochis — Vendedor: Alex Sandoval
 - 2026-09-25 20:09 — [Tapa para batería control Xbox 360](https://www.facebook.com/marketplace/item/1099720955792658) — $70 — Nuevo — Los Mochis — Vendedor: Alma Valdez
 - 2026-09-25 18:55 — [Videojuegos🎮🎮 Nuevoss $550](https://www.facebook.com/marketplace/item/1118806870568753) — $550 — Nuevo — Los Mochis — Vendedor: Jazmin Fuentes
 - 2026-09-25 17:07 — [Llaveros personalizados de musica y videojuegos](https://www.facebook.com/marketplace/item/1361404909098425) — $80 — Nuevo — Los Mochis — Vendedor: Franco Torres Fco
@@ -1454,7 +1467,6 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-09-08 12:53 — [Play 2](https://www.facebook.com/marketplace/item/2161018164476814) — GRATIS — Usado - Buen estado — Los Mochis — Vendedor: Celeste Vargas Tigres
 - 2026-09-08 12:28 — [Xbox One 1 TB con 1 control y 6 juegos originales](https://www.facebook.com/marketplace/item/1401907915248670) — $3.200 — Usado - Buen estado — Los Mochis — Vendedor: Ana Free
 - 2026-09-07 23:30 — [Vendo juegos de ps4](https://www.facebook.com/marketplace/item/1230412742584764) — GRATIS — Usado - Como nuevo — Los Mochis — Vendedor: Ivan Aguero
-- 2026-09-07 21:02 — [Control Xbox Series S Azul Tornasol](https://www.facebook.com/marketplace/item/949423074321585) — $750 — Nuevo — Los Mochis — Vendedor: Victor Juárez
 - 2026-09-07 18:44 — [Juegos de Nintendo ds y 3ds 700 por los 3](https://www.facebook.com/marketplace/item/1086436467247358) — $700 — Usado - Como nuevo — Los Mochis — Vendedor: Antonio Lopez
 - 2026-09-07 18:36 — [Juegos de switch solo cartuchos en 500 cada uno](https://www.facebook.com/marketplace/item/1116747290779961) — $500 — Usado - Como nuevo — Los Mochis — Vendedor: Antonio Lopez
 - 2026-09-07 16:35 — [Play station 4 fat](https://www.facebook.com/marketplace/item/1828424398324532) — $3.000 — Usado - Como nuevo — Los Mochis — Vendedor: Alejandro Moreno
@@ -1525,6 +1537,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-08-31 19:01 — [Nintendo switch oled edición Zelda con juego físico](https://www.facebook.com/marketplace/item/1769832220885833) — $5.000 — Usado - Como nuevo — Los Mochis — Vendedor: Jesus Eduardo Aragon
 - 2026-08-31 18:49 — [VOLANTE WII NUEVO](https://www.facebook.com/marketplace/item/1399302695687961) — $111.111 — Nuevo — Los Mochis — Vendedor: Ge Eme Pe
 - 2026-08-31 18:01 — [Juegos para ps4](https://www.facebook.com/marketplace/item/1108648971737343) — $1 — Usado - Como nuevo — Los Mochis — Vendedor: Octavio Gonzalez
+- 2026-08-31 12:45 — [Fuente de poder para xbox 360 fat](https://www.facebook.com/marketplace/item/928219176999622) — $111 — Usado - Buen estado — Los Mochis — vendedor en Whitelist de Daniel: Chappy Chappy
 - 2026-08-30 21:04 — [Juegos Para Xbox 360 Retro](https://www.facebook.com/marketplace/item/28618831474469936) — $100 — Usado - Como nuevo — Los Mochis — Vendedor: Alejandra Flores
 - 2026-08-30 19:17 — [Videojuegos+](https://www.facebook.com/marketplace/item/1590364968924731) — GRATIS — Usado — Los Mochis — Vendedor: Ivan Gortarez
 - 2026-08-30 18:41 — [Xbox one unsc con varios juegos](https://www.facebook.com/marketplace/item/1262719115925787) — $2.000 — Usado - Buen estado — Los Mochis — Vendedor: Ruben Soto
@@ -1553,6 +1566,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-08-28 13:10 — [Nintendo Swich](https://www.facebook.com/marketplace/item/1240924448160318) — $3.600 — Usado - Buen estado — Los Mochis — Vendedor: Paloma JP
 - 2026-08-28 10:46 — [Carcasa protectora para nintendo DS Lite, 3ds oled, 3ds XL y new 3ds xl](https://www.facebook.com/marketplace/item/1002826516097805) — $150 — Nuevo — Los Mochis — vendedor en Whitelist de Daniel: Stargames Valenzuela
 - 2026-08-28 10:45 — [Cartucho multijuegos para Game boy 369 en 1](https://www.facebook.com/marketplace/item/1647242093626666) — $350 — Nuevo — Los Mochis — Vendedor: Stargames Valenzuela
+- 2026-08-27 22:03 — [Se vende videojuegos 🎮](https://www.facebook.com/marketplace/item/929385090227759) — $500 — Nuevo — Los Mochis — Vendedor: Jazmin Invitaciones Digitales
 - 2026-08-27 16:10 — [Juegos de nintendo switch](https://www.facebook.com/marketplace/item/2237728443469851) — $800 — Usado - Como nuevo — Los Mochis — Vendedor: Ivan Delval
 - 2026-08-27 15:36 — [Nintendo switch oled edición Zelda TOTK](https://www.facebook.com/marketplace/item/1039972765541092) — $8.000 — Usado - Como nuevo — Los Mochis — Vendedor: Carlos Miranda
 - 2026-08-27 10:49 — [PlayStation 4 de 1TB](https://www.facebook.com/marketplace/item/1039326892040099) — $3.000 — Usado - Como nuevo — Los Mochis — Vendedor: Lili Ramirez
@@ -1890,6 +1904,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-07-14 16:08 — [Juegos de Nintendo Switch](https://www.facebook.com/marketplace/item/2250259419072660) — $500 — Usado - Como nuevo — Los Mochis — Vendedor: Sebastián Nozato
 - 2026-07-14 14:28 — [Call of duty ghost wii u](https://www.facebook.com/marketplace/item/973133085707278) — $250 — Usado - Como nuevo — Los Mochis — Vendedor: Eduardo Infante
 - 2026-07-14 14:27 — [Star wars jedi Fallen Order](https://www.facebook.com/marketplace/item/1031125246547786) — $300 — Usado - Como nuevo — Los Mochis — Vendedor: Eduardo Infante
+- 2026-07-14 13:26 — [🔥 Teclado Mecánico RGB Blanco Gamer Motospeed K87S – Como nuevo](https://www.facebook.com/marketplace/item/2221112082144534) — $450 — Usado - Como nuevo — Los Mochis — Vendedor: Elias Dominguez
 - 2026-07-14 11:05 — [Juegos Xbox 360 OFERTA ESPECIAL](https://www.facebook.com/marketplace/item/980731861632568) — $70 — Usado - Como nuevo — Los Mochis — Vendedor: Dey GE
 - 2026-07-13 15:44 — [Mario Kart 8 Deluxe y Súper Mario Oddysey](https://www.facebook.com/marketplace/item/1305094178279725) — $750 — Usado - Como nuevo — Los Mochis — Vendedor: Jorge Trs
 - 2026-07-13 15:43 — [Control nintendo Switch](https://www.facebook.com/marketplace/item/2440017549829342) — $400 — Usado - Como nuevo — Los Mochis — Vendedor: Jorge Trs
@@ -1956,6 +1971,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-07-02 09:32 — [PS2](https://www.facebook.com/marketplace/item/2918471068487113) — GRATIS — Usado - Buen estado — Los Mochis — Vendedor: Marco Daniel
 - 2026-07-02 09:31 — [ps3](https://www.facebook.com/marketplace/item/27545320798494459) — GRATIS — Usado - Aceptable — Los Mochis — Vendedor: Marco Daniel
 - 2026-07-02 01:49 — [Volante y pedales para Playstation 2 aceptó cambio x cel.](https://www.facebook.com/marketplace/item/1338182754427737) — $450 — Usado - Como nuevo — Los Mochis — Vendedor: Gm Rram
+- 2026-07-01 23:54 — [Consola portátil R36S con estuche!](https://www.facebook.com/marketplace/item/1054235200885827) — $730 — Nuevo — Los Mochis — Vendedor: Francisco Gutiérrez
 - 2026-07-01 21:59 — [Nintendo Enterito](https://www.facebook.com/marketplace/item/1343872493818376) — $3.500 — Usado - Como nuevo — Los Mochis — Vendedor: Karely DK
 - 2026-07-01 20:51 — [Mario y Sonic Olympic games](https://www.facebook.com/marketplace/item/1482931430518623) — $240 — Nuevo — Los Mochis — Vendedor: Daniela Hernández
 - 2026-07-01 20:05 — [Se vende play station 4 slim](https://www.facebook.com/marketplace/item/1309006601258565) — $3.000 — Usado - Buen estado — Los Mochis — Vendedor: Acosta Ramon
@@ -2022,6 +2038,7 @@ Cada anuncio está clasificado en un solo archivo según la plataforma que nombr
 - 2026-06-22 15:17 — [Cambio pokemon violet por super smash bros](https://www.facebook.com/marketplace/item/1306163944831031) — $700 — Usado - Como nuevo — Los Mochis — Vendedor: Jose Villegas
 - 2026-06-22 14:49 — [Memoria USB de 128GB con juegos](https://www.facebook.com/marketplace/item/981834491414916) — GRATIS — Nuevo — Los Mochis — Vendedor: Plays Hacks
 - 2026-06-22 13:01 — [Juegos Nintendo DS](https://www.facebook.com/marketplace/item/989694183966835) — $200 — Usado - Como nuevo — Los Mochis — Vendedor: Lizeth Manzanarez
+- 2026-06-22 11:37 — [Auriculares inalámbricos Pulse 3D ps4,ps5](https://www.facebook.com/marketplace/item/4685443228367766) — $2.500 — Usado - Como nuevo — Los Mochis — Vendedor: Jesus Sandoval
 - 2026-06-22 08:54 — [Juegos para playstation 4.. PS4](https://www.facebook.com/marketplace/item/1526029748929549) — $300 — Usado - Buen estado — Los Mochis — Vendedor: Erik Ruben Avila Corrales
 - 2026-06-21 23:06 — [Ps5 salimos digital y discp](https://www.facebook.com/marketplace/item/1535600208167358) — $8.000 — Usado - Como nuevo — Los Mochis — Vendedor: Abraham Peralta Sr.
 - 2026-06-21 10:14 — [Consola arcade con 21 juegos, nuevo.](https://www.facebook.com/marketplace/item/981602491339807) — $450 — Nuevo — Los Mochis — Vendedor: José Miguel
