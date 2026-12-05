@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 130 anuncios disponibles.
+Total: 129 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -33,7 +33,6 @@ Total: 130 anuncios disponibles.
 - 2026-10-02 11:04 — [Nintendo Switch Oled](https://www.facebook.com/marketplace/item/1464978725678498) — $3.800 — Vendedor: Carlos Jiménez
 - 2026-09-04 10:59 — [Nintendo switch oled](https://www.facebook.com/marketplace/item/1072490812491804) — $3.800 — Vendedor: Empeña Facil Pedro Anaya
 - 2026-12-01 16:47 — [Nintendo switch oled 64gb](https://www.facebook.com/marketplace/item/1729478135523666) — $3.900 — Vendedor: Danitza Vallejo
-- 2026-11-29 19:29 — [Nintendo switch oled como nueva](https://www.facebook.com/marketplace/item/1650131056581608) — $3.900 — Vendedor: Valentin Rosas
 - 2026-11-17 14:49 — [Nintendo switch oled](https://www.facebook.com/marketplace/item/1852470852573420) — $3.900 — Vendedor: Pedro Perez
 - 2026-05-28 10:32 — [Nintendo switch oled blanco 64 GB como nuevo](https://www.facebook.com/marketplace/item/1281056467411648) — $3.900 — Vendedor: Antonio Padilla
 - 2026-11-23 20:30 — [Nintendo Switch oled](https://www.facebook.com/marketplace/item/4517856028465997) — $4.000 — Vendedor: Pedro Castañeda
@@ -42,7 +41,6 @@ Total: 130 anuncios disponibles.
 - 2026-11-10 14:34 — [Nintendo switch oled](https://www.facebook.com/marketplace/item/1618213209772179) — $4.000 — Vendedor: Beli Bet
 - 2026-11-09 17:41 — [Nintendo switch oled](https://www.facebook.com/marketplace/item/2065598797477627) — $4.000 — Vendedor: Cesar Lopez
 - 2026-11-05 16:06 — [Nintendo switch oled](https://www.facebook.com/marketplace/item/2896270530745056) — $4.000 — Vendedor: Daniela Arce
-- 2026-10-19 16:30 — [Nintendo switch oled edición Pokémon trae todos sus accesorios originales solo falta cable HMDI](https://www.facebook.com/marketplace/item/1482832740416290) — $4.000 — Vendedor: Jhony Velazquez
 - 2026-10-01 22:16 — [Nintendo Switch Oled](https://www.facebook.com/marketplace/item/1812761706632391) — $4.000 — Vendedor: Carlos Jiménez
 - 2026-10-01 17:01 — [Nintendo Switch Oled](https://www.facebook.com/marketplace/item/2177168446195585) — $4.000 — Vendedor: Carlos Jiménez
 - 2026-09-29 15:13 — [Nintendo Switch Oled](https://www.facebook.com/marketplace/item/2636159586805012) — $4.000 — Vendedor: Carlos Jiménez
@@ -87,6 +85,7 @@ Total: 130 anuncios disponibles.
 - 2026-12-02 11:34 — [Nintendo Swith Oled](https://www.facebook.com/marketplace/item/3045074075891158) — $4.600 — Vendedor: Irwin Beltran Corrales
 - 2026-06-27 19:11 — [NINTENDO SWITCH OLED🎮👾](https://www.facebook.com/marketplace/item/1458611972702926) — $4.600 — Vendedor: Lesli Escobar
 - 2026-06-27 18:57 — [VENDO NINTENDO SWITCH OLED🎮👾](https://www.facebook.com/marketplace/item/893763346429028) — $4.600 — Vendedor: Lesli Escobar
+- 2026-11-24 11:44 — [Nintendo Switch OLED](https://www.facebook.com/marketplace/item/1832934667906818) — $4.700 — Vendedor: Sinuhe CM
 - 2026-08-14 19:24 — [Switch Oled](https://www.facebook.com/marketplace/item/2469473620219193) — $4.700 — Vendedor: Selene Espinoza
 - 2026-05-17 18:59 — [NINTENDO SWITCH OLED](https://www.facebook.com/marketplace/item/1513565680390600) — $4.800 — Vendedor: Victor EspFe
 - 2026-03-23 13:27 — [Nintendo swtich oled](https://www.facebook.com/marketplace/item/2446361379196053) — $4.800 — Vendedor: Francisco Sincel

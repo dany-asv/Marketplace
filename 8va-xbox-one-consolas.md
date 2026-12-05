@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 105 anuncios disponibles.
+Total: 104 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -51,6 +51,7 @@ Total: 105 anuncios disponibles.
 - 2026-11-29 18:49 — [Xbox One S (Sin Control)](https://www.facebook.com/marketplace/item/1913760250075218) — $1.900 — Vendedor: Eduardo Guerrero
 - 2026-11-06 15:14 — [Xbox One](https://www.facebook.com/marketplace/item/1001660172998720) — $1.900 — Vendedor: Jisus Escalante
 - 2026-09-14 12:08 — [xbox one](https://www.facebook.com/marketplace/item/1623677052665464) — $1.900 — Vendedor: Sotto Juanon
+- 2026-12-04 13:48 — [Xbox One S 500gb](https://www.facebook.com/marketplace/item/1111179855301995) — $2.000 — Vendedor: Pedro Oswaldo
 - 2026-12-01 19:57 — [Xbox One S](https://www.facebook.com/marketplace/item/1847675679769685) — $2.000 — Vendedor: Dany Gonzalez
 - 2026-11-29 16:31 — [Xbox one fat](https://www.facebook.com/marketplace/item/1190441993640045) — $2.000 — Vendedor: Gael Tarazon
 - 2026-11-25 12:36 — [Xbox one s](https://www.facebook.com/marketplace/item/1166763925717878) — $2.000 — Vendedor: Miriam Salcedo
@@ -72,7 +73,6 @@ Total: 105 anuncios disponibles.
 - 2026-09-22 17:05 — [Xbox one s](https://www.facebook.com/marketplace/item/2238021626766885) — $2.200 — Vendedor: Miguelito Shelby
 - 2026-09-24 19:45 — [Xbox One S](https://www.facebook.com/marketplace/item/1392398495841010) — $2.300 — Vendedor: Jesús A. Diarte
 - 2026-11-30 15:31 — [Xbox one s aparte con $240 a un plazo de 3 meses](https://www.facebook.com/marketplace/item/1053218304473091) — $2.400 — Vendedor: Kevin Rodriguez
-- 2026-11-30 11:44 — [Xbox One s](https://www.facebook.com/marketplace/item/29199196383085116) — $2.400 — Vendedor: Karen Muñoz
 - 2026-11-19 12:56 — [Xbox One S](https://www.facebook.com/marketplace/item/1619622529357028) — $2.400 — Vendedor: Daniel Zepeda
 - 2026-11-11 15:26 — [Xbox One X](https://www.facebook.com/marketplace/item/1650767393195026) — $2.400 — Vendedor: Ktr Lovecraft
 - 2026-11-28 07:54 — [Consola Xbox One S 500GB | Control Original Inalámbrico](https://www.facebook.com/marketplace/item/2599024983894665) — $2.500 — Vendedor: Vicente Munguia
@@ -91,16 +91,15 @@ Total: 105 anuncios disponibles.
 - 2026-11-22 12:44 — [Xbox one S](https://www.facebook.com/marketplace/item/2566330467177893) — $3.000 — Vendedor: Luis Trueba
 - 2026-11-03 16:07 — [Xbox One S All-Digital Edition](https://www.facebook.com/marketplace/item/1692126262330560) — $3.000 — Vendedor: Diego Muñoz
 - 2026-06-07 23:21 — [CONSOLA XBOX ONE S 1 TERA+2 CONTROLES+2 JUEGOS](https://www.facebook.com/marketplace/item/937564612647104) — $3.000 — Vendedor: 茨カコ コカ茨
+- 2026-12-04 16:12 — [Xbox one S](https://www.facebook.com/marketplace/item/4199022863566392) — $3.200 — Vendedor: Fernanda Lopez
 - 2026-09-08 12:28 — [Xbox One 1 TB con 1 control y 6 juegos originales](https://www.facebook.com/marketplace/item/1401907915248670) — $3.200 — Vendedor: Ana Free
 - 2026-07-23 14:28 — [Xbox One original y Kinect](https://www.facebook.com/marketplace/item/1004961295692067) — $3.200 — Vendedor: Albert Knight
 - 2026-12-01 15:52 — [Xbox One S con 2 controles](https://www.facebook.com/marketplace/item/1940440003987037) — $3.300 — Vendedor: KA CE
 - 2026-11-18 16:18 — [Xbox one s](https://www.facebook.com/marketplace/item/2208067957254628) — $3.300 — Vendedor: Nadia Aragon
 - 2026-08-05 08:37 — [🔴Consola Xbox One S](https://www.facebook.com/marketplace/item/1052615480567925) — $3.400 — Vendedor: Montesito Leyva
 - 2026-12-02 20:15 — [Xbox One S](https://www.facebook.com/marketplace/item/32132063659717481) — $3.500 — Vendedor: Rodrigo Hernandez
-- 2026-12-01 11:04 — [Xbox One Edición Call of Duty (Sentinel Task Force)](https://www.facebook.com/marketplace/item/1024561166671364) — $3.500 — Vendedor: Eduardo ML
 - 2026-11-22 23:52 — [Xbox one s (1 TB)](https://www.facebook.com/marketplace/item/1492230369457144) — $3.500 — Vendedor: Alex Uribe
 - 2026-11-21 13:09 — [Xbox One](https://www.facebook.com/marketplace/item/2051655308868534) — $3.500 — Vendedor: Victor Echevarria
-- 2026-11-17 16:19 — [Es el Xbox one s, tiene 250 gb está nuevo Entrega a domicilio ‼️‼️](https://www.facebook.com/marketplace/item/1137935602538629) — $3.500 — Vendedor: Isa Gill
 - 2026-11-17 16:18 — [venta de xbox one s](https://www.facebook.com/marketplace/item/1093752776998535) — $3.500 — Vendedor: Isa Gill
 - 2026-11-13 11:34 — [venta de xbox one s](https://www.facebook.com/marketplace/item/1612454666665925) — $3.500 — Vendedor: Isa Gill
 - 2026-08-11 17:17 — [Vendo Xbox one en buen estado tiene video de la entrada tiene dos controles cable hdmi.](https://www.facebook.com/marketplace/item/2265418454218318) — $3.500 — Vendedor: Guzman Yunnuel

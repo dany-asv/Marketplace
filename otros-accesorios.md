@@ -30,14 +30,14 @@ Total: 167 anuncios disponibles.
 - 2026-08-01 16:27 — [Carcasas para controles PS2, PS3 GameCube y Wii](https://www.facebook.com/marketplace/item/1047254101334600) — $100 — Vendedor: Sergio Castro Félix
 - 2026-07-30 10:41 — [Memorias videojuegos](https://www.facebook.com/marketplace/item/1069516288856622) — $100 — Vendedor: Paula Valenzuela
 - 2026-07-22 21:50 — [Cable Hdmi Nintendo original speed 360hz](https://www.facebook.com/marketplace/item/1782433266115664) — $100 — Vendedor: Novio De Guadalupe
-- 2026-11-14 14:16 — [Kontrolfreek xbox serie X/S xbox one](https://www.facebook.com/marketplace/item/979360618130515) — $110 — Vendedor: Jesus Gilberto Alvarez Vega
+- 2026-12-04 15:49 — [Kontrolfreek xbox serie X/S xbox one](https://www.facebook.com/marketplace/item/2030124044917904) — $110 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-08-04 11:50 — [Cargador Nintendo gameboy, ds, 3ds,dslite,dsi](https://www.facebook.com/marketplace/item/1410720534453492) — $111 — Vendedor: Chappy Chappy
 - 2026-08-02 12:05 — [Control para xbox](https://www.facebook.com/marketplace/item/1657803168655786) — $111 — Vendedor: Chappy Chappy
 - 2026-07-27 15:33 — [RCA todo en uno Wii, wiiu,play 1,2,3 y xbox 360](https://www.facebook.com/marketplace/item/1046495167875318) — $111 — Vendedor: Ivan Lopez
 - 2026-08-04 11:50 — [Funda para nintendo switch y 3ds barato](https://www.facebook.com/marketplace/item/939919522470089) — $120 — Vendedor: Chappy Chappy
 - 2026-09-17 09:58 — [Gamesir Nova 2 Lite](https://www.facebook.com/marketplace/item/962024432896938) — $123 — Vendedor: Jose Alberto
 - 2026-08-13 16:59 — [Cable RCA para PS1, PS2 y PS3](https://www.facebook.com/marketplace/item/1568825604721666) — $130 — Vendedor: Plays Hacks
-- 2026-11-14 14:16 — [Kontrol freek xbox, playstation 4/5](https://www.facebook.com/marketplace/item/1143103431437282) — $135 — Vendedor: Jesus Gilberto Alvarez Vega
+- 2026-12-04 15:49 — [Kontrol freek xbox, playstation 4/5](https://www.facebook.com/marketplace/item/1153653430984759) — $135 — Vendedor: Jesus Gilberto Alvarez Vega
 - 2026-11-11 21:33 — [Aproveche: audífonos KZ IEM desde $150](https://www.facebook.com/marketplace/item/1599851971425493) — $150 — Vendedor: Lilia Vazquez
 - 2026-11-05 11:59 — [Audífonos Gamer Binden Hp010](https://www.facebook.com/marketplace/item/3037993946533601) — $150 — Vendedor: Max Galaviz
 - 2026-09-26 17:00 — [Aproveche: audífonos KZ EDX PRO $150](https://www.facebook.com/marketplace/item/2534046970423470) — $150 — Vendedor: Lilia Vazquez
@@ -116,7 +116,6 @@ Total: 167 anuncios disponibles.
 - 2026-11-16 13:03 — [Aproveche. Audifonos IEM KZ VADER PRO con Switches a solo $650](https://www.facebook.com/marketplace/item/1533400768843860) — $650 — Vendedor: Lilia Vazquez
 - 2026-12-02 20:59 — [Controles Xbox](https://www.facebook.com/marketplace/item/913062885167439) — $699 — Vendedor: Chris Ramirez
 - 2026-11-19 14:09 — [Control Xbox one series todo le funciona sin detalles ni drift](https://www.facebook.com/marketplace/item/30225252963742368) — $699 — Vendedor: Antoni Tony
-- 2026-12-02 18:39 — [Control de Xbox](https://www.facebook.com/marketplace/item/1151350381010354) — $700 — Vendedor: Markitos Quintero
 - 2026-11-25 12:43 — [Control para Xbox](https://www.facebook.com/marketplace/item/1692957779139006) — $700 — Vendedor: Ricardo Gastélum
 - 2026-11-25 07:17 — [Control de xbox rojo](https://www.facebook.com/marketplace/item/1455322366651752) — $700 — Vendedor: Carlos Aviles
 - 2026-11-16 18:31 — [Mouse Gamer Logitech G305](https://www.facebook.com/marketplace/item/2686251115159721) — $800 — Vendedor: Victor Ciax
@@ -168,6 +167,7 @@ Total: 167 anuncios disponibles.
 - 2026-11-05 07:36 — [Volante Logitech G920](https://www.facebook.com/marketplace/item/1893501318563958) — $4.000 — Vendedor: Juan Carlos Fong
 - 2026-11-21 22:13 — [Volante Logitech G923 XBOX/PC](https://www.facebook.com/marketplace/item/1495237142475139) — $4.300 — Vendedor: Carlos Tabarez
 - 2026-10-08 14:06 — [Control de play](https://www.facebook.com/marketplace/item/1122136380547061) — $4.500 — Vendedor: Chris LM
+- 2026-12-02 08:47 — [Volante logitech g29](https://www.facebook.com/marketplace/item/1068446842931765) — $4.700 — Vendedor: Jorge Leon
 - 2026-10-19 18:31 — [Volante Logitech con palanca y Base](https://www.facebook.com/marketplace/item/1123981040007585) — $4.800 — Vendedor: Paul Romanillo
 - 2026-10-05 21:24 — [SSD Adata Legend 860 2TB](https://www.facebook.com/marketplace/item/1033249043055961) — $5.000 — Vendedor: Akeem Espinoza
 - 2026-09-15 15:50 — [Se vende completo](https://www.facebook.com/marketplace/item/1023621930711063) — $5.000 — Vendedor: Sergio Valdez

@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 180 anuncios disponibles.
+Total: 182 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -73,6 +73,7 @@ Total: 180 anuncios disponibles.
 - 2026-10-27 07:55 — [Mákina con muchos juegos clásicos y modernos..miles..$3500 tel.6681993508](https://www.facebook.com/marketplace/item/1584985079561237) — $350 — Vendedor: Daniel López
 - 2026-06-21 10:14 — [Consola arcade con 21 juegos, nuevo.](https://www.facebook.com/marketplace/item/981602491339807) — $450 — Vendedor: José Miguel
 - 2026-12-02 02:30 — [CONSOLA CON MAS DE 10,000 JUEGOS](https://www.facebook.com/marketplace/item/845145612026969) — $480 — Vendedor: Neto E Castro
+- 2026-11-27 20:18 — [Venta de videojuegos Game stick](https://www.facebook.com/marketplace/item/1488896376538055) — $480 — Vendedor: Dayanna Fuentes Lara
 - 2026-11-30 11:34 — [Consola m8](https://www.facebook.com/marketplace/item/1668682411471680) — $499 — Vendedor: Ashly Shyadani
 - 2026-11-25 14:10 — [🚨🔥 ¡78,000 JUEGOS! 🔥🚨 Tablero Arcade Nuevo Con Luces LED ¡Garantía En Caja!](https://www.facebook.com/marketplace/item/1793315498593110) — $499 — Vendedor: Jose Flores
 - 2026-11-26 10:38 — [consola x7](https://www.facebook.com/marketplace/item/4133466446949348) — $500 — Vendedor: Kitglou Nalga
@@ -100,6 +101,7 @@ Total: 180 anuncios disponibles.
 - 2026-12-01 12:56 — [Game consolé R36s](https://www.facebook.com/marketplace/item/2484524652315677) — $600 — Vendedor: Arisbelly Soto
 - 2026-11-11 17:13 — [🛑🎮GAME STICK PRO🎅🛑30 MIL JUEGOS 44 EMULADORES‼️XBOX🕳PS🕳PSP🕳NINTENDO🕳NEO GEO🕳N64🕳ATARI✅️](https://www.facebook.com/marketplace/item/2009144643105951) — $600 — Vendedor: Eduardo Llamas
 - 2026-09-26 09:17 — [‼️SUPER CONSOLA 30 MIL JUEGOS‼️ATARI,GAME BOY,XBOX,NEO GEO,NINTENDO,N64,ETC✅️🆕️🏡🛵💨](https://www.facebook.com/marketplace/item/1621089452735443) — $600 — Vendedor: Eduardo Llamas
+- 2026-12-04 13:58 — [Game Stick Juegos + Wifi](https://www.facebook.com/marketplace/item/2085439088805433) — $650 — Vendedor: Mario Carter Alamillo
 - 2026-11-11 16:18 — [Consola M15 Pro 4K con +20000 Juegos](https://www.facebook.com/marketplace/item/1855719722280149) — $650 — Vendedor: Jose Torres
 - 2026-11-10 16:51 — [Consola M15 Pro 4K +20000 Juegos](https://www.facebook.com/marketplace/item/1642086701264093) — $650 — Vendedor: Karyme Baldenebro
 - 2026-11-10 14:07 — [Consola M15 Pro 4K +20000 Juegos](https://www.facebook.com/marketplace/item/2671169333355846) — $650 — Vendedor: Charly Galaviz

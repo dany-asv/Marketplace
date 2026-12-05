@@ -32,13 +32,14 @@ Total: 52 anuncios disponibles.
 - 2026-11-29 13:12 — [Control ps5](https://www.facebook.com/marketplace/item/1942596950446161) — $700 — Vendedor: Guy Miranda
 - 2026-11-24 22:47 — [Control de PS5](https://www.facebook.com/marketplace/item/2349767082448359) — $750 — Vendedor: Eleazar Iribe Valdes
 - 2026-12-03 19:39 — [Control ps5](https://www.facebook.com/marketplace/item/1780786413003160) — $800 — Vendedor: Eduardo Gonzalez
-- 2026-11-27 17:36 — [Control PS5](https://www.facebook.com/marketplace/item/2118636875518666) — $800 — Vendedor: Sol Gutiérrez
 - 2026-11-23 13:54 — [HDMI play station 5](https://www.facebook.com/marketplace/item/1189703020408871) — $800 — Vendedor: Yonoki Joestar
+- 2026-12-04 19:35 — [Control Inalámbrico Sony PS5 Dualsense $900](https://www.facebook.com/marketplace/item/1825656452033444) — $900 — Vendedor: Paulina Flores
 - 2026-11-10 15:19 — [Control ps5 nuevo](https://www.facebook.com/marketplace/item/29338801355740917) — $900 — Vendedor: Carlos Orduño
 - 2026-07-26 12:15 — [Control original de ps5 sin detalle](https://www.facebook.com/marketplace/item/2582784302155031) — $900 — Vendedor: Rodriguez Cl
 - 2026-11-19 12:09 — [Control de PlayStation 5 NUEVO](https://www.facebook.com/marketplace/item/1680074233818089) — $999 — Vendedor: Az servicios de cómputo LM
 - 2026-11-26 17:54 — [PS5 CONTROL](https://www.facebook.com/marketplace/item/1958852772156233) — $1.000 — Vendedor: Raúl Ibarra Rosas
 - 2026-11-20 15:34 — [CONTROL DE PLAY 5 "NUEVO" - $1,000 PESOS](https://www.facebook.com/marketplace/item/1449572910035164) — $1.000 — Vendedor: Jezuz A Almaraz
+- 2026-12-05 02:43 — [Control PS5 ANTIDRIFT | GARANTIA/CAMBIOS](https://www.facebook.com/marketplace/item/2065754628161837) — $1.100 — Vendedor: Carlos Carlon
 - 2026-10-19 18:38 — [Control para ps5 ¡Ambos joysticks magnéticos TMR con garantía de 5 meses! Imposible que les de drift](https://www.facebook.com/marketplace/item/1113047377756266) — $1.199 — Vendedor: Charo Buelna
 - 2026-11-14 11:51 — [CONTROLES PLAYSTATION 5](https://www.facebook.com/marketplace/item/1394762279138347) — $1.269 — Vendedor: Jesus Valdez
 - 2026-07-25 17:44 — [Control PS5 nuevo original 🎮 Playstation 5 🔥](https://www.facebook.com/marketplace/item/1035988548836513) — $1.290 — Vendedor: Jose Manuel Lopez
@@ -58,7 +59,6 @@ Total: 52 anuncios disponibles.
 - 2026-10-25 11:44 — [Ps Portal](https://www.facebook.com/marketplace/item/1437359874541976) — $2.500 — Vendedor: Angel Meza
 - 2026-11-08 00:31 — [Simulador ps5 pc](https://www.facebook.com/marketplace/item/1673047067786336) — $3.400 — Vendedor: Carlos Orduño
 - 2026-11-07 23:45 — [Controles para ps5](https://www.facebook.com/marketplace/item/3245567702303816) — $3.400 — Vendedor: Carlos Orduño
-- 2026-09-02 08:35 — [PS PORTAL EDICION MIDNIGHT BLACK](https://www.facebook.com/marketplace/item/1399520709035484) — $3.500 — Vendedor: Zahamar EA
 - 2026-11-10 22:00 — [PS PORTAL EDICION MIDNIGHT BLACK](https://www.facebook.com/marketplace/item/1169995502220819) — $4.000 — Vendedor: Zahamar EA
 - 2026-10-28 08:42 — [Ps5 portal](https://www.facebook.com/marketplace/item/1122656080377976) — $4.500 — Vendedor: Luis Elenes
 - 2026-10-15 10:41 — [Volante y pedales PS5](https://www.facebook.com/marketplace/item/1708317240624776) — $4.500 — Vendedor: Saul Sandoval

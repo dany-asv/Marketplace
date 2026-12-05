@@ -26,6 +26,7 @@ Total: 130 anuncios disponibles.
 - 2026-09-07 07:12 — [Ps4](https://www.facebook.com/marketplace/item/1698594647911507) — $200 — Vendedor: Daniel Palacios
 - 2025-12-08 01:14 — [Video para ps4](https://www.facebook.com/marketplace/item/1425794382295880) — $950 — Vendedor: Alonso Vlz
 - 2026-11-22 17:11 — [Ps4 chipiada](https://www.facebook.com/marketplace/item/1887356292618908) — $1.300 — Vendedor: Juan Flores
+- 2026-12-04 21:39 — [PlayStation 4](https://www.facebook.com/marketplace/item/1400367065353510) — $1.500 — Vendedor: Aider Ozuna
 - 2026-11-17 16:46 — [Play Station 4](https://www.facebook.com/marketplace/item/2647526252376382) — $1.500 — Vendedor: Alejandro Fierro
 - 2026-11-08 12:04 — [Ps4](https://www.facebook.com/marketplace/item/1167132786270740) — $1.500 — Vendedor: Luis Rey
 - 2026-09-12 15:02 — [Vendo ps4 fat 500 gb](https://www.facebook.com/marketplace/item/1001959296235355) — $1.500 — Vendedor: Isabel Marquez
@@ -37,7 +38,6 @@ Total: 130 anuncios disponibles.
 - 2026-09-22 13:11 — [Playstation 4](https://www.facebook.com/marketplace/item/1511485934113322) — $1.900 — Vendedor: Bladimir Bermudez
 - 2026-11-30 19:03 — [PlayStation 4](https://www.facebook.com/marketplace/item/1788621785768601) — $2.000 — Vendedor: Juan Leyva
 - 2026-11-28 19:46 — [Ps4](https://www.facebook.com/marketplace/item/1470382528640217) — $2.000 — Vendedor: Fxer Kndy
-- 2026-11-28 12:42 — [Ps4 Fat](https://www.facebook.com/marketplace/item/2056031738412253) — $2.000 — Vendedor: Cindy Cota
 - 2026-11-27 13:09 — [ps4](https://www.facebook.com/marketplace/item/1947143896268130) — $2.000 — Vendedor: Yael Valenzuela
 - 2026-11-06 13:09 — [Play 4](https://www.facebook.com/marketplace/item/1818973499125873) — $2.000 — Vendedor: Guillermo Rosas
 - 2026-11-06 13:06 — [Ps4 1tb](https://www.facebook.com/marketplace/item/2216358428948379) — $2.000 — Vendedor: Ruben Archivaldo

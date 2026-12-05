@@ -6,13 +6,14 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 17 anuncios disponibles.
+Total: 18 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
 
 - 2026-07-24 10:39 — [Soportes Xbox Series S](https://www.facebook.com/marketplace/item/1351576779939325) — $200 — Vendedor: Diego A. Beytia
 - 2026-11-10 22:27 — [control Xbox series](https://www.facebook.com/marketplace/item/2377234826368066) — $450 — Vendedor: Alfonso Wrld
+- 2026-12-04 13:13 — [Controles de Xbox series](https://www.facebook.com/marketplace/item/2200536094171611) — $650 — Vendedor: Daniel Palacios
 - 2026-10-01 21:42 — [Control Xbox series S/X](https://www.facebook.com/marketplace/item/4571267013117011) — $700 — Vendedor: Rodrigo Herrera
 - 2026-08-14 13:54 — [Control de Xbox series X/S](https://www.facebook.com/marketplace/item/1790133102125041) — $700 — Vendedor: Luis Ochoa
 - 2026-11-26 17:36 — [Control inalámbrico Xbox series S X 100% funcional garantía 1 mes](https://www.facebook.com/marketplace/item/1956174728694664) — $800 — Vendedor: Stargames Valenzuela

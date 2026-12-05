@@ -6,7 +6,7 @@ Anuncios disponibles de videojuegos en Facebook Marketplace, Los Mochis, Sinaloa
 - Ordenados de menor a mayor precio.
 - Estado "disponible" según Facebook al momento de la consulta. Los precios que parecen errores (GRATIS, $1, $4, etc.) se dejan tal cual, hay que confirmarlos con el vendedor.
 
-Total: 13 anuncios disponibles.
+Total: 14 anuncios disponibles.
 
 ## Disponibles (de menor a mayor precio)
 
@@ -20,6 +20,7 @@ Total: 13 anuncios disponibles.
 - 2026-07-29 14:02 — [New Nintendo 3ds chipeada](https://www.facebook.com/marketplace/item/2826161461087736) — $3.000 — Vendedor: Jose Parra
 - 2026-11-18 13:26 — [3ds xl chipeada con varios juegos descargados y cargador original, solo detalles estéticos](https://www.facebook.com/marketplace/item/1113448758139341) — $3.100 — Vendedor: Antoni Tony
 - 2026-11-18 13:25 — [3ds xl chipeada con varios juegos descargados y cargador original, solo detalles estéticos](https://www.facebook.com/marketplace/item/1789170725994468) — $3.100 — Vendedor: Antoni Tony
+- 2026-12-03 09:57 — [Cambio 3DS OLD por Switch Normal](https://www.facebook.com/marketplace/item/1530670025650576) — $3.214 — Vendedor: Sergio Castro Félix
 - 2026-11-10 18:53 — [3ds xl liberada ya con juegos descargados y viene con su cargador original, tiene detalles estéticos] (https://www.facebook.com/marketplace/item/2644437759337641) — $3.300 — Vendedor: Antonio Lopez
 - 2026-11-27 23:31 — [Nintendo 3ds xl está en buenas condiciones viene con un estuche de Zelda,cargador original y r4 con](https://www.facebook.com/marketplace/item/1692552192380296) — $3.500 — Vendedor: Antoni Tony
 - 2026-12-01 21:49 — [3ds xl](https://www.facebook.com/marketplace/item/1683551769963995) — $4.000 — Vendedor: Alberto Moreno
